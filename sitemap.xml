@@ -483,11 +483,4 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.oneplan.space/get"/>
     <lastmod>2026-08-24</lastmod>
   </url>
-  <url>
-    <loc>https://www.oneplan.space/android</loc>
-    <xhtml:link rel="alternate" hreflang="vi" href="https://www.oneplan.space/android"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.oneplan.space/android"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.oneplan.space/android"/>
-    <lastmod>2026-08-24</lastmod>
-  </url>
 </urlset>
