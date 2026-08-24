@@ -5,6 +5,9 @@
 (function () {
   var STORE = "https://apps.apple.com/us/app/oneplan-travel/id6761648165";
   var ZALO_URL = "https://zalo.me/2536416723160720206"; // OnePlan Travel Zalo OA
+  var PLAY_URL = ""; // Google Play Store URL for OnePlan Travel (Android). Empty until the
+  // app is live on Play. Filling this in is what switches the /get QR landing page's
+  // Android CTA from "coming soon" to a real redirect — no page edits needed.
 
   var de = document.documentElement;
   var lang = (de.lang || "en").toLowerCase().indexOf("vi") === 0 ? "vi" : "en";
@@ -24,6 +27,11 @@
     try { if (typeof window.fbq === "function") window.fbq("trackCustom", name, props); } catch (e) {}
     try { if (window.ttq && typeof ttq.track === "function") ttq.track(name, props); } catch (e) {}
   }
+
+  // Single source of truth for the store/CTA links + tracking, for pages that need
+  // them in their own script (e.g. the /get QR landing page) instead of
+  // copy-pasting the URLs.
+  window.OP = { STORE: STORE, ZALO_URL: ZALO_URL, PLAY_URL: PLAY_URL, track: track };
   function locOf(el) {
     var d = el.getAttribute && el.getAttribute("data-loc");
     if (d) return d;
