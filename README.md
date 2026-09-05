@@ -25,3 +25,7 @@ python3 serve.py        # http://localhost:8000  (HTTP/1.1 + Range, so hero.mp4 
 3. For production, self-host Inter (or rely on SF Pro on Apple devices) instead of the Google Fonts link.
 
 App Store link is live: https://apps.apple.com/us/app/oneplan-travel/id6761648165
+
+## License
+Proprietary — all rights reserved. This repo is public only for the
+Superteam Vietnam (Solana) competition; no reuse permitted. See [LICENSE](LICENSE).
