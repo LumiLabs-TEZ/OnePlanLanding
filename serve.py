@@ -8,6 +8,11 @@ import re
 
 
 class Handler(SimpleHTTPRequestHandler):
+    def end_headers(self):
+        # Preview pages and styles must reflect the files currently being edited.
+        self.send_header('Cache-Control', 'no-store')
+        super().end_headers()
+
     def send_head(self):
         self.byte_range = None
         path = Path(self.translate_path(self.path))

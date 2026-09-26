@@ -41,3 +41,7 @@ The English and Vietnamese landing, Journal, articles, Brand kit, Terms and Priv
 ## License
 Proprietary — all rights reserved. This repo is public only for the
 Superteam Vietnam (Solana) competition; no reuse permitted. See [LICENSE](LICENSE).
+
+Article details use the shared landing tokens through `article.css`, without the legacy Journal theme. `related-stories.css` and `related-stories.js` turn the closing recommendations into a scroll-driven postcard scene. A further scroll after the center card comes into focus opens its article; readers can also click a card or skip to the footer. Reduced motion keeps navigation explicit.
+
+`journal-recommendations.js` ranks the bilingual article catalog by destination and topic. Local browser history excludes articles already read or recommended across both languages. Recommendations are recorded when their cards enter view; when suitable unseen articles run out, the scene links back to the Journal. Run `node scripts/check-journal-recommendations.cjs` to verify ranking and non-repeating reading chains.

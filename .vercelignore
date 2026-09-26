@@ -7,3 +7,5 @@ reference-preview/
 scripts/
 serve.py
 README.md
+__pycache__/
+assets/oneplan/payments-landscape 2.jpg

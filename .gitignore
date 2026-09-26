@@ -5,3 +5,5 @@
 /reference-preview/
 .vercel
 .env*
+
+__pycache__/
