@@ -1,0 +1,9 @@
+.git/
+.vercel/
+.env*
+.DS_Store
+assets/reference/
+reference-preview/
+scripts/
+serve.py
+README.md
