@@ -1,6 +1,6 @@
 # OnePlan landing
 
-A custom OnePlan adaptation of the See for Yourself reference: floating navigation, a pinned phone sequence, editorial imagery, product transitions, scroll reveals, and responsive layouts. The feature directory pairs a blue manifesto with an interactive feature list; additional scroll scenes reveal the statement, draw the planning journey, and bring the closing photos into place. The page uses readable HTML, CSS and JavaScript with no framework or build step.
+The feature directory pairs a blue manifesto with an interactive feature list; additional scroll scenes reveal the statement, draw the planning journey, and bring the closing photos into place. The page uses readable HTML, CSS and JavaScript with no framework or build step.
 
 ## Preview
 
