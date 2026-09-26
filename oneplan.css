@@ -93,3 +93,10 @@ html.lenis{scroll-behavior:auto!important}
 @media(max-width:760px){.site-language{display:none}.payments-visual{min-height:550px;height:145vw;max-height:620px}.payment-mockup.device{height:83%;max-height:500px;border-radius:28px}.payment-mockup img{border-radius:24px}.payments-visual .payment-note{padding:14px;gap:10px;bottom:10%;left:4%}.payments-visual .payment-note strong{font-size:14px}.payments-visual .payment-note-icon{width:34px;height:34px}.payments-visual .location-tag{font-size:9px}}
 .footer-badges{display:flex;gap:16px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin-top:30px}.footer-badges a{display:block;width:auto;flex:none;transition:transform .3s var(--ease)}.footer-badges a:hover{transform:translateY(-3px)}.footer-badges img{width:auto;height:44px;max-width:none}
 @media(max-width:760px){.footer-badges{justify-content:flex-start;gap:12px;margin-top:27px}.footer-badges img{height:30px}}
+
+/* Mobile copy determines where the cards begin, including in shorter Safari viewports. */
+@media(max-width:760px){
+  .hero:not(.journal-hero) .hero-sticky{display:flex;flex-direction:column;gap:28px;height:auto;min-height:max(660px,100svh);padding:clamp(100px,14svh,125px) 0 70px}
+  .hero:not(.journal-hero) .hero-intro{position:relative;top:auto;left:auto;right:auto;width:100%;flex:none}
+  .hero:not(.journal-hero) .hero-deck{position:relative;top:auto;left:50%;height:clamp(295px,45svh,420px);min-height:0;max-height:none;flex:none}
+}
