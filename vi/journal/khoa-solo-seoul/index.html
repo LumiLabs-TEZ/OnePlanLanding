@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/vi/journal/khoa-solo-seoul" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1779021883630-4f73597d94dc?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -51,41 +48,57 @@
   "mainEntityOfPage": "https://www.oneplan.space/vi/journal/khoa-solo-seoul"
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/vi"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Chính"><a class="on" href="/vi/journal">Nhật ký</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Ngôn ngữ"><a href="/journal/khoa-solo-seoul" hreflang="en">EN</a><a class="on" href="/vi/journal/khoa-solo-seoul" hreflang="vi">VI</a></div>
-      <a class="get" href="/vi#download">Tải ứng dụng</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Điều hướng chính">
+ <a class="wordmark" href="/vi/" aria-label="Trang chủ OnePlan"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/vi/">Trang chủ</a><a href="/vi/journal/" class="active" aria-current="page">Nhật ký</a><a href="/vi/journal/?category=trip#articles">Lịch trình</a><a href="/vi/journal/?category=guide#articles">Cẩm nang</a></div>
+ <a class="journal-language" href="/journal/khoa-solo-seoul/" lang="en" aria-label="Read this article in English">EN</a>
+ <a class="nav-cta" href="/vi/#download">Tải OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/vi/">Trang chủ</a><a href="/vi/journal/">Nhật ký</a><a href="/vi/journal/?category=trip#articles">Lịch trình</a><a href="/vi/journal/?category=guide#articles">Cẩm nang</a><a href="/vi/journal/?category=story#articles">Câu chuyện</a><a href="/journal/khoa-solo-seoul/" lang="en">English ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/vi/journal">← Nhật ký</a>
     <p class="art-cat">Phỏng vấn</p>
-    <h1>"Chuyến đi nước ngoài đầu tiên một mình. Bản đồ khiến tôi can đảm."</h1>
+    <h1 data-word-reveal>"Chuyến đi nước ngoài đầu tiên một mình. Bản đồ khiến tôi can đảm."</h1>
     <div class="art-meta"><span>Khoa Lê, 25</span><span class="dot">·</span><span>Kỹ sư phần mềm, TP.HCM</span><span class="dot">·</span><span>4 phút đọc</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1779021883630-4f73597d94dc?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cung điện Gyeongbokgung ở Seoul dưới bầu trời xanh trong vào một ngày nắng rực rỡ" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/khoa-solo-seoul.webp" fetchpriority="high" alt="Cung điện Gyeongbokgung ở Seoul dưới bầu trời xanh trong vào một ngày nắng rực rỡ" /></div>
 
     <div class="art-body">
       <p class="lead">Khoa ao ước được đến Seoul nhiều năm. Thứ ngăn cậu lại không phải tiền hay thời gian, mà là nỗi sợ thầm lặng: hạ cánh ở một nơi xa lạ một mình, không nói được tiếng, và lạc đường.</p>
 
-      <h2>Nỗi sợ chính là cái lịch trình</h2>
+      <h2 data-word-reveal>Nỗi sợ chính là cái lịch trình</h2>
       <p>"Debug lúc 2 giờ sáng thì tôi ổn, nhưng cảnh đứng giữa ga tàu điện ngầm xa lạ mà không có kế hoạch ư? Cái đó làm tôi sợ," cậu nói. Thế là chuyến đi cứ mãi là 'để hôm nào', nhiều năm 'để hôm nào'.</p>
       <blockquote>"Tôi không cần một tour. Tôi chỉ cần cảm giác mình biết mình đang đi đâu."</blockquote>
 
       <p class="art-midcta">Đang lên kế hoạch cho chuyến của mình? Lưu địa điểm, dựng lịch trình và chia tiền trong OnePlan, miễn phí để bắt đầu. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Tải OnePlan →</a></p>
-      <h2>Một kế hoạch biết tôi đang ở đâu</h2>
+      <h2 data-word-reveal>Một kế hoạch biết tôi đang ở đâu</h2>
       <p>Khoa bắt đầu từ một lịch trình Seoul có sẵn trong OnePlan rồi biến nó thành của riêng mình, bỏ bớt điểm này, thêm một quán cà phê kia. Khi đã ở đó, bản đồ theo dõi cậu đang ở đâu trong kế hoạch, điểm tiếp theo luôn chỉ cách một cái liếc nhìn. "Như có một người bạn điềm tĩnh từng đến đây đi cùng."</p>
 
-      <h2>Đủ can đảm cho chuyến tiếp theo</h2>
+      <h2 data-word-reveal>Đủ can đảm cho chuyến tiếp theo</h2>
       <p>Cậu đi trọn bốn ngày một mình, các cung điện, một khu chợ đêm, một quán cà phê yên tĩnh tự mình tìm ra. "Lúc về, tôi không còn lo lắng nữa. Tôi đã bắt đầu lên kế hoạch cho chuyến tiếp theo."</p>
       <ul>
         <li><strong>Bắt đầu từ kế hoạch có sẵn,</strong> rồi chỉnh thoải mái</li>
@@ -110,14 +123,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Bớt lo, đi nhiều hơn.</span>
-    <span class="links"><a href="/vi">Trang chủ</a><a href="/vi/journal">Nhật ký</a><a href="/vi/privacy-policy">Quyền riêng tư</a><a href="/vi/termandconditions">Điều khoản</a></span>
-  </div>
-</footer>
+<footer lang="vi" class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/vi/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>Cho mọi nơi bạn muốn đến.<br>Cùng những người bạn muốn đi cùng.</p><div class="footer-links"><a href="/vi/journal/">Nhật ký</a><a href="/vi/brand/">Bộ nhận diện</a><a href="/vi/privacy-policy/">Bảo mật</a><a href="/vi/termandconditions/">Điều khoản</a><a href="/" lang="en">English ↗</a></div></div><div class="footer-badges" aria-label="OnePlan trên các cộng đồng sản phẩm"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel trên Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="Xếp hạng OnePlan Travel trên Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Bớt lo kế hoạch. Thêm vui chuyến đi.</span><a href="/vi/">Về đầu trang ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

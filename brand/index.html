@@ -17,140 +17,52 @@
 <meta property="og:image" content="https://www.oneplan.space/assets/Thumbnail.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400&family=Inter:wght@400;500;600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet" />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Brand kit, OnePlan Travel","url":"https://www.oneplan.space/brand","description":"The official brand kit of OnePlan Travel: logos, color palette, and typography.","publisher":{"@type":"Organization","name":"OnePlan Travel"}}
 </script>
-<style>
-:root{
-  --f-display:"Averia Serif Libre", Georgia, "Times New Roman", serif;
-  --f-text:"Inter", "SF Pro Text", Helvetica, Arial, sans-serif;
-  --f-viet:"Be Vietnam Pro", "Inter", sans-serif;
-  --ink:#282828; --ink-2:#5f5f57; --ink-3:#8d8d84;
-  --off:#f8f8f1; --line:#ece9dd; --canvas:#fff;
-  --primary:#0066cc; --primary-2:#005ab3;
-  --brand:#335cff; --brand-2:#48b9ff;
-  --dark:#1b1b1b;
-  --pill:9999px; --r-panel:32px; --r-card:20px;
-  --wrap:1080px;
-}
-*,*::before,*::after{ box-sizing:border-box }
-html{ -webkit-text-size-adjust:100% ; scroll-behavior:smooth }
-@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto } }
-body{ margin:0; background:var(--canvas); color:var(--ink-2); font-family:var(--f-text); font-size:16.5px; line-height:1.65; letter-spacing:-.01em; -webkit-font-smoothing:antialiased }
-img{ max-width:100%; display:block }
-a{ color:inherit; text-decoration:none }
-:focus-visible{ outline:2px solid var(--primary); outline-offset:3px; border-radius:8px }
-
-/* ---------- nav (site standard) ---------- */
-.nav{ position:sticky; top:0; z-index:50; background:rgba(255,255,255,.88); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line) }
-.nav-in{ position:relative; max-width:1320px; margin:0 auto; padding:14px 26px; display:flex; align-items:center; justify-content:space-between; gap:16px }
-.brand{ display:flex; align-items:center; gap:10px; font-family:var(--f-display); font-size:22px; color:var(--ink) }
-.brand img{ height:34px; width:34px; border-radius:9px }
-.nav-center{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; align-items:center; gap:26px }
-.navlink{ font-size:15px; font-weight:500; color:var(--ink); opacity:.72; transition:opacity .2s }
-.navlink:hover{ opacity:1 }
-.navlink.on{ color:var(--primary); opacity:1 }
-.btn{ display:inline-flex; align-items:center; gap:8px; font-weight:500; font-size:15px; line-height:1; border-radius:var(--pill); padding:13px 22px; border:1px solid transparent; cursor:pointer; transition:transform .12s, background .2s, color .2s, border-color .2s; white-space:nowrap }
-.btn .ar{ font-size:16px; transition:transform .18s }
-.btn:hover .ar{ transform:translateX(3px) }
-.btn-primary{ background:var(--primary); color:#fff }
-.btn-primary:hover{ background:var(--primary-2) }
-.btn-primary:active{ transform:scale(.97) }
-@media (max-width:700px){ .nav-center{ display:none } }
-
-/* ---------- layout ---------- */
-.wrap{ max-width:var(--wrap); margin:0 auto; padding:0 26px }
-.sec{ padding:56px 0 }
-.hero{ padding:88px 0 40px }
-.chip{ display:inline-flex; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.11em; color:var(--primary); background:#eef4fc; border-radius:var(--pill); padding:7px 14px; margin-bottom:18px }
-h1{ font-family:var(--f-display); font-weight:400; font-size:clamp(42px,6vw,64px); line-height:1.05; letter-spacing:-.02em; color:var(--ink); margin:0 0 18px }
-.lede{ max-width:56ch; font-size:18px; margin:0 }
-h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38px); color:var(--ink); letter-spacing:-.015em; margin:0 0 12px }
-.sub{ max-width:62ch; margin:0 0 30px }
-.eyebrow{ font-size:11.5px; font-weight:600; letter-spacing:.13em; text-transform:uppercase; color:var(--ink-3) }
-
-/* ---------- logo cards ---------- */
-.lgrid{ display:grid; grid-template-columns:1fr 1fr; gap:22px }
-@media (max-width:760px){ .lgrid{ grid-template-columns:1fr } }
-.lcard{ border:1px solid var(--line); border-radius:var(--r-panel); overflow:hidden; background:var(--off) }
-.lcard .stage{ display:flex; align-items:center; justify-content:center; min-height:220px; padding:40px }
-.lcard.dark .stage{ background:var(--dark) }
-.lcard .stage img{ width:min(320px,80%); height:auto }
-.lcard .stage img.icon{ width:120px }
-.lmeta{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:16px 20px; background:var(--canvas); border-top:1px solid var(--line) }
-.lmeta .eyebrow{ margin-right:auto }
-.mini{ display:inline-flex; align-items:center; gap:7px; font-size:13px; font-weight:500; color:var(--ink); background:var(--canvas); border:1px solid var(--line); border-radius:var(--pill); padding:9px 16px; cursor:pointer; transition:border-color .2s, background .2s, transform .12s }
-.mini:hover{ border-color:#d5d1c2; background:var(--off) }
-.mini:active{ transform:scale(.97) }
-.mini.ok{ color:var(--primary); border-color:var(--primary) }
-
-/* ---------- colors ---------- */
-.cgrid{ display:grid; grid-template-columns:repeat(2,1fr); gap:22px; margin-bottom:26px }
-@media (max-width:700px){ .cgrid{ grid-template-columns:1fr } }
-.ccard{ border:1px solid var(--line); border-radius:var(--r-panel); overflow:hidden; cursor:pointer; background:var(--canvas); text-align:left; padding:0; font:inherit; transition:transform .18s }
-.ccard:hover{ transform:translateY(-2px) }
-.ccard .swatch{ height:150px }
-.ccard .cinfo{ padding:16px 20px; border-top:1px solid var(--line) }
-.ccard .cname{ font-weight:600; color:var(--ink) }
-.ccard .chex{ font-size:13.5px; color:var(--ink-3); letter-spacing:.03em }
-.ccard .cuse{ font-size:13.5px; color:var(--ink-2); margin-top:2px }
-.neutrals{ display:grid; grid-template-columns:repeat(auto-fit,minmax(110px,1fr)); gap:12px }
-.ncell{ border:1px solid var(--line); border-radius:var(--r-card); overflow:hidden; cursor:pointer; background:var(--canvas); padding:0; font:inherit; transition:transform .18s }
-.ncell:hover{ transform:translateY(-2px) }
-.ncell .nswatch{ height:64px }
-.ncell .nhex{ font-size:12.5px; color:var(--ink-2); padding:8px 10px; text-align:center; letter-spacing:.03em }
-
-/* ---------- type ---------- */
-.tgrid{ display:grid; grid-template-columns:1fr 1fr; gap:22px }
-@media (max-width:760px){ .tgrid{ grid-template-columns:1fr } }
-.tcard{ border:1px solid var(--line); border-radius:var(--r-panel); padding:28px; background:var(--off) }
-.tcard .eyebrow{ display:block; margin-bottom:14px }
-.tname{ font-size:26px; font-weight:600; color:var(--ink); margin:0 0 14px }
-.tsample{ font-size:21px; line-height:1.45; color:var(--ink); margin:0 0 16px }
-.tsample.viet{ font-family:var(--f-viet) }
-.tsample.serif{ font-family:var(--f-display) }
-.tnote{ font-size:13.5px; color:var(--ink-3); margin:0 }
-.tnote a{ color:var(--primary) }
-
-/* ---------- tagline + kit ---------- */
-.tagline-panel{ background:var(--off); border-radius:var(--r-panel); padding:56px 32px; text-align:center }
-.tagline-panel .tl{ font-family:var(--f-display); font-size:clamp(28px,4.5vw,44px); color:var(--ink); margin:0 }
-.kit{ background:var(--dark); color:#fff; border-radius:var(--r-panel); padding:56px 32px; text-align:center }
-.kit h2{ color:#fff }
-.kit p{ color:rgba(255,255,255,.72); max-width:52ch; margin:0 auto 26px }
-.kit .btn-light{ background:#fff; color:var(--ink) }
-.kit .btn-light:hover{ background:var(--off) }
-.kit .btn-light:active{ transform:scale(.97) }
-
-/* ---------- footer ---------- */
-.foot{ border-top:1px solid var(--line); margin-top:72px }
-.foot-in{ max-width:1320px; margin:0 auto; padding:26px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px; font-size:14px; color:var(--ink-3) }
-.foot-in a:hover{ color:var(--ink) }
-</style>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/brand.css?v=20260926b">
 </head>
-<body>
+<body class="brand-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
 
-<header class="nav">
-  <div class="nav-in">
-    <a class="brand" href="/"><img src="/assets/logo-icon.png" width="34" height="34" alt="" />OnePlan</a>
-    <nav class="nav-center" aria-label="Primary">
-      <a class="navlink" href="/journal">Journal</a>
-    </nav>
-    <a class="btn btn-primary" href="/#download">Get the app <span class="ar">→</span></a>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Main navigation">
+ <a class="wordmark" href="/" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/">Home</a><a href="/journal/" class="active" aria-current="page">Journal</a><a class="active" href="/brand/">Brand kit</a><a href="#kit">Downloads</a></div>
+
+ <a class="site-language" href="/vi/brand/" lang="vi">VI</a><a class="nav-cta" href="/#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/">Home</a><a href="/journal/">Journal</a><a class="active" href="/brand/">Brand kit</a><a href="#kit">Downloads</a><a href="/journal/?category=story#articles">Stories</a><a href="/vi/journal/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
 
-<main class="wrap">
+<main class="brand-wrap">
 
-  <section class="hero">
-    <span class="chip">Brand</span>
-    <h1>Brand kit</h1>
-    <p class="lede">The building blocks of the OnePlan Travel identity: logo, colors, and type. Keep the mark clear, the palette restrained, and the type clean. When in doubt, give it room to breathe.</p>
+  <section class="brand-hero">
+    <span class="eyebrow-pill"><span class="status-dot"></span> THE ONEPLAN BRAND KIT</span>
+    <h1 data-word-reveal>OnePlan.<br>By design.</h1>
+    <p class="lede">For everywhere we go.<br>A few things that make us, us.</p>
+    <a class="brand-hero-link" href="#kit">Get the brand kit <span>↘</span></a>
+    <div class="brand-showcase" aria-hidden="true"><div class="brand-object brand-object-wordmark"><span>01 / THE SIGNATURE</span><img src="/assets/brand/wordmark-dark.png" alt=""><small>A familiar face. Everywhere.</small></div><div class="brand-object brand-object-icon"><span>02 / THE MARK</span><img src="/assets/brand/icon-dark.png" alt=""><small>A little icon. A world of possibility.</small></div><div class="brand-object brand-object-type"><span>03 / THE VOICE</span><strong>Aa.</strong><small>Clear. Curious. Always OnePlan.</small></div></div>
   </section>
 
   <section class="sec" id="logo">
-    <h2>Logo</h2>
+    <h2 data-word-reveal>Logo</h2>
     <p class="sub">The full lockup pairs the mark with the OnePlan Travel wordmark. The wordmark adapts to its surface, ink on light and paper on dark, while the mark keeps its blue. Preserve clear space around it equal to the height of the pin dot, and never recolor, stretch, or add effects.</p>
     <div class="lgrid">
       <div class="lcard">
@@ -165,7 +77,7 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
   </section>
 
   <section class="sec" id="icon">
-    <h2>Logo icon</h2>
+    <h2 data-word-reveal>Logo icon</h2>
     <p class="sub">The P mark stands in for the full logo where space is tight: app icons, favicons, social avatars, and loading states. Use it on a solid surface with generous padding, and never crop it or place it on a busy background.</p>
     <div class="lgrid">
       <div class="lcard">
@@ -180,8 +92,8 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
   </section>
 
   <section class="sec" id="colors">
-    <h2>Color palette</h2>
-    <p class="sub">Electric Blue leads the identity: confident, modern, and optimistic. Sky Blue supports it, and a quiet neutral scale carries everything else. On the marketing site the blue deepens to Action Blue for buttons and links.</p>
+    <h2 data-word-reveal>Color palette</h2>
+    <p class="sub">Electric Blue leads the identity: confident, modern, and optimistic. Sky Blue supports it, and a quiet neutral scale carries everything else. Website Blue brings a lighter accent to the landing, buttons and links.</p>
     <div class="cgrid">
       <button class="ccard" type="button" data-hex="#335CFF">
         <span class="swatch" style="display:block;background:#335cff"></span>
@@ -191,9 +103,9 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
         <span class="swatch" style="display:block;background:#48b9ff"></span>
         <span class="cinfo" style="display:block"><span class="cname" style="display:block">Sky Blue</span><span class="chex" style="display:block">#48B9FF</span><span class="cuse" style="display:block">Secondary, gradients and highlights</span></span>
       </button>
-      <button class="ccard" type="button" data-hex="#0066CC">
-        <span class="swatch" style="display:block;background:#0066cc"></span>
-        <span class="cinfo" style="display:block"><span class="cname" style="display:block">Action Blue</span><span class="chex" style="display:block">#0066CC</span><span class="cuse" style="display:block">Web accent, buttons and links on oneplan.space</span></span>
+      <button class="ccard" type="button" data-hex="#439CFF">
+        <span class="swatch" style="display:block;background:#439cff"></span>
+        <span class="cinfo" style="display:block"><span class="cname" style="display:block">Website Blue</span><span class="chex" style="display:block">#439CFF</span><span class="cuse" style="display:block">Web accent, buttons and links on oneplan.space</span></span>
       </button>
       <button class="ccard" type="button" data-hex="#282828">
         <span class="swatch" style="display:block;background:#282828"></span>
@@ -212,8 +124,8 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
   </section>
 
   <section class="sec" id="type">
-    <h2>Typography</h2>
-    <p class="sub">Be Vietnam Pro is the product face, used across the app. FK Raster Roman Compact is reserved for oversized display moments in social and campaign work. On the website, Averia Serif Libre carries headlines and Inter carries everything else.</p>
+    <h2 data-word-reveal>Typography</h2>
+    <p class="sub">Be Vietnam Pro is the product face, used across the app. FK Raster Roman Compact is reserved for oversized display moments in social and campaign work. On the website, Neue Montreal carries headlines, body copy and interface labels.</p>
     <div class="tgrid">
       <div class="tcard">
         <span class="eyebrow">App design</span>
@@ -229,15 +141,15 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
       </div>
       <div class="tcard">
         <span class="eyebrow">Website headlines</span>
-        <p class="tname" style="font-family:var(--f-display); font-weight:400">Averia Serif Libre</p>
+        <p class="tname" style="font-family:var(--f-display); font-weight:400">Neue Montreal</p>
         <p class="tsample serif">Every trip, in one plan. 0123456789</p>
-        <p class="tnote">Regular — <a href="https://fonts.google.com/specimen/Averia+Serif+Libre" target="_blank" rel="noopener">Get on Google Fonts</a></p>
+        <p class="tnote">Regular — <a href="https://pangrampangram.com/products/neue-montreal" target="_blank" rel="noopener">View typeface</a></p>
       </div>
       <div class="tcard">
         <span class="eyebrow">Website body and UI</span>
-        <p class="tname">Inter</p>
+        <p class="tname">Neue Montreal</p>
         <p class="tsample">Every trip, in one plan. 0123456789</p>
-        <p class="tnote">Regular · Medium · Semibold — <a href="https://fonts.google.com/specimen/Inter" target="_blank" rel="noopener">Get on Google Fonts</a></p>
+        <p class="tnote">Regular — <a href="https://pangrampangram.com/products/neue-montreal" target="_blank" rel="noopener">View typeface</a></p>
       </div>
     </div>
   </section>
@@ -251,7 +163,7 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
 
   <section class="sec" id="kit">
     <div class="kit">
-      <h2>Get everything in one place</h2>
+      <h2 data-word-reveal>Get everything in one place</h2>
       <p>The logos, the icon tiles, and the full brand guidelines PDF, bundled and ready to drop into your designs.</p>
       <a class="btn btn-light" href="/assets/brand/OnePlan-Brandkit.zip" download>Download full kit <span class="ar">↓</span></a>
     </div>
@@ -259,18 +171,7 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
 
 </main>
 
-<footer class="foot">
-  <div class="foot-in">
-    <span>© 2026 OnePlan Travel · LumiLabs Technologies Company Limited</span>
-    <nav style="display:flex; gap:18px">
-      <a href="/">Home</a>
-      <a href="/journal">Journal</a>
-      <a href="/brand">Brand kit</a>
-      <a href="/privacy-policy">Privacy</a>
-      <a href="/termandconditions">Terms</a>
-    </nav>
-  </div>
-</footer>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="/">Back to top ↑</a></div></footer>
 
 <script>
 (function () {
@@ -300,7 +201,6 @@ h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(28px,3.6vw,38
   });
 })();
 </script>
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

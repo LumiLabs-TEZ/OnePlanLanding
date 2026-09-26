@@ -1,803 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>OnePlan Travel, App du lịch nhóm: lên kế hoạch &amp; chia tiền</title>
-<meta name="description" content="OnePlan Travel là app du lịch nhóm: biến video bạn lưu thành địa điểm thật, lên lịch trình chung từng ngày và chia tiền với bạn bè. Bớt lo, đi nhiều hơn." />
-<meta property="zalo-platform-site-verification" content="GVMo59t4EnaRkv4kpeGA2WoXk1NWrs9FC3So" />
-<meta name="theme-color" content="#ffffff" />
-<link rel="canonical" href="https://www.oneplan.space/vi" />
-<link rel="alternate" hreflang="en" href="https://www.oneplan.space/" />
-<link rel="alternate" hreflang="vi" href="https://www.oneplan.space/vi" />
-<link rel="alternate" hreflang="x-default" href="https://www.oneplan.space/" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-<meta name="apple-itunes-app" content="app-id=6761648165" />
-<meta property="og:title" content="OnePlan Travel · Bớt lo. Đi nhiều hơn." />
-<meta property="og:description" content="Lưu địa điểm từ video, tạo bộ sưu tập, lên kế hoạch với bạn bè và chia chi phí. Tất cả trong một app." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.oneplan.space/vi" />
-<meta property="og:site_name" content="OnePlan Travel" />
-<meta property="og:image" content="https://www.oneplan.space/assets/Thumbnail.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="OnePlan Travel · Bớt lo. Đi nhiều hơn." />
-<meta name="twitter:description" content="Lưu địa điểm từ video, tạo bộ sưu tập, lên kế hoạch với bạn bè và chia chi phí. Tất cả trong một app." />
-<meta name="twitter:image" content="https://www.oneplan.space/assets/Thumbnail.jpg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-
-<style>
-/* ===== OnePlan × getcasa-style, warm off-white panels, serif headlines, single blue accent ===== */
-:root{
-  --f-display:"Averia Serif Libre", Georgia, "Times New Roman", serif;
-  --f-text:"Inter", "SF Pro Text", Helvetica, Arial, sans-serif;
-  --ink:#282828; --ink-2:#5f5f57; --ink-3:#8d8d84;
-  --off:#f8f8f1; --line:#ece9dd; --canvas:#fff;
-  --primary:#0066cc; --primary-2:#005ab3; --primary-tint:#eef4fc;
-  --foot:#2a2a26; --foot-line:rgba(255,255,255,.16);
-  --pill:9999px; --r-panel:40px; --r-card:26px;
-  --section:clamp(72px,9vw,128px);
-  --wrap:1200px;
-}
-*,*::before,*::after{ box-sizing:border-box }
-html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; scrollbar-width:none; -ms-overflow-style:none }
-::-webkit-scrollbar{ width:0; height:0; background:transparent }
-@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto } }
-body{ margin:0; background:var(--canvas); color:var(--ink); font-family:var(--f-text); font-size:17px; line-height:1.6; letter-spacing:-.006em; -webkit-font-smoothing:antialiased; overflow-x:hidden }
-img{ max-width:100%; display:block }
-a{ color:inherit; text-decoration:none }
-button{ font-family:inherit }
-:focus-visible{ outline:2px solid var(--primary); outline-offset:3px; border-radius:8px }
-.wrap{ max-width:var(--wrap); margin:0 auto; padding:0 24px }
-.wrap.narrow{ max-width:760px }
-
-/* type */
-.h-hero{ font-family:var(--f-display); font-weight:400; font-size:clamp(42px,6.6vw,74px); line-height:1.03; letter-spacing:-.03em; margin:0 }
-.h-statement{ font-family:var(--f-display); font-weight:400; font-size:clamp(40px,6.4vw,76px); line-height:1.0; letter-spacing:-.03em; margin:0; color:var(--ink) }
-.h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(29px,3.7vw,44px); line-height:1.12; letter-spacing:-.022em; margin:0; color:var(--ink) }
-.sub{ font-family:var(--f-text); font-weight:400; font-size:clamp(17px,1.55vw,20px); line-height:1.55; color:var(--ink-2); margin:0 }
-.body{ font-size:18px; line-height:1.65; color:var(--ink-2); margin:0 }
-.body strong{ color:var(--ink); font-weight:600 }
-.center{ text-align:center } .center .sub{ margin-left:auto; margin-right:auto }
-
-/* chips + links + buttons */
-.chip{ display:inline-flex; align-items:center; gap:7px; font-family:var(--f-text); font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.09em; color:var(--primary); background:var(--primary-tint); border-radius:var(--pill); padding:7px 14px }
-.btn{ display:inline-flex; align-items:center; gap:8px; font-family:var(--f-text); font-weight:500; font-size:15px; line-height:1; border-radius:var(--pill); padding:13px 22px; border:1px solid transparent; cursor:pointer; transition:transform .12s, background .2s, color .2s, border-color .2s, box-shadow .2s; white-space:nowrap }
-.btn .ar{ font-size:16px; transition:transform .18s }
-.btn:hover .ar{ transform:translateX(3px) }
-.btn-primary{ background:var(--primary); color:#fff }
-.btn-primary:hover{ background:var(--primary-2); box-shadow:0 10px 24px rgba(0,102,204,.26) }
-.btn-primary:active{ transform:scale(.97) }
-.btn-ghost{ background:transparent; color:var(--ink); border-color:rgba(40,40,40,.18) }
-.btn-ghost:hover{ border-color:var(--ink); background:rgba(40,40,40,.04) }
-.btn-light{ background:#fff; color:var(--ink) }
-.btn-light:hover{ background:#f1f1ea; box-shadow:0 12px 30px rgba(0,0,0,.22) }
-.btn-lg{ font-size:16px; padding:16px 28px }
-.tlink{ display:inline-flex; align-items:center; gap:6px; font-family:var(--f-text); font-weight:500; font-size:16px; color:var(--primary); cursor:pointer }
-.tlink .ar{ transition:transform .18s } .tlink:hover .ar{ transform:translateX(4px) }
-.badge{ display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:#fff; border-radius:14px; padding:13px 22px; transition:transform .12s, background .2s }
-.badge:hover{ background:#000 } .badge:active{ transform:scale(.98) }
-.badge .b1{ font-size:10px; opacity:.72; display:block; line-height:1.2 } .badge .b2{ font-weight:600; font-size:15px; display:block }
-.apple-glyph{ width:18px; height:22px; flex:none; background:currentColor; -webkit-mask:url(/assets/Apple-logo.svg) no-repeat center/contain; mask:url(/assets/Apple-logo.svg) no-repeat center/contain }
-
-/* nav */
-.nav{ position:fixed; top:0; left:0; right:0; z-index:60; transition:background .3s, border-color .3s, box-shadow .3s; border-bottom:1px solid transparent }
-.nav-in{ position:relative; max-width:1320px; margin:0 auto; padding:16px 26px; display:flex; align-items:center; justify-content:space-between; gap:16px }
-.nav-center{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; align-items:center; gap:26px }
-.brand{ display:flex; align-items:center; gap:10px; font-family:var(--f-display); font-size:22px; color:#fff; transition:color .3s }
-.brand img{ width:34px; height:34px; border-radius:9px }
-.nav-right{ display:flex; align-items:center; gap:14px }
-.navlink{ font-size:15px; font-weight:500; color:rgba(255,255,255,.92); transition:color .2s, opacity .2s; opacity:.92 }
-.navlink:hover{ opacity:1 }
-.langtog{ display:inline-flex; align-items:center; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28); border-radius:var(--pill); padding:2px; gap:2px }
-.langtog a{ font-size:11px; font-weight:600; color:rgba(255,255,255,.8); border-radius:var(--pill); padding:4px 10px; transition:color .2s, background .2s }
-.langtog a.on{ background:#fff; color:var(--ink) }
-.nav.solid{ background:rgba(255,255,255,.85); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); border-bottom-color:var(--line) }
-.nav.solid .brand{ color:var(--ink) }
-.nav.solid .navlink{ color:var(--ink); opacity:.78 } .nav.solid .navlink:hover{ opacity:1; color:var(--primary) }
-.nav.solid .langtog{ background:rgba(40,40,40,.05); border-color:var(--line) }
-.nav.solid .langtog a{ color:var(--ink-3) } .nav.solid .langtog a.on{ background:#fff; color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.12) }
-/* hamburger (mobile) - white on dark hero, dark when solid/open */
-.navtog{ display:none; position:relative; width:42px; height:42px; flex:none; border:1px solid rgba(255,255,255,.35); border-radius:12px; background:rgba(255,255,255,.12); cursor:pointer; padding:0 }
-.navtog .nbar{ position:absolute; left:10px; right:10px; height:2px; background:#fff; border-radius:2px; transition:transform .28s cubic-bezier(.34,1.56,.64,1), opacity .18s, background .3s }
-.navtog .nbar:nth-child(1){ top:14px } .navtog .nbar:nth-child(2){ top:20px } .navtog .nbar:nth-child(3){ top:26px }
-.nav.solid .navtog, .nav.open .navtog{ border-color:var(--line); background:#fff }
-.nav.solid .navtog .nbar, .nav.open .navtog .nbar{ background:var(--ink) }
-.nav.open .navtog .nbar:nth-child(1){ transform:translateY(6px) rotate(45deg) }
-.nav.open .navtog .nbar:nth-child(2){ opacity:0 }
-.nav.open .navtog .nbar:nth-child(3){ transform:translateY(-6px) rotate(-45deg) }
-
-/* hero */
-.hero{ position:relative; min-height:100svh; display:flex; align-items:center; justify-content:center; text-align:center; padding:120px 24px 64px; overflow:hidden }
-.hero-bg{ position:absolute; inset:0; z-index:-2 }
-.hero-bg img{ width:100%; height:100%; object-fit:cover }
-.hero-scrim{ position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(28,26,22,.52) 0%,rgba(28,26,22,.32) 38%,rgba(28,26,22,.5) 100%) }
-.hero-inner{ max-width:760px; display:flex; flex-direction:column; align-items:center; gap:22px; color:#fff }
-.hero-pill{ display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:500; color:#fff; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.26); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); border-radius:var(--pill); padding:8px 16px }
-.hero-h1{ color:#fff }
-.hero-sub{ font-size:clamp(18px,2vw,22px); line-height:1.45; color:rgba(255,255,255,.92); max-width:32ch; margin:0 }
-.hero-note{ font-size:14px; color:rgba(255,255,255,.78); margin:2px 0 0 }
-
-/* sections */
-.sec{ padding:var(--section) 0 }
-.sec.tight{ padding:clamp(40px,5vw,64px) 0 }
-.panel{ background:var(--off); border-radius:var(--r-panel); padding:clamp(30px,4.4vw,64px) }
-
-/* how it works, 3-up */
-.steps-head{ text-align:center; margin-bottom:clamp(32px,4vw,52px) }
-.steps-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(26px,3vw,44px) }
-.step{ text-align:center; display:flex; flex-direction:column; align-items:center; gap:10px }
-.step .ic{ width:84px; height:84px; object-fit:contain; margin-bottom:6px; filter:drop-shadow(0 12px 20px rgba(40,40,40,.16)) }
-.step h3{ font-family:var(--f-text); font-weight:600; font-size:18px; color:var(--ink); margin:0 }
-.step p{ font-size:15.5px; line-height:1.5; color:var(--ink-2); margin:0; max-width:32ch }
-
-/* statement + photo band */
-.statement{ text-align:center; display:flex; flex-direction:column; align-items:center; gap:20px }
-/* casa-style scroll word reel */
-.canscroll{ position:relative; height:300vh }
-.canstick{ position:sticky; top:0; height:100vh; overflow:hidden; display:flex; align-items:center }
-.canbg{ position:absolute; inset:0 }
-.canbg img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .7s ease }
-.canbg img.is-active{ opacity:1 }
-.canbg::after{ content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(24,22,18,.64) 0%,rgba(24,22,18,.36) 55%,rgba(24,22,18,.5) 100%) }
-.canrow{ position:relative; z-index:1; width:100%; max-width:1280px; margin:0 auto; padding:0 clamp(24px,4vw,56px); display:flex; align-items:center; gap:clamp(16px,2vw,32px); color:#fff }
-.canfix{ flex:none; font-family:var(--f-display); font-weight:400; font-size:clamp(22px,3vw,40px); line-height:1.12; letter-spacing:-.02em }
-.canlist-wrap{ position:relative; flex:1 1 auto; height:62vh; overflow:hidden; -webkit-mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent); mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent) }
-.canlist{ position:absolute; left:0; top:0; margin:0; padding:0; list-style:none; width:100%; will-change:transform }
-.canlist li{ font-family:var(--f-display); font-weight:400; font-size:clamp(22px,3vw,40px); line-height:1.2; letter-spacing:-.02em; white-space:nowrap; color:rgba(255,255,255,.32); opacity:.6; transition:color .35s, opacity .35s }
-.canlist li.on{ color:#fff; opacity:1 }
-@media (prefers-reduced-motion: reduce){
-  .canscroll{ height:auto } .canstick{ position:static; height:auto; padding:clamp(48px,7vw,84px) 0; display:block }
-  .canrow{ flex-direction:column; align-items:flex-start; gap:8px }
-  .canlist-wrap{ height:auto; -webkit-mask:none; mask:none } .canlist{ position:static; transition:none }
-  .canlist li{ color:#fff; opacity:1; font-size:clamp(24px,6vw,34px) }
-}
-@media (max-width:900px){
-  /* stays pinned full-screen on mobile; scroll advances each line */
-  .canbg::after{ background:linear-gradient(180deg,rgba(24,22,18,.52) 0%,rgba(24,22,18,.32) 50%,rgba(24,22,18,.58) 100%) }
-  .canrow{ flex-direction:column; align-items:center; text-align:center; gap:clamp(14px,3vh,28px); padding:0 20px }
-  .canfix{ font-size:clamp(26px,6.6vw,40px) }
-  .canlist-wrap{ width:100%; height:46vh }
-  .canlist li{ font-size:clamp(19px,5.4vw,30px) }
-}
-
-/* feature splits */
-.feat{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(32px,5vw,80px); align-items:center }
-.feat-text{ display:flex; flex-direction:column; align-items:flex-start; gap:18px }
-.feat-text .chip{ text-transform:uppercase }
-.feat-text .tlink{ margin-top:4px }
-.feat-illo{ position:relative; aspect-ratio:1/1; display:grid; place-items:center; overflow:hidden }
-.feat-illo .illo-ic{ width:54%; height:54%; object-fit:contain; filter:drop-shadow(0 22px 36px rgba(40,40,40,.2)) }
-.feat.rev .feat-text{ order:2 } .feat.rev .feat-illo{ order:1 }
-.chip-float{ position:absolute; display:inline-flex; align-items:center; font-family:var(--f-text); font-size:13px; font-weight:500; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:var(--pill); padding:8px 14px; box-shadow:0 10px 24px rgba(40,40,40,.10); animation:bob 5s ease-in-out infinite }
-.chip-float.f1{ top:13%; left:8% } .chip-float.f2{ top:40%; right:6%; animation-delay:.6s } .chip-float.f3{ bottom:15%; left:12%; animation-delay:1.2s }
-.chip-float .dot{ width:8px; height:8px; border-radius:50%; background:var(--primary); margin-right:8px }
-@keyframes bob{ 0%,100%{ transform:translateY(0) } 50%{ transform:translateY(-7px) } }
-@media (prefers-reduced-motion: reduce){ .chip-float{ animation:none } }
-
-/* everything grid */
-.grid6{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:clamp(34px,4vw,52px) }
-.gcard{ background:var(--off); border-radius:var(--r-card); padding:30px 28px; display:flex; flex-direction:column; gap:8px; transition:transform .25s cubic-bezier(.16,1,.3,1), box-shadow .25s }
-.gcard:hover{ transform:translateY(-4px); box-shadow:0 18px 40px -18px rgba(40,40,40,.3) }
-.gcard img{ width:56px; height:56px; object-fit:contain; margin-bottom:6px; filter:drop-shadow(0 8px 14px rgba(40,40,40,.16)) }
-.gcard h3{ font-family:var(--f-text); font-weight:600; font-size:17px; color:var(--ink); margin:0 }
-.gcard p{ font-size:15px; line-height:1.5; color:var(--ink-2); margin:0 }
-
-/* tabbed feature showcase (casa-style) */
-.showcase{ margin-top:clamp(34px,4vw,56px) }
-.sc-stage{ position:relative; background:linear-gradient(rgba(248,248,241,.30),rgba(248,248,241,.30)), url(/assets/showcase.jpg) center/cover no-repeat, var(--off); border-radius:var(--r-panel); height:clamp(360px,46vw,580px); overflow:hidden }
-.sc-shot{ position:absolute; top:50%; left:50%; height:86%; width:auto; max-width:90%; object-fit:contain; border-radius:24px; box-shadow:0 28px 56px -22px rgba(40,40,40,.42); opacity:0; transform:translate(-50%,-46%) scale(.985); transition:opacity .45s ease, transform .45s ease; pointer-events:none }
-.sc-shot.is-active{ opacity:1; transform:translate(-50%,-50%) scale(1) }
-.sc-tabs{ display:flex; gap:4px; margin-top:clamp(20px,2.4vw,32px); border-bottom:1px solid var(--line); overflow-x:auto; scrollbar-width:none }
-.sc-tab{ flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:center; gap:9px; padding:6px 10px 16px; margin-bottom:-1px; background:none; border:0; border-bottom:2px solid transparent; cursor:pointer; transition:border-color .25s }
-.sc-tab img{ width:46px; height:46px; object-fit:contain; opacity:.5; filter:drop-shadow(0 6px 12px rgba(40,40,40,.14)); transition:opacity .25s, transform .25s }
-.sc-tab span{ font-size:14px; font-weight:500; color:var(--ink-3); white-space:nowrap; transition:color .25s }
-.sc-tab:hover img{ opacity:.82 } .sc-tab:hover span{ color:var(--ink-2) }
-.sc-tab.is-active{ border-bottom-color:var(--ink) }
-.sc-tab.is-active img{ opacity:1; transform:translateY(-2px) }
-.sc-tab.is-active span{ color:var(--ink) }
-.sc-descs{ position:relative; min-height:3.4em; margin-top:clamp(20px,2.4vw,30px) }
-.sc-desc{ display:none; max-width:62ch; margin:0 auto; text-align:center; font-size:clamp(17px,1.7vw,20px); line-height:1.55; color:var(--ink-2) }
-.sc-desc.is-active{ display:block }
-.sc-desc strong{ color:var(--ink); font-weight:600 }
-@media (max-width:760px){
-  .sc-tab{ min-width:78px } .sc-tab img{ width:38px; height:38px } .sc-tab span{ font-size:12.5px }
-  .sc-shot{ height:80%; max-width:82% }
-}
-/* scroll-pinned: advance tabs by scrolling (desktop) */
-.scpin{ position:relative; height:340vh; padding:0 }
-.scpin-inner{ position:sticky; top:0; height:100vh; display:flex; align-items:center; padding:2vh 0 }
-.scpin .wrap{ width:100% }
-.scpin .center .sub{ display:none }
-.scpin .showcase{ margin-top:clamp(18px,2.6vh,34px); width:100% }
-.scpin .sc-stage{ height:clamp(340px,calc(100vh - 380px),560px); max-height:none }
-.scpin .sc-descs{ font-size:clamp(17px,1.7vw,20px); height:3.6em; min-height:0; margin-top:clamp(14px,2vh,26px); display:flex; align-items:center; justify-content:center }
-@media (max-width:900px){
-  /* stays pinned full-screen on mobile; scroll advances each tab */
-  .scpin{ height:300vh; padding:0 }
-  .scpin-inner{ position:sticky; top:0; height:100vh; display:flex; align-items:center; padding:0 }
-  .scpin .h2{ font-size:clamp(24px,6.2vw,32px) }
-  .scpin .showcase{ margin-top:clamp(12px,2vh,22px) }
-  .scpin .sc-stage{ height:clamp(300px,calc(100vh - 300px),480px) }
-  .scpin .sc-shot{ height:88%; max-width:90% }
-  .scpin .sc-tabs{ margin-top:clamp(10px,1.8vh,20px) }
-  .scpin .sc-descs{ font-size:clamp(15px,3.9vw,18px); height:3.6em; min-height:0; margin-top:clamp(8px,1.4vh,18px); display:flex; align-items:center; justify-content:center }
-}
-
-/* journal preview */
-.jp-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap }
-.jp-head .chip{ margin-bottom:14px }
-.jp-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:clamp(30px,3.5vw,46px) }
-.jpcard{ display:flex; flex-direction:column }
-.jpcard .thumb{ aspect-ratio:1/1; border-radius:var(--r-card); background:var(--off); display:grid; place-items:center; overflow:hidden }
-.jpcard .thumb img{ width:56%; height:56%; object-fit:contain; filter:drop-shadow(0 12px 22px rgba(40,40,40,.18)); transition:transform .5s cubic-bezier(.16,1,.3,1) }
-.jpcard:hover .thumb img{ transform:scale(1.07) rotate(-2deg) }
-.jpcard .lbl{ font-size:14px; font-weight:500; letter-spacing:-.01em; color:var(--ink-3); margin:16px 0 6px }
-.jpcard h3{ font-family:var(--f-display); font-weight:400; font-size:21px; line-height:1.2; letter-spacing:-.02em; color:var(--ink); margin:0; transition:color .2s }
-.jpcard:hover h3{ color:var(--primary) }
-.jp-grid .reveal:nth-child(2){ transition-delay:.07s } .jp-grid .reveal:nth-child(3){ transition-delay:.14s }
-@media (max-width:880px){ .jp-grid{ grid-template-columns:1fr } .jp-head{ align-items:flex-start } }
-
-/* cta */
-.cta-panel{ position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center; padding:clamp(64px,10vw,128px) 24px; background:linear-gradient(rgba(24,22,18,.6),rgba(24,22,18,.66)), url(/assets/promote.jpg) center/cover no-repeat }
-.cta-panel .h-statement{ color:#fff }
-.cta-panel .sub{ color:rgba(255,255,255,.9) }
-.cta-panel .chip{ background:rgba(255,255,255,.18); color:#fff }
-.cta-panel .hero-note{ color:rgba(255,255,255,.72) }
-.cta-panel .badge{ margin-top:4px; background:#fff; color:var(--ink) }
-.cta-panel .badge:hover{ background:#f1f1ea }
-
-/* faq */
-.faq{ display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(22px,3vw,44px); margin-top:clamp(34px,4vw,52px) }
-.faq .q{ font-family:var(--f-text); font-weight:600; font-size:17px; color:var(--ink); margin:0 0 7px }
-.faq .a{ font-size:16px; line-height:1.6; color:var(--ink-2); margin:0 }
-
-/* footer */
-.foot{ background:var(--canvas); color:var(--ink-2); border-top:1px solid var(--line); margin-top:clamp(40px,5vw,80px) }
-.foot-in{ max-width:1320px; margin:0 auto; padding:clamp(48px,6vw,78px) 26px 36px }
-.foot-top{ display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap }
-.foot-brand{ display:flex; flex-direction:column; gap:16px; max-width:320px }
-.foot-brand .b{ display:flex; align-items:center; gap:10px; font-family:var(--f-display); font-size:22px; color:var(--ink) }
-.foot-brand .b img{ width:34px; height:34px; border-radius:9px }
-.foot-brand p{ font-size:15px; line-height:1.55; color:var(--ink-3); margin:0 }
-.foot-right{ display:flex; flex-direction:column; align-items:flex-end; gap:clamp(22px,3vw,38px) }
-.ph-badge, .uni-badge{ display:block }
-.ph-badge img, .uni-badge img{ display:block; width:256px; height:auto }
-.foot-cols{ display:flex; gap:clamp(40px,6vw,90px) }
-.foot-col h4{ font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-3); margin:0 0 14px }
-.foot-col a{ display:block; font-size:15px; color:var(--ink-2); margin-bottom:11px; transition:color .2s } .foot-col a:hover{ color:var(--primary) }
-.foot-bottom{ display:flex; align-items:center; justify-content:space-between; gap:16px 24px; flex-wrap:wrap; margin-top:clamp(44px,6vw,80px); padding-top:24px; border-top:1px solid var(--line); font-size:13px; color:var(--ink-3) }
-.foot-social{ display:flex; align-items:center; gap:18px }
-.foot-social a{ color:var(--ink-3); display:inline-flex; transition:color .2s, transform .2s }
-.foot-social a:hover{ color:var(--primary); transform:translateY(-2px) }
-.foot-social svg{ display:block }
-
-/* reveal */
-.reveal{ opacity:0; transform:translateY(16px); transition:opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1) }
-.reveal.in{ opacity:1; transform:none }
-.steps-grid .reveal:nth-child(2){ transition-delay:.08s } .steps-grid .reveal:nth-child(3){ transition-delay:.16s }
-.grid6 .reveal:nth-child(3n+2){ transition-delay:.07s } .grid6 .reveal:nth-child(3n+3){ transition-delay:.14s }
-@media (prefers-reduced-motion: reduce){ .reveal{ opacity:1; transform:none; transition:none } }
-
-/* responsive */
-@media (max-width:880px){
-  .feat{ grid-template-columns:1fr; gap:30px } .feat.rev .feat-text{ order:1 } .feat.rev .feat-illo{ order:2 }
-  .feat-illo{ aspect-ratio:5/4 } .feat-text{ align-items:flex-start }
-  .grid6{ grid-template-columns:repeat(2,1fr) }
-  .steps-grid{ grid-template-columns:1fr; gap:34px }
-  .faq{ grid-template-columns:1fr }
-}
-@media (max-width:640px){
-  .navtog{ display:inline-flex }
-  .nav.open{ background:#fff; border-bottom-color:var(--line) }
-  .nav.open .brand{ color:var(--ink) }
-  .nav-in{ flex-wrap:wrap; row-gap:0 }
-  .nav-center{ position:static; transform:none; order:2; flex-basis:100%; flex-direction:column; align-items:stretch; gap:2px; margin-top:10px; display:none }
-  .nav.open .nav-center{ display:flex }
-  .nav.open .navlink{ color:var(--ink); opacity:.85; padding:12px 14px; border-radius:12px; font-size:16px }
-  .nav.open .navlink:hover{ opacity:1; background:rgba(40,40,40,.05) }
-  .nav-right{ order:3; flex-basis:100%; flex-direction:column; align-items:stretch; gap:12px; margin:12px 0 14px; display:none }
-  .nav.open .nav-right{ display:flex }
-  .nav.open .langtog{ align-self:flex-start; background:rgba(40,40,40,.05); border-color:var(--line) }
-  .nav.open .langtog a{ color:var(--ink-3) } .nav.open .langtog a.on{ background:#fff; color:var(--ink) }
-  .nav .btn-primary{ justify-content:center }
-}
-@media (max-width:560px){
-  .grid6{ grid-template-columns:1fr }
-  .foot-top{ flex-direction:column; gap:32px }
-  .foot-right{ align-items:flex-start }
-}
-
-/* trust strip + download QR/Android (CRO) */
-.trust{ text-align:center; display:flex; flex-direction:column; gap:9px }
-.trust-quote{ font-family:var(--f-display); font-weight:400; font-size:clamp(20px,2.4vw,27px); line-height:1.3; letter-spacing:-.02em; color:var(--ink); margin:0 }
-.trust-by{ font-size:14px; color:var(--ink-3); margin:0 } .trust-by a{ color:var(--primary) }
-.trust-meta{ font-size:13px; color:var(--ink-3); margin:5px 0 0 } .trust-meta a{ color:var(--ink-2); text-decoration:underline; text-underline-offset:2px }
-.dl-qr{ display:none; flex-direction:column; align-items:center; gap:8px; margin-top:8px }
-html.is-desktop .dl-qr{ display:flex }
-@media (pointer:coarse){ .dl-qr{ display:none !important } }
-.dl-qr img{ width:132px; height:132px; background:#fff; border-radius:14px; padding:9px }
-.dl-qr span{ font-size:13px; color:rgba(255,255,255,.82) }
-.dl-android{ display:flex; flex-direction:column; align-items:center; gap:10px; margin-top:6px }
-.dl-android-h{ font-family:var(--f-display); font-weight:400; font-size:clamp(20px,2.4vw,26px); color:#fff; margin:0 }
-.dl-android-sub{ font-size:14px; color:rgba(255,255,255,.82); margin:0; max-width:36ch }
-.hero-note a{ color:#fff; text-decoration:underline; text-underline-offset:2px }
-/* testimonials */
-.tmoni{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:clamp(28px,3.5vw,44px) }
-.tcard{ display:flex; flex-direction:column; gap:12px; background:var(--off); border-radius:var(--r-card); padding:26px 24px; transition:transform .25s cubic-bezier(.16,1,.3,1), box-shadow .25s }
-.tcard:hover{ transform:translateY(-4px); box-shadow:0 18px 40px -18px rgba(40,40,40,.3) }
-.tcard:hover .tq{ color:var(--primary) }
-.tq{ font-family:var(--f-display); font-weight:400; font-size:clamp(19px,1.9vw,22px); line-height:1.3; letter-spacing:-.02em; color:var(--ink); margin:0; transition:color .2s }
-.tby{ font-size:14px; color:var(--ink-3); margin:0 }
-.tmoni .reveal:nth-child(2){ transition-delay:.07s } .tmoni .reveal:nth-child(3){ transition-delay:.14s }
-@media (max-width:880px){ .tmoni{ grid-template-columns:1fr } }
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "Organization", "@id": "https://www.oneplan.space/#organization", "name": "OnePlan Travel", "url": "https://www.oneplan.space/", "logo": "https://www.oneplan.space/assets/logo-icon.png" },
-    { "@type": "WebSite", "@id": "https://www.oneplan.space/#website", "url": "https://www.oneplan.space/", "name": "OnePlan Travel", "inLanguage": "vi", "publisher": { "@id": "https://www.oneplan.space/#organization" } },
-    { "@type": "MobileApplication", "name": "OnePlan Travel", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "url": "https://apps.apple.com/us/app/oneplan-travel/id6761648165", "downloadUrl": "https://apps.apple.com/us/app/oneplan-travel/id6761648165", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://www.oneplan.space/#organization" }, "description": "Biến video bạn lưu thành địa điểm thật, lịch trình từng ngày, và chia chi phí." }
-  ]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnePlan — Mọi chuyến đi, trọn một nơi.</title>
+  <meta name="description" content="Lưu địa điểm từ TikTok và Instagram, cùng lên lịch trình và chia chi phí. Thanh toán QR dành riêng cho khách nước ngoài tại Việt Nam.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-itunes-app" content="app-id=6761648165">
+  <link rel="canonical" href="https://www.oneplan.space/vi/">
+  <link rel="alternate" hreflang="en" href="https://www.oneplan.space/">
+  <link rel="alternate" hreflang="vi" href="https://www.oneplan.space/vi/">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="OnePlan — Mọi chuyến đi, trọn một nơi.">
+  <meta property="og:description" content="Lưu điểm đến, cùng lên lịch trình, chia chi phí và khám phá thế giới với OnePlan.">
+  <meta property="og:image" content="https://www.oneplan.space/assets/Thumbnail.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/oneplan/01-home.webp" as="image">
+  <link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+  <script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/oneplan.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
 </head>
 <body>
-
-<header class="nav" id="nav">
-  <div class="nav-in">
-    <a class="brand" href="/vi"><img src="/assets/logo-icon.png" width="34" height="34" alt="" />OnePlan</a>
-    <nav class="nav-center" aria-label="Chính">
-      
-      <a class="navlink" href="/vi/journal">Nhật ký</a>
-    </nav>
-    <div class="nav-right">
-      <div class="langtog" role="group" aria-label="Ngôn ngữ"><a href="/" hreflang="en">EN</a><a class="on" href="/vi" hreflang="vi">VI</a></div>
-      <a class="btn btn-primary" href="#download">Tải ứng dụng <span class="ar">→</span></a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<a class="skip-link" href="#main">Đến nội dung</a>
+<header class="nav-shell">
+  <nav class="nav" aria-label="Điều hướng chính">
+    <a class="wordmark" href="#home" aria-label="Trang chủ OnePlan"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+    <div class="nav-links"><a class="active" href="#home">Trang chủ</a><a href="#features">Tính năng</a><a href="#how-it-works">Cách dùng</a><a href="#payments">Thanh toán</a><a href="#journal">Nhật ký</a></div>
+    <a class="site-language" href="/" lang="en" aria-label="Switch to English">EN</a>
+    <a class="nav-cta" href="#download">Tải OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+    <button class="menu-toggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu" inert><a href="#home">Trang chủ</a><a href="#features">Tính năng</a><a href="#how-it-works">Cách dùng</a><a href="#payments">Thanh toán <small>Khách quốc tế tại Việt Nam</small></a><a href="#journal">Nhật ký</a><a href="/" lang="en">English ↗</a></div>
 </header>
-
-<main>
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg"><img src="/assets/hero.jpg" alt="Nhóm bạn cùng nhau đi du lịch" /></div>
-    <div class="hero-scrim"></div>
-    <div class="hero-inner">
-      <a class="hero-pill" href="#how">Lưu · Lên kế hoạch · Chia tiền, tất cả trong một app <span class="ar">→</span></a>
-      <h1 class="h-hero hero-h1">Đi thôi, có plan rồi!</h1>
-      <p class="hero-sub">App du lịch nhóm để bạn lưu những nơi tìm thấy, cùng nhau lên lịch trình và chia tiền, không còn ảnh chụp màn hình, bảng tính hay loạn nhóm chat.</p>
-      <a class="btn btn-light btn-lg" href="#download">Tải ứng dụng <span class="ar">→</span></a>
-      <p class="hero-note">Miễn phí trên iOS. <span class="no-zalo">Android sắp ra mắt.</span><a class="needs-zalo" data-zalo data-loc="zalo" href="#" target="_blank" rel="noopener" hidden>Dùng Android? Nhận thông báo qua Zalo →</a></p>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-sticky">
+      <div class="hero-intro">
+        <div class="eyebrow-pill"><span class="status-dot"></span> Bớt lo kế hoạch. Thêm trọn trải nghiệm.</div>
+        <h1 id="hero-title">Mọi chuyến đi,<br>trọn một nơi.</h1>
+        <p>Lưu nơi muốn đến. Lên lịch cùng nhau. Rủ bạn lên đường.</p>
+      </div>
+      <div class="hero-side hero-side-left"><span class="eyebrow">MỘT ỨNG DỤNG. TRỌN CHUYẾN ĐI.</span><h2>Từ “đi thôi”<br>đến thật sự lên đường.</h2><p>Điểm đến, bạn đồng hành, lịch trình và chi phí chung. Tất cả ở một nơi.</p></div>
+      <div class="hero-side hero-side-right"><span class="mini-pin"><svg><use href="#i-pin"/></svg> Dù bạn đi đến đâu</span><p>Bớt thời gian sắp xếp.<br>Thêm khoảnh khắc đáng nhớ.</p><a class="button blue" href="#download">Lên kế hoạch chuyến tới <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="hero-deck" role="region" aria-roledescription="carousel" aria-label="Khám phá tính năng OnePlan" tabindex="0">
+        <a class="hero-card tone-lilac" href="#feature-save" data-offset="-2"><div class="hero-card-label"><span>Lưu địa điểm</span><small>01</small></div><div class="device"><img src="/assets/oneplan/03-boards.webp" alt="OnePlan Boards, with TikTok and Instagram import" width="786" height="1704"></div><span class="card-foot">Giữ cảm hứng bên mình.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card tone-sand" href="#feature-plan" data-offset="-1"><div class="hero-card-label"><span>Cùng lên kế hoạch</span><small>02</small></div><div class="device"><img src="/assets/oneplan/02-trip.webp" alt="OnePlan trip planning with destinations and friends" width="786" height="1704"></div><span class="card-foot">Bạn đồng hành. Lịch trình chung.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card hero-center tone-blue" href="#features" data-offset="0"><div class="hero-card-label"><span>OnePlan</span><small>TRỌN CHUYẾN ĐI</small></div><div class="device"><img src="/assets/oneplan/01-home.webp" alt="OnePlan home screen with trips, boards and quick actions" width="786" height="1704" fetchpriority="high"></div><span class="card-foot">Tất cả ở một nơi.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card tone-green" href="#feature-split" data-offset="1"><div class="hero-card-label"><span>Chia chi phí</span><small>03</small></div><div class="device"><img src="/assets/oneplan/06-expense.webp" alt="OnePlan shared expense screen with who paid and split between friends" width="786" height="1704"></div><span class="card-foot">Đi vui. Chi tiêu rõ ràng.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card tone-peach" href="#payments" data-offset="2"><div class="hero-card-label"><span>Thanh toán</span><small>VIỆT NAM</small></div><div class="device payment-device"><img src="/assets/oneplan/payment-transaction.png" alt="Chi tiết giao dịch thanh toán trên OnePlan" width="786" height="1704"></div><span class="card-foot">Cho khách quốc tế tại Việt Nam.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+      </div>
+      <div class="hero-bottom"><div class="scene-dots" aria-hidden="true"><span class="current">01</span><span>02</span><span>03</span></div><a href="#intro" class="scroll-hint">Cuộn để khám phá <span>↓</span></a><div class="hero-controls" aria-label="Xem trước các tính năng"><button class="deck-prev" aria-label="Tính năng trước"><svg><use href="#i-arrow"/></svg></button><button class="deck-next" aria-label="Tính năng tiếp theo"><svg><use href="#i-arrow"/></svg></button></div></div>
     </div>
   </section>
 
-  <!-- TRUST -->
-  <section class="sec tight">
-    <div class="wrap narrow trust reveal">
-      <p class="trust-quote">"Tôi lo hết mọi chuyến đi. Giờ tôi mới thật sự tận hưởng."</p>
-      <p class="trust-by">Một người dùng OnePlan, <a href="/vi/journal/linh-group-trips">đọc câu chuyện</a></p>
-      <p class="trust-meta">Miễn phí để bắt đầu · Được giới thiệu trên <a href="https://www.producthunt.com/products/oneplan-travel" target="_blank" rel="noopener">Product Hunt</a> &amp; <a href="https://unikorn.vn/p/oneplan-travel" target="_blank" rel="noopener">Unikorn.vn</a></p>
+  <section class="intro section-pad" id="intro">
+    <div class="intro-top reveal"><span class="eyebrow">BỚT SẮP XẾP. THÊM KHÁM PHÁ.</span><p>Từ video đầu tiên bạn lưu<br>đến khoản chi chung cuối cùng.</p></div>
+    <h2 class="statement" aria-label="Hàng ngàn ý tưởng. Vài người bạn thân. Trọn vẹn ở một nơi."><span class="statement-line" aria-hidden="true">Hàng ngàn ý tưởng.</span><span class="statement-line" aria-hidden="true">Vài người bạn thân.</span><span class="statement-line" aria-hidden="true">Trọn vẹn ở một nơi.</span></h2>
+    <div class="intro-bottom reveal"><p>Chuyến đi bắt đầu từ một ý tưởng. OnePlan giúp bạn biến nó thành thật: lưu địa điểm, cùng lên lịch trình và quản lý chi phí rõ ràng.</p><a class="text-link" href="#features">Gặp người bạn đồng hành mới <svg><use href="#i-arrow"/></svg></a></div>
+  </section>
+
+  <section class="moments section-pad" aria-labelledby="moments-title">
+    <div class="section-heading reveal"><span class="eyebrow">CHO NHỮNG CHUYẾN ĐI THẬT</span><h2 id="moments-title">Không gì bằng tự mình trải nghiệm.<br>Lên đường cũng nên thật nhẹ nhàng.</h2></div>
+    <div class="moment-grid">
+      <article class="moment-card reveal"><div class="image-wrap"><img src="/assets/oneplan/travel-plan.webp" alt="OnePlan itinerary and map on an iPhone, on a warm golden chair" width="1800" height="1350" loading="lazy"></div><span class="card-number">01 / TÌM LỐI ĐI RIÊNG</span><h3>Lịch trình có dấu ấn của cả nhóm.</h3><p>Gom những nơi đã lưu và những người bạn yêu quý vào một chuyến đi cùng nhau lên kế hoạch.</p></article>
+      <article class="moment-card reveal"><div class="image-wrap"><img src="/assets/oneplan/travel-budget.webp" alt="OnePlan expense overview on an iPhone on a blue sofa" width="1800" height="1350" loading="lazy"></div><span class="card-number">02 / MỌI THỨ THẬT ĐƠN GIẢN</span><h3>Thêm kỷ niệm. Bớt tính toán.</h3><p>Ghi lại chi phí ngay trên đường đi. Biết ai đã trả, ai còn thiếu và ngân sách còn bao nhiêu.</p></article>
+      <article class="moment-card reveal"><div class="image-wrap"><img src="/assets/oneplan/travel-home.webp" alt="OnePlan home screen on a phone beside a sunlit blue table" width="1800" height="1350" loading="lazy"></div><span class="card-number">03 / TRỌN VẸN TỪNG KHOẢNH KHẮC</span><h3>Cả chuyến đi trong tầm tay.</h3><p>Không cần lục ảnh chụp màn hình hay tin nhắn cũ. Mở OnePlan và tiếp tục chuyến đi của bạn.</p></article>
     </div>
   </section>
 
-  <!-- HOW IT WORKS -->
-  <section class="sec" id="how">
-    <div class="wrap">
-      <div class="panel">
-        <div class="steps-head reveal"><h2 class="h2">OnePlan hoạt động thế nào</h2></div>
-        <div class="steps-grid">
-          <div class="step reveal">
-            <img class="ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-WTzQemgI0sKVWwbmuJiv5AppLYBsEA.png" alt="Lưu địa điểm từ video" loading="lazy" />
-            <h3>Lưu điều truyền cảm hứng</h3>
-            <p>Dán link TikTok hay Instagram, mọi địa điểm hiện lên bản đồ của bạn.</p>
-          </div>
-          <div class="step reveal">
-            <img class="ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png" alt="Cùng lên lịch trình" loading="lazy" />
-            <h3>Lên kế hoạch cùng nhau</h3>
-            <p>Kéo địa điểm vào lịch trình từng ngày và mời bạn bè cùng chỉnh trực tiếp.</p>
-          </div>
-          <div class="step reveal">
-            <img class="ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-n9dmFV9wD0hKFc4BFPY2Mc7nByhtNY.png" alt="Chia chi phí tự động" loading="lazy" />
-            <h3>Chia tiền rồi lên đường</h3>
-            <p>Ghi lại chi phí chung khi đi và chốt sổ trong một chạm. Rồi cứ thế tận hưởng.</p>
-          </div>
-        </div>
-      </div>
+  <section class="features features-split" id="features" aria-labelledby="features-title">
+    <div class="feature-manifesto">
+      <h2 id="features-title" data-word-reveal>Đủ cho<br>chuyến đi.<br>Nhẹ cả<br>hành trình.</h2>
+      <a class="feature-invite" href="#download"><span>Bạn đồng hành.<br>Nơi muốn đến.<br>OnePlan.</span><strong>Đi thôi <span>→</span></strong><img src="/assets/logo-icon.png" alt="" width="90" height="90" loading="lazy"></a>
+      <p class="feature-manifesto-note">Từ điểm đến đầu tiên đến khoản chi cuối cùng.<br>Một ứng dụng nhỏ. Bớt bao việc rối.</p>
+    </div>
+    <div class="feature-directory"><span class="eyebrow feature-directory-label">CHUYẾN ĐI HAY BẮT ĐẦU TỪ ĐÂY.</span><div class="feature-list">
+<article class="feature-item is-active" id="feature-save"><h3><button class="feature-trigger" aria-expanded="true" aria-controls="detail-save" data-feature="save"><span class="feature-icon" aria-hidden="true">📍</span><span>Lưu &amp; khám phá</span></button></h3><div class="feature-detail" id="detail-save"><div class="feature-detail-inner"><div class="feature-detail-content"><p>Quán cà phê trên TikTok. Bãi biển ít người biết trên Instagram. Biến video đã lưu thành địa điểm thật, rồi gom vào Boards để sẵn sàng lên đường.</p><span class="feature-tag">TỪ BẢNG TIN ĐẾN BẢN ĐỒ</span></div></div></div></article>
+<article class="feature-item" id="feature-plan"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-plan" data-feature="plan"><span class="feature-icon" aria-hidden="true">🗺️</span><span>Cùng lên kế hoạch</span></button></h3><div class="feature-detail" id="detail-plan" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>Biến “hôm nào đi nhé” thành lịch trình từng ngày. Mời bạn bè, thêm nơi yêu thích và cùng xây chuyến đi theo cách của cả nhóm.</p><span class="feature-tag">CHUYẾN ĐI CỦA BẠN, CÙNG NGƯỜI BẠN QUÝ</span></div></div></div></article>
+<article class="feature-item" id="feature-split"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-split" data-feature="split"><span class="feature-icon" aria-hidden="true">🧾</span><span>Chia chi phí</span></button></h3><div class="feature-detail" id="detail-split" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>Bạn trả bữa tối, người kia trả tiền xe. Ghi lại chi phí chung và biết ai cần trả ai, để chuyện tiền bạc không làm mất vui.</p><span class="feature-tag">KỶ NIỆM CHUNG. CHI PHÍ RÕ RÀNG.</span></div></div></div></article>
+<article class="feature-item" id="feature-pay"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-pay" data-feature="pay"><span class="feature-icon" aria-hidden="true"><svg><use href="#i-scan"/></svg></span><span>Thanh toán <small>VIỆT NAM</small></span></button></h3><div class="feature-detail" id="detail-pay" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>Bạn từ nước ngoài đến Việt Nam? Quét mã QR của cửa hàng để thanh toán bằng OnePlan. Tính năng dành riêng cho du khách nước ngoài chi tiêu tại Việt Nam.</p><span class="eligibility-tag">Chỉ dành cho khách nước ngoài thanh toán tại Việt Nam</span><a class="text-link" href="#payments">Khám phá thanh toán <svg><use href="#i-arrow"/></svg></a></div></div></div></article>
+<article class="feature-item" id="feature-market"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-market" data-feature="market"><span class="feature-icon" aria-hidden="true">🧳</span><span>Tìm chuyến đi mới</span></button></h3><div class="feature-detail" id="detail-market" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>Một chút cảm hứng có thể đưa bạn đi xa. Khám phá lịch trình có sẵn, chọn chuyến đi hợp mình và chỉnh theo ý bạn.</p><span class="feature-tag">KHỞI ĐẦU VỚI MỘT LỊCH TRÌNH CÓ SẴN</span></div></div></div></article>
+    </div><span class="feature-directory-note">Bớt xoay xở. Thêm trải nghiệm. <svg><use href="#i-arrow"/></svg></span></div>
+  </section>
+
+  <section class="process section-pad" id="how-it-works" aria-labelledby="process-title">
+    <div class="process-side reveal"><span class="eyebrow">CHỈ VÀI BƯỚC ĐƠN GIẢN</span><div class="travel-stamp"><svg><use href="#i-globe"/></svg><span>KẾ HOẠCH HAY.<br>KỶ NIỆM ĐẸP.</span></div></div>
+    <div class="process-content"><div class="reveal"><h2 id="process-title" data-word-reveal>Từ thư mục đã lưu<br>đến ngày bạn lên đường.</h2><p class="section-copy">Một cuối tuần gần nhà hay chuyến đi xa nước ngoài.<br>Tất cả bắt đầu từ một kế hoạch.</p><a class="button blue" href="#download">Biến ý tưởng thành chuyến đi <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="steps"><div class="journey-track" aria-hidden="true"><span class="journey-line"></span><span class="journey-plane"><svg><use href="#i-arrow"/></svg></span></div><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-flame.png" alt="" width="1024" height="1024" loading="lazy"><span>01</span></div><h3>Lưu điều khiến bạn muốn đi</h3><p>Gom địa điểm từ những video bạn yêu thích.</p></article><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-people.png" alt="" width="1024" height="1024" loading="lazy"><span>02</span></div><h3>Rủ bạn đồng hành</h3><p>Tạo chuyến đi và cùng xếp lịch từng ngày.</p></article><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-earth.png" alt="" width="1024" height="1024" loading="lazy"><span>03</span></div><h3>Lên đường, tạo kỷ niệm</h3><p>Giữ lịch trình và chi phí chung ở một nơi.</p></article></div>
     </div>
   </section>
 
-  <!-- STATEMENT -->
-  <section class="sec tight">
-    <div class="wrap narrow statement reveal">
-      <span class="chip">Lưu · Lên kế hoạch · Chia tiền</span>
-      <h2 class="h-statement">Bớt lo.<br />Đi nhiều hơn.</h2>
-      <p class="sub center">OnePlan gom cả chuyến đi vào một nơi, để bạn bớt thời gian sắp xếp giữa các app, và có nhiều thời gian thật sự để đi.</p>
-    </div>
+  <section class="payments section-pad" id="payments" aria-labelledby="payments-title">
+    <div class="payments-copy reveal"><span class="eyebrow country-eyebrow"><span>🇻🇳</span> THANH TOÁN ONEPLAN</span><h2 id="payments-title" data-word-reveal>Xin chào, Việt Nam.<br><span>Quét. Trả. Khám phá.</span></h2><p>Một nơi mới. Một thao tác quen thuộc.<br>Quét mã QR của cửa hàng để thanh toán, rồi tiếp tục khám phá những điều thú vị quanh bạn.</p><div class="eligibility"><svg><use href="#i-globe"/></svg><div><strong>Dành riêng cho khách quốc tế.</strong><p>Tính năng thanh toán chỉ dành cho du khách nước ngoài chi tiêu tại Việt Nam.</p></div></div><a class="button dark" href="#download">Khám phá OnePlan <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="payments-visual reveal"><div class="payment-mockup device"><img src="/assets/oneplan/payment-transaction.png" alt="Chi tiết giao dịch thanh toán trên OnePlan" width="786" height="1704" loading="lazy"></div><div class="payment-note"><span class="payment-note-icon"><svg><use href="#i-scan"/></svg></span><div><small>THANH TOÁN ONEPLAN</small><strong>Một mã QR. Tiếp tục hành trình.</strong><span>Cho khách nước ngoài tại Việt Nam.</span></div><span class="note-arrow">↗</span></div><span class="location-tag"><svg><use href="#i-pin"/></svg> Một chút hương vị Việt Nam</span></div>
   </section>
 
-  <!-- SCROLL WORD REEL (casa-style) -->
-  <section class="canscroll" id="reel">
-    <div class="canstick">
-      <div class="canbg">
-        <img class="is-active" data-i="0" src="/assets/cafe.jpg" alt="" />
-        <img data-i="1" src="/assets/sunset.jpg" alt="" />
-        <img data-i="2" src="/assets/rooftop.jpg" alt="" />
-        <img data-i="3" src="/assets/beach.jpg" alt="" />
-        <img data-i="4" src="/assets/whole-day.jpg" alt="" />
-        <img data-i="5" src="/assets/paid.jpg" alt="" />
-        <img data-i="6" src="/assets/every-place.jpg" alt="" />
-        <img data-i="7" src="/assets/everyone-wants-to-go.jpg" alt="" />
-      </div>
-      <div class="canrow">
-        <span class="canfix">OnePlan nhớ</span>
-        <div class="canlist-wrap">
-          <ul class="canlist">
-            <li class="on">quán cà phê trong reel</li>
-            <li>điểm ngắm hoàng hôn</li>
-            <li>quán bar trên sân thượng</li>
-            <li>một bãi biển giấu kín</li>
-            <li>cả lịch trình từng ngày</li>
-            <li>ai đã trả tiền bữa tối</li>
-            <li>mọi nơi bạn đã lưu</li>
-            <li>nơi cả nhóm muốn đến</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="travel-story" aria-label="Plan less, trip more"><img src="/assets/everyone-wants-to-go.jpg" alt="Friends making memories around a beach bonfire" loading="lazy"><div class="travel-story-shade"></div><div class="travel-story-copy reveal"><span class="eyebrow">ĐIỀU ĐÁNG NHỚ NHẤT CỦA CHUYẾN ĐI.</span><h2>Bớt “ai lo việc gì?”<br>Thêm “nhớ hồi đó không?”</h2><a class="button white" href="#download">Bớt lo kế hoạch. Thêm vui chuyến đi. <svg><use href="#i-arrow"/></svg></a></div></section>
 
-  <!-- FEATURE: SAVE -->
-  <section class="sec">
-    <div class="wrap">
-      <div class="feat">
-        <div class="feat-text reveal">
-          <span class="chip">Lưu</span>
-          <h2 class="h2">Biến video bạn lưu thành địa điểm thật.</h2>
-          <p class="body">Dán bất kỳ link TikTok hay Instagram nào, OnePlan đọc các địa điểm bên trong, quán cà phê, điểm ngắm cảnh, khách sạn, và thả thẳng lên bản đồ. Thư mục đã lưu của bạn cuối cùng cũng thành một chuyến đi.</p>
-          <a class="tlink" href="/vi/journal/save-videos-into-trips">Xem cách hoạt động <span class="ar">→</span></a>
-        </div>
-        <div class="feat-illo panel reveal">
-          <img class="illo-ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-8gA639D5Oy3AwJ65VfmgtpVoMnfmwq.png" alt="Máy quay 3D" loading="lazy" />
-          <span class="chip-float f1"><span class="dot"></span>Quán cà phê Hội An</span>
-          <span class="chip-float f2"><span class="dot"></span>Điểm ngắm hoàng hôn</span>
-          <span class="chip-float f3"><span class="dot"></span>Quán bar sân thượng</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="journal section-pad" id="journal" aria-labelledby="journal-title"><div class="section-heading reveal"><div><span class="eyebrow">GHI CHÉP TRÊN ĐƯỜNG</span><h2 id="journal-title" data-word-reveal>Thêm chút cảm hứng<br>cho lần “đi thôi” tiếp theo.</h2></div><a class="text-link" href="/vi/journal/">Tất cả bài viết <svg><use href="#i-arrow"/></svg></a></div><div class="journal-grid">
+    <a class="journal-card reveal" href="/vi/journal/dalat-3-days/"><div class="image-wrap"><img src="/assets/sunset.jpg" alt="Sunlight through the trees on a slow morning" loading="lazy"></div><span class="card-number">LỊCH TRÌNH ĐI CHẬM · ĐÀ LẠT</span><h3>Ba ngày. Chẳng vội vàng.</h3><span class="journal-link">Tìm nhịp đi của riêng bạn <svg><use href="#i-arrow"/></svg></span></a>
+    <a class="journal-card reveal" href="/vi/journal/group-trip-without-chaos/"><div class="image-wrap"><img src="/assets/rooftop.jpg" alt="An evening out with friends on a rooftop" loading="lazy"></div><span class="card-number">VUI HƠN KHI ĐI CÙNG NHAU</span><h3>Chuyến đi bước ra khỏi nhóm chat.</h3><span class="journal-link">Cùng nhau đi thật thôi <svg><use href="#i-arrow"/></svg></span></a>
+    <a class="journal-card reveal" href="/vi/journal/save-videos-into-trips/"><div class="image-wrap"><img src="/assets/whole-day.jpg" alt="A traveler catching a train in warm evening light" loading="lazy"></div><span class="card-number">TỪ ĐÃ LƯU ĐẾN TẬN MẮT THẤY</span><h3>Video ấy có thể là chuyến đi tiếp theo.</h3><span class="journal-link">Biến cảm hứng thành kế hoạch <svg><use href="#i-arrow"/></svg></span></a>
+  </div></section>
 
-  <!-- FEATURE: PLAN -->
-  <section class="sec">
-    <div class="wrap">
-      <div class="feat rev">
-        <div class="feat-text reveal">
-          <span class="chip">Lên kế hoạch</span>
-          <h2 class="h2">Lên lịch trình cùng nhau, trực tiếp.</h2>
-          <p class="body">Kéo địa điểm vào lịch trình từng ngày và mời bạn bè cùng dựng. Mọi người thấy cùng một kế hoạch cập nhật theo thời gian thực, <strong>không còn "cái đó ở nhóm chat nào?"</strong></p>
-          <a class="tlink" href="/vi/journal/steal-these-itineraries">Xem lịch trình có sẵn <span class="ar">→</span></a>
-        </div>
-        <div class="feat-illo panel reveal">
-          <img class="illo-ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-SsfjxCJh43Hr1dqzkbFWUGH3ICZQbH.png" alt="Bản đồ gấp 3D" loading="lazy" />
-          <span class="chip-float f1"><span class="dot"></span>Ngày 1 · Phố cổ</span>
-          <span class="chip-float f2"><span class="dot"></span>Ngày 2 · Biển</span>
-          <span class="chip-float f3"><span class="dot"></span>4 bạn đang chỉnh</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="faq section-pad" aria-labelledby="faq-title"><div class="reveal"><span class="eyebrow">TRƯỚC KHI LÊN ĐƯỜNG</span><h2 id="faq-title">Có thể bạn muốn biết.</h2></div><div class="faq-list reveal">
+    <details><summary>OnePlan có miễn phí không?<span>+</span></summary><p>Bạn có thể bắt đầu dùng OnePlan miễn phí. Một số tính năng nâng cao có trong gói nâng cấp tùy chọn.</p></details>
+    <details><summary>Tôi có thể lên lịch trình cùng bạn bè không?<span>+</span></summary><p>Có. Mời bạn bè vào chuyến đi, cùng xây lịch trình và theo dõi chi phí chung ngay trong ứng dụng.</p></details>
+    <details><summary>Ai có thể dùng tính năng thanh toán?<span>+</span></summary><p>Thanh toán dành riêng cho du khách nước ngoài tại Việt Nam, giúp quét mã QR của cửa hàng để chi trả. Đây là tính năng riêng, khác với quản lý và chia chi phí cho nhóm đi chơi.</p></details>
+    <details><summary>Tôi có thể dùng OnePlan ngoài Việt Nam không?<span>+</span></summary><p>Có. Bạn có thể lưu địa điểm, lên lịch trình và theo dõi chi phí chung ở khắp thế giới. Riêng tính năng thanh toán chỉ dành cho khách nước ngoài chi tiêu trong lãnh thổ Việt Nam.</p></details>
+    <details><summary>Tải ứng dụng ở đâu?<span>+</span></summary><p>Tải OnePlan Travel trên <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener">App Store</a>. Phiên bản Android sẽ sớm ra mắt.</p></details>
+  </div></section>
 
-  <!-- FEATURE: SPLIT -->
-  <section class="sec">
-    <div class="wrap">
-      <div class="feat">
-        <div class="feat-text reveal">
-          <span class="chip">Chia tiền</span>
-          <h2 class="h2">Chia chi phí. Vẫn là bạn.</h2>
-          <p class="body">OnePlan ghi lại ai trả gì trong suốt chuyến đi, rồi chốt sổ ở cuối. <strong>Không bảng tính, không nợ nần ngại ngùng</strong>, chỉ một chạm là xong.</p>
-          <a class="tlink" href="/vi/journal/split-costs-stay-friends">Xem cách chia tiền <span class="ar">→</span></a>
-        </div>
-        <div class="feat-illo panel reveal">
-          <img class="illo-ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-r5QxxRu1dvIND6CpaRBYLTnJmCfzNM.png" alt="Ví 3D" loading="lazy" />
-          <span class="chip-float f1"><span class="dot"></span>Bạn được nhận ₫320k</span>
-          <span class="chip-float f2"><span class="dot"></span>Bữa tối · chia 4</span>
-          <span class="chip-float f3"><span class="dot"></span>Đã chốt xong ✓</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EVERYTHING -->
-  <section class="sec scpin" id="features">
-    <div class="scpin-inner">
-    <div class="wrap">
-      <div class="center reveal">
-        <h2 class="h2">Một nơi cho mọi thứ của chuyến du lịch nhóm.</h2>
-        <p class="sub center" style="margin-top:14px;max-width:54ch">Từ video lưu đầu tiên đến hóa đơn cuối cùng, OnePlan giữ tất cả ở cùng một chỗ.</p>
-      </div>
-      <div class="showcase reveal">
-        <div class="sc-stage">
-          <img class="sc-shot is-active" data-i="0" src="/assets/screens/Map-places.png" alt="Bản đồ địa điểm đã lưu trong OnePlan" />
-          <img class="sc-shot" data-i="1" src="/assets/screens/Boards.png" alt="Bộ sưu tập trong OnePlan" />
-          <img class="sc-shot" data-i="2" src="/assets/screens/Group-Plan.png" alt="Lịch trình từng ngày trong OnePlan" />
-          <img class="sc-shot" data-i="3" src="/assets/screens/Group.png" alt="Chuyến đi nhóm trong OnePlan" />
-          <img class="sc-shot" data-i="4" src="/assets/screens/Group-tnx.png" alt="Ngân sách chung trong OnePlan" />
-          <img class="sc-shot" data-i="5" src="/assets/screens/Passport.png" alt="Hộ chiếu chuyến đi trong OnePlan" />
-        </div>
-        <div class="sc-tabs" role="tablist">
-          <button class="sc-tab is-active" type="button" data-i="0"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-SsfjxCJh43Hr1dqzkbFWUGH3ICZQbH.png" alt="" /><span>Bản đồ</span></button>
-          <button class="sc-tab" type="button" data-i="1"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-6TJq3TblGrgJLKvMLFj3N2YcDEXG2A.png" alt="" /><span>Bộ sưu tập</span></button>
-          <button class="sc-tab" type="button" data-i="2"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png" alt="" /><span>Lịch trình</span></button>
-          <button class="sc-tab" type="button" data-i="3"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-3Tcm4ARJ1mH5XDzwlodI1ZfG6JdPQB.png" alt="" /><span>Nhóm</span></button>
-          <button class="sc-tab" type="button" data-i="4"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-r5QxxRu1dvIND6CpaRBYLTnJmCfzNM.png" alt="" /><span>Ngân sách</span></button>
-          <button class="sc-tab" type="button" data-i="5"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-YxxWewuwXdRncaZSbQNORwOieVOP39.png" alt="" /><span>Hộ chiếu</span></button>
-        </div>
-        <div class="sc-descs">
-          <p class="sc-desc is-active" data-i="0">Mọi nơi bạn lưu đều hiện trên <strong>một bản đồ</strong>, để cả chuyến đi gói gọn trong một cái nhìn.</p>
-          <p class="sc-desc" data-i="1">Gom địa điểm đã lưu vào <strong>Bộ sưu tập</strong> theo thành phố, phong cách hay chuyến đi, rồi chia sẻ cho người cùng đi.</p>
-          <p class="sc-desc" data-i="2">Kéo địa điểm vào <strong>lịch trình từng ngày</strong>, thêm giờ và ghi chú, rồi cứ thế dõi theo khi đi.</p>
-          <p class="sc-desc" data-i="3">Mời bạn bè vào chuyến đi và <strong>cùng nhau dựng kế hoạch</strong>, trực tiếp và đồng bộ.</p>
-          <p class="sc-desc" data-i="4">Theo dõi <strong>ai trả gì</strong> trong suốt chuyến, rồi chốt sổ chỉ trong một chạm ở cuối.</p>
-          <p class="sc-desc" data-i="5">Lưu giữ <strong>những nơi và chuyến đi bạn đã qua</strong>, một cuốn sổ lặng lẽ ghi lại mọi hành trình.</p>
-        </div>
-      </div>
-    </div>
-    </div>
-  </section>
-
-  <!-- JOURNAL PREVIEW -->
-  <section class="sec" id="journal">
-    <div class="wrap">
-      <div class="jp-head reveal">
-        <div>
-          <span class="chip">Nhật ký</span>
-          <h2 class="h2">Câu chuyện trên đường đi.</h2>
-        </div>
-        <a class="tlink" href="/vi/journal">Đọc Nhật ký <span class="ar">→</span></a>
-      </div>
-      <div class="jp-grid">
-        <a class="jpcard reveal" href="/vi/journal/dalat-3-days">
-          <span class="thumb"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-LvX93fWmyHYFqfMBpwlFBlbMnUOMWL.png" alt="" loading="lazy" /></span>
-          <span class="lbl">Lịch trình</span>
-          <h3>Đà Lạt 3 ngày thong thả</h3>
-        </a>
-        <a class="jpcard reveal" href="/vi/journal/linh-group-trips">
-          <span class="thumb"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-YrqVa0x5ihthU3qH35AT8XmMvboiGH.png" alt="" loading="lazy" /></span>
-          <span class="lbl">Phỏng vấn</span>
-          <h3>"Tôi lo hết mọi chuyến đi. Giờ tôi mới thật sự tận hưởng."</h3>
-        </a>
-        <a class="jpcard reveal" href="/vi/journal/art-of-the-slow-trip">
-          <span class="thumb"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-zk8KwTWVtOiCNfuY7MhvuW6j8Bgxwf.png" alt="" loading="lazy" /></span>
-          <span class="lbl">Nhật ký</span>
-          <h3>Nghệ thuật của chuyến đi chậm rãi, đẹp đẽ</h3>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="sec tight" id="loved">
-    <div class="wrap">
-      <div class="center reveal"><span class="chip">Người đi yêu thích</span><h2 class="h2" style="margin-top:12px">Bớt loạn, đi nhiều hơn.</h2></div>
-      <div class="tmoni">
-        <a class="tcard reveal" href="/vi/journal/minh-saved-videos">
-          <p class="tq">"Thư mục lưu của tôi có 300 video. Tôi chưa đến nơi nào."</p>
-          <p class="tby">Minh, biến video đã lưu thành chuyến đi thật</p>
-        </a>
-        <a class="tcard reveal" href="/vi/journal/linh-group-trips">
-          <p class="tq">"Tôi lo hết mọi chuyến đi. Giờ tôi mới thật sự tận hưởng."</p>
-          <p class="tby">Linh, người tổ chức chuyến nhóm</p>
-        </a>
-        <a class="tcard reveal" href="/vi/journal/trang-slow-travel">
-          <p class="tq">"Lên kế hoạch từng là bảng tính. Giờ là một phần của niềm vui."</p>
-          <p class="tby">Trang, mê đi chậm</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="sec" id="download">
-    <div class="wrap">
-      <div class="panel cta-panel reveal">
-        <span class="chip">Miễn phí để bắt đầu</span>
-        <h2 class="h-statement">Chuyến đi tiếp theo<br />bắt đầu từ đây.</h2>
-        <p class="sub center">Tải OnePlan và lên kế hoạch chuyến đầu tiên miễn phí. Nâng cấp chỉ khi bạn cần thêm.</p>
-        <a class="badge" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" aria-label="Tải OnePlan Travel trên App Store"><span class="apple-glyph" aria-hidden="true"></span><span><span class="b1">Tải về trên</span><span class="b2">App Store</span></span></a>
-        <div class="dl-qr"><img src="/assets/appstore-qr.png" width="132" height="132" alt="Mã QR để cài OnePlan từ App Store" loading="lazy" /><span>Đang dùng máy tính? Quét mã để cài trên điện thoại.</span></div>
-        <div class="dl-android needs-zalo" hidden>
-          <p class="dl-android-h">Android sắp ra mắt.</p>
-          <p class="dl-android-sub">Theo dõi Zalo, có bản Android là chúng tôi báo bạn ngay.</p>
-          <a class="op-zalo-btn" data-zalo data-loc="zalo" href="#" target="_blank" rel="noopener">Nhận thông báo qua Zalo</a>
-        </div>
-        <p class="hero-note no-zalo">Miễn phí trên iOS · Android sắp ra mắt</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="sec tight">
-    <div class="wrap">
-      <div class="center reveal"><h2 class="h2">Cần biết một chút</h2></div>
-      <div class="faq">
-        <div class="reveal"><p class="q">OnePlan có miễn phí không?</p><p class="a">Có, miễn phí để bắt đầu và lên kế hoạch những chuyến đầu tiên. Một số tính năng nâng cao thuộc gói nâng cấp tùy chọn.</p></div>
-        <div class="reveal"><p class="q">Có trên nền tảng nào?</p><p class="a">OnePlan hiện có trên iOS. Android sắp ra mắt.</p></div>
-        <div class="reveal"><p class="q">Có dùng cho chuyến đi nước ngoài không?</p><p class="a">Hoàn toàn được. Lên kế hoạch một chuyến cuối tuần gần nhà hay chuyến đi nhiều quốc gia, địa điểm, ngày và ngân sách đều trong một app.</p></div>
-        <div class="reveal"><p class="q">Lên kế hoạch cùng bạn bè được không?</p><p class="a">Được. Mời bất kỳ ai vào chuyến đi và cùng dựng kế hoạch theo thời gian thực, rồi chia chi phí ở cuối.</p></div>
-        <div class="reveal"><p class="q">Chia tiền khi đi du lịch nhóm thế nào?</p><p class="a">OnePlan tự động theo dõi ai trả gì trong suốt chuyến, rồi tính toán và chia tiền cho cả nhóm chỉ trong một chạm ở cuối chuyến.</p></div>
-      </div>
-    </div>
-  </section>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "vi",
-    "mainEntity": [
-      { "@type": "Question", "name": "OnePlan có miễn phí không?", "acceptedAnswer": { "@type": "Answer", "text": "Có, miễn phí để bắt đầu và lên kế hoạch những chuyến đầu tiên. Một số tính năng nâng cao thuộc gói nâng cấp tùy chọn." } },
-      { "@type": "Question", "name": "Có trên nền tảng nào?", "acceptedAnswer": { "@type": "Answer", "text": "OnePlan hiện có trên iOS. Android sắp ra mắt." } },
-      { "@type": "Question", "name": "Có dùng cho chuyến đi nước ngoài không?", "acceptedAnswer": { "@type": "Answer", "text": "Hoàn toàn được. Lên kế hoạch một chuyến cuối tuần gần nhà hay chuyến đi nhiều quốc gia, địa điểm, ngày và ngân sách đều trong một app." } },
-      { "@type": "Question", "name": "Lên kế hoạch cùng bạn bè được không?", "acceptedAnswer": { "@type": "Answer", "text": "Được. Mời bất kỳ ai vào chuyến đi và cùng dựng kế hoạch theo thời gian thực, rồi chia chi phí ở cuối." } },
-      { "@type": "Question", "name": "Chia tiền khi đi du lịch nhóm thế nào?", "acceptedAnswer": { "@type": "Answer", "text": "OnePlan tự động theo dõi ai trả gì trong suốt chuyến, rồi tính toán và chia tiền cho cả nhóm chỉ trong một chạm ở cuối chuyến." } }
-    ]
-  }
-  </script>
+  <section class="download section-pad" id="download" aria-labelledby="download-title"><div class="download-photos" aria-hidden="true"><img class="download-photo left-photo" src="/assets/oneplan/travel-profile.webp" alt="" loading="lazy"><img class="download-photo right-photo" src="/assets/oneplan/travel-split.webp" alt="" loading="lazy"></div><div class="download-content reveal"><img class="app-icon" src="/assets/logo-icon.png" alt="OnePlan" width="68" height="68" loading="lazy"><span class="eyebrow">CÂU CHUYỆN TIẾP THEO BẮT ĐẦU TỪ ĐÂY.</span><h2 id="download-title" data-word-reveal>Bạn đồng hành.<br>Nơi muốn đến.<br>OnePlan.</h2><p>Bớt lo kế hoạch. Trọn vẹn trải nghiệm.</p><a class="app-store" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener"><span class="apple-logo"></span><span><small>Tải về trên</small>App Store</span><svg><use href="#i-arrow"/></svg></a><span class="download-note">Bắt đầu miễn phí trên iOS · Sắp có trên Android</span></div></section>
 </main>
-
-<footer class="foot">
-  <div class="foot-in">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <span class="b"><img src="/assets/logo-icon.png" width="34" height="34" alt="" />OnePlan</span>
-        <p>Lưu những nơi bạn yêu, cùng nhau lên lịch trình, và chia chi phí. Bớt lo, đi nhiều hơn.</p>
-        <a class="badge" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" aria-label="Tải OnePlan Travel trên App Store"><span class="apple-glyph" aria-hidden="true"></span><span><span class="b1">Tải về trên</span><span class="b2">App Store</span></span></a>
-      </div>
-      <div class="foot-right">
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h4>Sản phẩm</h4>
-          <a href="#how">Cách hoạt động</a>
-          <a href="/vi/journal">Nhật ký</a>
-          <a href="/brand">Brand kit</a>
-          <a href="#download">Tải ứng dụng</a>
-        </div>
-        <div class="foot-col">
-          <h4>Pháp lý</h4>
-          <a href="/vi/privacy-policy">Quyền riêng tư</a>
-          <a href="/vi/termandconditions">Điều khoản</a>
-        </div>
-      </div>
-        <a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel, một nơi cho mọi thứ của chuyến du lịch nhóm | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a>
-        <a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="Thứ hạng OnePlan Travel hằng ngày trên Unikorn.vn" width="264" height="64" style="display:block" /></a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 OnePlan Travel</span>
-      <nav class="foot-social" aria-label="Mạng xã hội">
-        <a href="https://www.instagram.com/oneplan_travel/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
-        <a href="https://www.threads.com/@oneplan_travel" target="_blank" rel="noopener" aria-label="Threads"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.781 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.751-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.74-1.757-.502-.584-1.279-.876-2.309-.876h-.005c-.84 0-2.046.246-2.838 1.481l-1.835-1.215c1.064-1.658 2.789-2.587 4.668-2.587h.011c3.142.02 5.013 1.965 5.198 5.353.107.058.213.118.317.18 1.476.876 2.553 2.16 3.114 3.692.766 2.094.85 5.502-1.93 8.276-2.123 2.114-4.7 3.07-8.346 3.094zm1.092-8.476c-.32 0-.646.01-.979.029-1.84.103-2.987.952-2.917 2.163.073 1.27 1.474 1.861 2.823 1.787 1.241-.067 2.871-.567 3.143-3.683a10.31 10.31 0 0 0-2.07-.296z"/></svg></a>
-        <a href="https://t.me/oneplanapp" target="_blank" rel="noopener" aria-label="Telegram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
-        <a href="https://www.tiktok.com/@oneplantravel" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-      </nav>
-      <span>Làm bằng tình yêu tại Việt Nam</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function(){
-  var nav = document.getElementById('nav');
-  var onScroll = function(){ if(window.scrollY > 40) nav.classList.add('solid'); else nav.classList.remove('solid'); };
-  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
-
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els = [].slice.call(document.querySelectorAll('.reveal'));
-  if (reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); }
-  else {
-    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); }, {threshold:.12, rootMargin:'0px 0px -7% 0px'});
-    els.forEach(function(e){ io.observe(e); });
-  }
-
-  // casa-style scroll word reel
-  var reel = document.getElementById('reel');
-  if (reel && !reduce){
-    var rlist = reel.querySelector('.canlist');
-    var rwrap = reel.querySelector('.canlist-wrap');
-    var rstick = reel.querySelector('.canstick');
-    var ritems = rlist.children, rn = ritems.length;
-    var rbgs = reel.querySelectorAll('.canbg img');
-    var rTop = 0, rDist = 1, rWrapH = 0, rCenters = [];
-    var rTargetY = 0, rCurY = 0, rRaf = null, rIdx = -1;
-    // Measure layout once (and on resize/load), never inside the scroll handler,
-    // so scrolling does no layout reads and cannot thrash.
-    var rmeasure = function(){
-      rTop = reel.getBoundingClientRect().top + window.scrollY;
-      rDist = Math.max(reel.offsetHeight - rstick.offsetHeight, 1);
-      rWrapH = rwrap.clientHeight;
-      rCenters = [];
-      for (var i = 0; i < rn; i++){ rCenters.push(ritems[i].offsetTop + ritems[i].offsetHeight / 2); }
-    };
-    // Progress is driven by scrollY (document space), so the mobile address bar
-    // showing/hiding does not shift it. Interpolating between line centres keeps
-    // wrapped (two-row) lines aligned.
-    var rcompute = function(){
-      var p = Math.min(Math.max((window.scrollY - rTop) / rDist, 0), 1);
-      var idxF = p * (rn - 1), idx = Math.round(idxF);
-      var i0 = Math.floor(idxF), i1 = Math.min(i0 + 1, rn - 1), frac = idxF - i0;
-      rTargetY = rWrapH / 2 - (rCenters[i0] + (rCenters[i1] - rCenters[i0]) * frac);
-      if (idx !== rIdx){
-        rIdx = idx;
-        for (var i = 0; i < rn; i++){ ritems[i].classList.toggle('on', i === idx); }
-        for (var b = 0; b < rbgs.length; b++){ rbgs[b].classList.toggle('is-active', b === idx); }
-      }
-    };
-    // Ease the list toward the target each frame (gentle delay, GPU transform).
-    var rtick = function(){
-      rCurY += (rTargetY - rCurY) * 0.18;
-      if (Math.abs(rTargetY - rCurY) < 0.4){ rCurY = rTargetY; rRaf = null; }
-      else { rRaf = requestAnimationFrame(rtick); }
-      rlist.style.transform = 'translate3d(0,' + rCurY + 'px,0)';
-    };
-    var ronscroll = function(){ rcompute(); if (rRaf === null){ rRaf = requestAnimationFrame(rtick); } };
-    rmeasure(); rcompute(); rCurY = rTargetY;
-    rlist.style.transform = 'translate3d(0,' + rCurY + 'px,0)';
-    window.addEventListener('scroll', ronscroll, {passive:true});
-    window.addEventListener('resize', function(){ rmeasure(); ronscroll(); });
-    window.addEventListener('load', function(){ rmeasure(); ronscroll(); });
-  }
-
-  // tabbed feature showcase
-  var sc = document.querySelector('.showcase');
-  if (sc){
-    var sctabs = [].slice.call(sc.querySelectorAll('.sc-tab'));
-    var scshots = [].slice.call(sc.querySelectorAll('.sc-shot'));
-    var scdescs = [].slice.call(sc.querySelectorAll('.sc-desc'));
-    var scstrip = sc.querySelector('.sc-tabs');
-    var sccur = -1;
-    var scsetActive = function(i){
-      if (i === sccur) return;
-      sccur = i;
-      var key = String(i);
-      sctabs.forEach(function(x){ x.classList.toggle('is-active', x.getAttribute('data-i') === key); });
-      scshots.forEach(function(s){ s.classList.toggle('is-active', s.getAttribute('data-i') === key); });
-      scdescs.forEach(function(d){ d.classList.toggle('is-active', d.getAttribute('data-i') === key); });
-      // keep the active tab in view when the strip overflows (mobile)
-      if (scstrip && sctabs[i]){
-        var at = sctabs[i];
-        scstrip.scrollTo({ left: at.offsetLeft - (scstrip.clientWidth - at.clientWidth) / 2, behavior: 'smooth' });
-      }
-    };
-    sctabs.forEach(function(t){
-      t.addEventListener('click', function(){ scsetActive(parseInt(t.getAttribute('data-i'), 10)); });
-    });
-
-    // scroll-pinned tab advance: scrolling through the pinned section focuses
-    // each feature in turn (desktop and mobile)
-    var scsec = document.getElementById('features');
-    if (scsec){
-      var scupdate = function(){
-        if (reduce) return;
-        var dist = scsec.offsetHeight - window.innerHeight;
-        if (dist <= 0) return;
-        var p = Math.min(Math.max(-scsec.getBoundingClientRect().top / dist, 0), 1);
-        scsetActive(Math.round(p * (sctabs.length - 1)));
-      };
-      scupdate();
-      window.addEventListener('scroll', scupdate, {passive:true});
-      window.addEventListener('resize', scupdate);
-    }
-  }
-})();
-</script>
-<script defer src="/cta.js"></script>
-<script defer src="/_vercel/speed-insights/script.js"></script>
-<script defer src="/_vercel/insights/script.js"></script>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="#home"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>Cho mọi nơi bạn muốn đến.<br>Cùng những người bạn muốn đi cùng.</p><div class="footer-links"><a href="/vi/journal/">Nhật ký</a><a href="/vi/brand/">Bộ nhận diện</a><a href="/vi/privacy-policy/">Bảo mật</a><a href="/vi/termandconditions/">Điều khoản</a><a href="/" lang="en">English ↗</a></div></div><div class="footer-badges" aria-label="OnePlan trên các cộng đồng sản phẩm"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel trên Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="Xếp hạng OnePlan Travel trên Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Bớt lo kế hoạch. Thêm vui chuyến đi.</span><a href="#home">Về đầu trang ↑</a></div></footer>
 </body>
 </html>

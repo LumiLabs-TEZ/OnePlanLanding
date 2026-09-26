@@ -1,1 +1,7 @@
 .DS_Store
+
+# Local design-reference snapshot; not used by the live OnePlan site.
+/assets/reference/
+/reference-preview/
+.vercel
+.env*

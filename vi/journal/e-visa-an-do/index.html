@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/vi/journal/e-visa-an-do" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -88,44 +85,60 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/vi"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Chính"><a class="on" href="/vi/journal">Nhật ký</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Ngôn ngữ"><a href="/journal/e-visa-an-do" hreflang="en">EN</a><a class="on" href="/vi/journal/e-visa-an-do" hreflang="vi">VI</a></div>
-      <a class="get" href="/vi#download">Tải ứng dụng</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Điều hướng chính">
+ <a class="wordmark" href="/vi/" aria-label="Trang chủ OnePlan"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/vi/">Trang chủ</a><a href="/vi/journal/" class="active" aria-current="page">Nhật ký</a><a href="/vi/journal/?category=trip#articles">Lịch trình</a><a href="/vi/journal/?category=guide#articles">Cẩm nang</a></div>
+ <a class="journal-language" href="/journal/e-visa-an-do/" lang="en" aria-label="Read this article in English">EN</a>
+ <a class="nav-cta" href="/vi/#download">Tải OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/vi/">Trang chủ</a><a href="/vi/journal/">Nhật ký</a><a href="/vi/journal/?category=trip#articles">Lịch trình</a><a href="/vi/journal/?category=guide#articles">Cẩm nang</a><a href="/vi/journal/?category=story#articles">Câu chuyện</a><a href="/journal/e-visa-an-do/" lang="en">English ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/vi/journal">← Nhật ký</a>
     <p class="art-cat">Visa</p>
-    <h1>Hướng dẫn làm e-visa Ấn Độ</h1>
+    <h1 data-word-reveal>Hướng dẫn làm e-visa Ấn Độ</h1>
     <div class="art-meta"><span>Bởi đội ngũ OnePlan</span><span class="dot">·</span><span>Tháng 6, 2026</span><span class="dot">·</span><span>7 phút đọc</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cung điện Hawa Mahal màu hồng ở Jaipur, Ấn Độ rực sáng dưới nắng ban ngày" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/e-visa-an-do.webp" fetchpriority="high" alt="Cung điện Hawa Mahal màu hồng ở Jaipur, Ấn Độ rực sáng dưới nắng ban ngày" /></div>
 
     <div class="art-body">
 <p class="lead">Có một buổi tối, bạn ngồi co ro trước màn hình, tab trình duyệt mở đầy: vé máy bay đi Delhi đang rẻ bất ngờ, một video Reels quay đền Taj Mahal lúc bình minh, và ngay bên cạnh là cái dòng chữ làm bạn chùn tay, "thủ tục visa Ấn Độ". Tự nhiên thấy nản. Hình dung ra cảnh xếp hàng ở đại sứ quán, cầm xấp giấy tờ, xin nghỉ làm nửa ngày. Tin vui là phần lớn nỗi sợ đó không còn đúng nữa.</p>
 <p>Bây giờ, với mục đích du lịch, bạn có thể xin visa Ấn Độ hoàn toàn qua mạng, gọi là e-visa. Không cần đến đại sứ quán, không cần nộp hộ chiếu gốc cho ai giữ. Bài này mình đi cùng bạn qua từng bước, để cái dòng "thủ tục visa" kia thôi làm bạn sợ.</p>
 
-<h2>E-visa Ấn Độ là gì</h2>
+<h2 data-word-reveal>E-visa Ấn Độ là gì</h2>
 <p>Nói ngắn gọn, e-visa là visa điện tử. Bạn nộp đơn online và được cấp online, tất cả nằm gọn trong email và một tờ giấy bạn tự in ra. Không có con dấu nào đóng thẳng vào hộ chiếu trước khi đi, không có buổi phỏng vấn, không phải gửi cuốn hộ chiếu của mình đi đâu cả.</p>
 <p>Với khách du lịch, đây thật sự là một bước nhẹ nhõm. Bạn ngồi ở nhà, mặc áo thun quần đùi, vừa uống trà vừa điền đơn. Xong thì chờ email. Cảm giác giống đặt vé hơn là đi làm thủ tục.</p>
 <blockquote>Điều quan trọng nhất không nằm ở chỗ điền đơn khó hay dễ, mà ở chỗ bạn vào đúng trang web chính thức của chính phủ Ấn Độ.</blockquote>
 
 <p class="art-midcta">Đang lên kế hoạch cho chuyến của mình? Lưu địa điểm, dựng lịch trình và chia tiền trong OnePlan, miễn phí để bắt đầu. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Tải OnePlan →</a></p>
-      <h2>Chỉ nộp trên trang chính thức của chính phủ Ấn Độ</h2>
+      <h2 data-word-reveal>Chỉ nộp trên trang chính thức của chính phủ Ấn Độ</h2>
 <p>Mình nói luôn điều quan trọng nhất ngay từ đầu, vì nó đáng để bạn nhớ kỹ. Đơn e-visa chỉ nên nộp trên cổng chính thức của chính phủ Ấn Độ. Trên mạng có rất nhiều trang trông na ná, đặt tên gần giống, chạy quảng cáo nằm ngay đầu kết quả tìm kiếm. Có trang là dịch vụ trung gian thu thêm tiền, có trang là lừa đảo để moi thông tin và tiền của bạn.</p>
 <p>Nguyên tắc của mình đơn giản thôi. Trước khi gõ bất kỳ thông tin cá nhân nào, hãy dừng lại một nhịp và nhìn kỹ địa chỉ trang web. Đừng bấm vội vào quảng cáo trên cùng. Nếu một trang đòi trả gấp nhiều lần mức bình thường, hoặc hứa "nhanh thần tốc", "bao đậu", thì đó là dấu hiệu nên rời đi. Lệ phí thật được trả thẳng cho cổng chính thức, không qua tay ai.</p>
 
-<h2>Trước khi ngồi vào điền đơn, chuẩn bị sẵn vài thứ</h2>
+<h2 data-word-reveal>Trước khi ngồi vào điền đơn, chuẩn bị sẵn vài thứ</h2>
 <p>Để cả quá trình trôi một mạch, bạn nên chuẩn bị trước mấy món này, đỡ phải đứng dậy tìm giữa chừng:</p>
 <ul>
 <li><strong>Hộ chiếu</strong> còn hạn, và còn trang trống để đóng dấu khi nhập cảnh.</li>
@@ -135,7 +148,7 @@
 </ul>
 <p>Chuẩn bị xong mấy thứ này rồi thì phần điền đơn nhẹ tênh, chỉ là gõ lại thông tin và tải file lên.</p>
 
-<h2>Các bước nộp đơn, từng cái một</h2>
+<h2 data-word-reveal>Các bước nộp đơn, từng cái một</h2>
 <p>Khi đã vào đúng cổng chính thức, luồng làm nhìn chung sẽ như thế này:</p>
 <ol>
 <li><strong>Điền đơn online.</strong> Nhập thông tin cá nhân, thông tin hộ chiếu và vài câu hỏi về chuyến đi. Cứ điền thong thả, đối chiếu với hộ chiếu cho khớp từng chữ, nhất là họ tên và số hộ chiếu.</li>
@@ -146,12 +159,12 @@
 </ol>
 <p>Vậy thôi. Đọc thì thấy dài, nhưng làm thật thì giống điền một biểu mẫu rồi đợi mail, không có gì ghê gớm.</p>
 
-<h2>Mấy điều nhỏ nên nhớ</h2>
+<h2 data-word-reveal>Mấy điều nhỏ nên nhớ</h2>
 <p>Vài lưu ý từ kinh nghiệm, để chuyến đi của bạn bớt một nỗi lo không đáng có. Đừng để sát ngày mới nộp. Hãy xin trước ngày bay vài ngày, chừa khoảng đệm cho khâu xử lý, lỡ có gì cần bổ sung thì vẫn kịp xoay. Bạn cũng nên biết rằng e-visa chỉ cho phép nhập cảnh qua một số sân bay và cảng biển được chỉ định, nên khi đặt vé, nhớ liếc xem điểm đến của mình có nằm trong danh sách đó không.</p>
 <p>Và quan trọng nữa, hãy giữ cả hai bản. Lưu email xác nhận trong điện thoại, đồng thời cầm theo bản in trên giấy. Pin có thể hết, mạng có thể chập chờn, nhưng tờ giấy trong túi thì luôn ở đó.</p>
 <p>Một điều cuối, cũng là điều mình muốn bạn nhớ nhất. Các quy định như thời hạn visa, mức lệ phí, số lần được nhập cảnh đều có thể thay đổi theo thời gian. Vì thế, mình cố ý không ghi con số cụ thể ở đây. Trước khi nộp, bạn hãy vào cổng e-visa chính thức kiểm tra lại thông tin mới nhất. Năm phút đọc kỹ trên trang chính thống sẽ tiết kiệm cho bạn rất nhiều phiền toái về sau.</p>
 
-<h2>Lo xong visa rồi, tới phần vui</h2>
+<h2 data-word-reveal>Lo xong visa rồi, tới phần vui</h2>
 <p>Khi tờ e-visa đã nằm yên trong túi hồ sơ, phần đáng sợ nhất coi như xong. Còn lại toàn là phần dễ thương: chọn xem đi đâu, ăn gì, ngủ ở đâu. Cái video Taj Mahal lúc bình minh, cái quán trà sữa masala ai đó vừa khoe, mấy con hẻm bạn lỡ thương qua màn hình, giờ là lúc gom chúng lại thành một hành trình thật. Nếu đi cùng nhóm bạn, một cái app như OnePlan có thể giúp cả nhóm cùng thả ghim lên bản đồ, chia ngày và chia tiền cho nhẹ đầu. Nhưng đó là chuyện của bước sau. Còn bây giờ, chúc bạn điền đơn suôn sẻ, và hẹn gặp ở Ấn Độ.</p>
     </div>
   </article>
@@ -163,7 +176,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Câu hỏi thường gặp</h2>
+    <h2 data-word-reveal>Câu hỏi thường gặp</h2>
     <div class="art-body">
       <p class="q"><strong>E-visa Ấn Độ là gì?</strong></p>
       <p>Là visa điện tử, bạn nộp đơn và được cấp hoàn toàn qua mạng. Không cần đến đại sứ quán, không phỏng vấn, không phải gửi hộ chiếu gốc đi đâu. Visa được gửi qua email, bạn in ra và mang theo khi nhập cảnh.</p>
@@ -184,14 +197,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Lên kế hoạch ít hơn. Đi nhiều hơn.</span>
-    <span class="links"><a href="/vi">Trang chủ</a><a href="/vi/journal">Nhật ký</a><a href="/vi/privacy-policy">Bảo mật</a><a href="/vi/termandconditions">Điều khoản</a></span>
-  </div>
-</footer>
+<footer lang="vi" class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/vi/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>Cho mọi nơi bạn muốn đến.<br>Cùng những người bạn muốn đi cùng.</p><div class="footer-links"><a href="/vi/journal/">Nhật ký</a><a href="/vi/brand/">Bộ nhận diện</a><a href="/vi/privacy-policy/">Bảo mật</a><a href="/vi/termandconditions/">Điều khoản</a><a href="/" lang="en">English ↗</a></div></div><div class="footer-badges" aria-label="OnePlan trên các cộng đồng sản phẩm"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel trên Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="Xếp hạng OnePlan Travel trên Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Bớt lo kế hoạch. Thêm vui chuyến đi.</span><a href="/vi/">Về đầu trang ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

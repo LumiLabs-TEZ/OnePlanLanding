@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/journal/healing-xa-stress" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1755289445801-909284214cde?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -72,42 +69,58 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Primary"><a class="on" href="/journal">Journal</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Language"><a class="on" href="/journal/healing-xa-stress" hreflang="en">EN</a><a href="/vi/journal/healing-xa-stress" hreflang="vi">VI</a></div>
-      <a class="get" href="/#download">Get the app</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Main navigation">
+ <a class="wordmark" href="/" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/">Home</a><a href="/journal/" class="active" aria-current="page">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a></div>
+ <a class="journal-language" href="/vi/journal/healing-xa-stress/" lang="vi" aria-label="Read the Journal in Vietnamese">VI</a>
+ <a class="nav-cta" href="/#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/">Home</a><a href="/journal/">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a><a href="/journal/?category=story#articles">Stories</a><a href="/vi/journal/healing-xa-stress/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/journal">← Journal</a>
     <p class="art-cat">Story</p>
-    <h1>Burned Out After a Hard Month: Where Do You Go to Heal?</h1>
+    <h1 data-word-reveal>Burned Out After a Hard Month: Where Do You Go to Heal?</h1>
     <div class="art-meta"><span>By the OnePlan team</span><span class="dot">·</span><span>June 2026</span><span class="dot">·</span><span>8 min read</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1755289445801-909284214cde?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="A hammock between palm trees on a sunny bright tropical beach in clear daylight" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/healing-xa-stress.webp" fetchpriority="high" alt="A hammock between palm trees on a sunny bright tropical beach in clear daylight" /></div>
 
     <div class="art-body">
 <p class="lead">You know that Sunday-evening feeling. The sky hasn't even gone fully dark yet, but there's already a small weight sitting in your chest. Work messages keep blinking in your head even though your phone is face down. This past month you ran flat out, one deadline bleeding into the next meeting, an inbox that fills back up no matter how much you clear. By now you're not tired in a sleepy way, it's something deeper than that, the running-on-empty kind, the running-on-fumes kind. And you sit there wondering: maybe I should go somewhere for a few days? But where do you go that's actually healing?</p>
 
 <p>I'm writing this for exactly that moment of yours. Not to hand you another long "must-see" list, because honestly, when you're this drained, a packed itinerary feels just as scary as another work week. I just want to sit down next to you, make something warm to drink, and think it through with you: what does real rest actually look like, and where should you go to find it.</p>
 
-<h2>Healing isn't doing it all, it's giving yourself permission to slow down</h2>
+<h2 data-word-reveal>Healing isn't doing it all, it's giving yourself permission to slow down</h2>
 
 <p>There's a very common misunderstanding, the idea that a healing trip has to be grand. You have to fly far, check in at a dozen spots, come home with a gorgeous photo album for everyone to admire. But if you pay attention, that kind of trip often leaves you more worn out. You get home, completely spent, and realize you now need a holiday to recover from your holiday.</p>
 
 <p>For me, healing is simply permission. Permission to slow down. Permission to sleep one morning until you wake up on your own, no alarm. Permission to sit still in one place, looking off into the distance, without feeling guilty that you're "wasting time". Healing isn't about adding something, it's about subtracting. Fewer deadlines, fewer notifications, less of that you-must-always-be-doing-something feeling. Once you see it that way, you'll feel a lot lighter, because it turns out you don't need to try nearly as hard as you thought.</p>
 
 <p class="art-midcta">Planning a trip of your own? Save places, build the days and split costs in OnePlan, free to start. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Get OnePlan →</a></p>
-      <h2>Where should you go? A few directions for your mood</h2>
+      <h2 data-word-reveal>Where should you go? A few directions for your mood</h2>
 
 <p>Everyone gets tired in their own way, so the place that restores you is different too. Instead of just handing you an address, I want to invite you to listen for what your heart actually needs, then choose from there.</p>
 
@@ -127,7 +140,7 @@
 
 <p>And if this month you're short on both time and money, that's perfectly fine too. Healing doesn't require packing a suitcase. A staycation right in your own city, booking a small cozy hotel, switching off the laptop, and living slow for two days, that's enough to let you breathe. Or simpler still: one day at home where you actually rest, no email, a long nap, cooking something you love, finally reading that book you keep putting down. It's not about how far you go, it's about whether you truly let yourself disconnect.</p>
 
-<h2>How to actually rest once you get there</h2>
+<h2 data-word-reveal>How to actually rest once you get there</h2>
 
 <p>This is the part a lot of people forget. You go to all the trouble of traveling, but your head stays back at the office. For the trip to really heal you, there are a few small things worth doing.</p>
 
@@ -137,7 +150,7 @@
 
 <p>Third, sleep your fill. It sounds simple, yet it's the thing we're most starved of. A long sleep with no alarm is sometimes the biggest gift you can give yourself. Then eat something genuinely good, a meal you linger over rather than wolf down to get it over with. And importantly, put the phone down for a while. Not deleting apps or forcing some grand detox, just letting your eyes and mind rest, so you're actually present where you're standing instead of skimming past it through a pane of glass.</p>
 
-<h2>Healing doesn't need to be far, or cost a lot</h2>
+<h2 data-word-reveal>Healing doesn't need to be far, or cost a lot</h2>
 
 <p>If there's one thing I want you to carry away from this, it's this: you deserve to rest, and resting doesn't have to be grand or expensive to "count". A trip to a nearby beach, a night in a small town, or even just one Sunday where you truly let go, all of it can heal you if you let your heart settle.</p>
 
@@ -152,7 +165,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Frequently asked questions</h2>
+    <h2 data-word-reveal>Frequently asked questions</h2>
     <div class="art-body">
       <p class="q"><strong>Does a healing trip have to be far away and expensive?</strong></p>
       <p>Not at all. Healing isn't measured by how far you go or how much you spend, it's measured by whether you truly let yourself disconnect and rest. A trip to a nearby beach, a night in a small town, a staycation right in your own city, or even one Sunday at home with email off and a long nap, all of it can heal you if you let your heart settle.</p>
@@ -169,14 +182,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Plan less. Trip more.</span>
-    <span class="links"><a href="/">Home</a><a href="/journal">Journal</a><a href="/privacy-policy">Privacy</a><a href="/termandconditions">Terms</a></span>
-  </div>
-</footer>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="/">Back to top ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

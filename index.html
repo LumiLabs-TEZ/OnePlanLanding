@@ -1,805 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>OnePlan Travel, Group Trip Planner &amp; Expense Splitter</title>
-<meta name="description" content="OnePlan Travel is the group travel app that turns saved videos into real places, day-by-day plans, and split expenses with friends. Plan less, trip more." />
-<meta property="zalo-platform-site-verification" content="GVMo59t4EnaRkv4kpeGA2WoXk1NWrs9FC3So" />
-<meta name="theme-color" content="#ffffff" />
-<link rel="canonical" href="https://www.oneplan.space/" />
-<link rel="alternate" hreflang="en" href="https://www.oneplan.space/" />
-<link rel="alternate" hreflang="vi" href="https://www.oneplan.space/vi" />
-<link rel="alternate" hreflang="x-default" href="https://www.oneplan.space/" />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
-<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png" />
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-<meta name="apple-itunes-app" content="app-id=6761648165" />
-<meta property="og:title" content="OnePlan Travel · Plan less. Trip more." />
-<meta property="og:description" content="Save places from videos, build Boards, plan with friends, and split expenses. All in one app." />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://www.oneplan.space/" />
-<meta property="og:site_name" content="OnePlan Travel" />
-<meta property="og:image" content="https://www.oneplan.space/assets/Thumbnail.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="OnePlan Travel · Plan less. Trip more." />
-<meta name="twitter:description" content="Save places from videos, build Boards, plan with friends, and split expenses. All in one app." />
-<meta name="twitter:image" content="https://www.oneplan.space/assets/Thumbnail.jpg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-
-<style>
-/* ===== OnePlan × getcasa-style, warm off-white panels, serif headlines, single blue accent ===== */
-:root{
-  --f-display:"Averia Serif Libre", Georgia, "Times New Roman", serif;
-  --f-text:"Inter", "SF Pro Text", Helvetica, Arial, sans-serif;
-  --ink:#282828; --ink-2:#5f5f57; --ink-3:#8d8d84;
-  --off:#f8f8f1; --line:#ece9dd; --canvas:#fff;
-  --primary:#0066cc; --primary-2:#005ab3; --primary-tint:#eef4fc;
-  --foot:#2a2a26; --foot-line:rgba(255,255,255,.16);
-  --pill:9999px; --r-panel:40px; --r-card:26px;
-  --section:clamp(72px,9vw,128px);
-  --wrap:1200px;
-}
-*,*::before,*::after{ box-sizing:border-box }
-html{ -webkit-text-size-adjust:100%; scroll-behavior:smooth; scrollbar-width:none; -ms-overflow-style:none }
-::-webkit-scrollbar{ width:0; height:0; background:transparent }
-@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto } }
-body{ margin:0; background:var(--canvas); color:var(--ink); font-family:var(--f-text); font-size:17px; line-height:1.6; letter-spacing:-.006em; -webkit-font-smoothing:antialiased; overflow-x:hidden }
-img{ max-width:100%; display:block }
-a{ color:inherit; text-decoration:none }
-button{ font-family:inherit }
-:focus-visible{ outline:2px solid var(--primary); outline-offset:3px; border-radius:8px }
-.wrap{ max-width:var(--wrap); margin:0 auto; padding:0 24px }
-.wrap.narrow{ max-width:760px }
-
-/* type */
-.h-hero{ font-family:var(--f-display); font-weight:400; font-size:clamp(42px,6.6vw,74px); line-height:1.03; letter-spacing:-.03em; margin:0 }
-.h-statement{ font-family:var(--f-display); font-weight:400; font-size:clamp(40px,6.4vw,76px); line-height:1.0; letter-spacing:-.03em; margin:0; color:var(--ink) }
-.h2{ font-family:var(--f-display); font-weight:400; font-size:clamp(29px,3.7vw,44px); line-height:1.12; letter-spacing:-.022em; margin:0; color:var(--ink) }
-.sub{ font-family:var(--f-text); font-weight:400; font-size:clamp(17px,1.55vw,20px); line-height:1.55; color:var(--ink-2); margin:0 }
-.body{ font-size:18px; line-height:1.65; color:var(--ink-2); margin:0 }
-.body strong{ color:var(--ink); font-weight:600 }
-.center{ text-align:center } .center .sub{ margin-left:auto; margin-right:auto }
-
-/* chips + links + buttons */
-.chip{ display:inline-flex; align-items:center; gap:7px; font-family:var(--f-text); font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.09em; color:var(--primary); background:var(--primary-tint); border-radius:var(--pill); padding:7px 14px }
-.btn{ display:inline-flex; align-items:center; gap:8px; font-family:var(--f-text); font-weight:500; font-size:15px; line-height:1; border-radius:var(--pill); padding:13px 22px; border:1px solid transparent; cursor:pointer; transition:transform .12s, background .2s, color .2s, border-color .2s, box-shadow .2s; white-space:nowrap }
-.btn .ar{ font-size:16px; transition:transform .18s }
-.btn:hover .ar{ transform:translateX(3px) }
-.btn-primary{ background:var(--primary); color:#fff }
-.btn-primary:hover{ background:var(--primary-2); box-shadow:0 10px 24px rgba(0,102,204,.26) }
-.btn-primary:active{ transform:scale(.97) }
-.btn-ghost{ background:transparent; color:var(--ink); border-color:rgba(40,40,40,.18) }
-.btn-ghost:hover{ border-color:var(--ink); background:rgba(40,40,40,.04) }
-.btn-light{ background:#fff; color:var(--ink) }
-.btn-light:hover{ background:#f1f1ea; box-shadow:0 12px 30px rgba(0,0,0,.22) }
-.btn-lg{ font-size:16px; padding:16px 28px }
-.tlink{ display:inline-flex; align-items:center; gap:6px; font-family:var(--f-text); font-weight:500; font-size:16px; color:var(--primary); cursor:pointer }
-.tlink .ar{ transition:transform .18s } .tlink:hover .ar{ transform:translateX(4px) }
-.badge{ display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:#fff; border-radius:14px; padding:13px 22px; transition:transform .12s, background .2s }
-.badge:hover{ background:#000 } .badge:active{ transform:scale(.98) }
-.badge .b1{ font-size:10px; opacity:.72; display:block; line-height:1.2 } .badge .b2{ font-weight:600; font-size:15px; display:block }
-.apple-glyph{ width:18px; height:22px; flex:none; background:currentColor; -webkit-mask:url(/assets/Apple-logo.svg) no-repeat center/contain; mask:url(/assets/Apple-logo.svg) no-repeat center/contain }
-
-/* nav */
-.nav{ position:fixed; top:0; left:0; right:0; z-index:60; transition:background .3s, border-color .3s, box-shadow .3s; border-bottom:1px solid transparent }
-.nav-in{ position:relative; max-width:1320px; margin:0 auto; padding:16px 26px; display:flex; align-items:center; justify-content:space-between; gap:16px }
-.nav-center{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; align-items:center; gap:26px }
-.brand{ display:flex; align-items:center; gap:10px; font-family:var(--f-display); font-size:22px; color:#fff; transition:color .3s }
-.brand img{ width:34px; height:34px; border-radius:9px }
-.nav-right{ display:flex; align-items:center; gap:14px }
-.navlink{ font-size:15px; font-weight:500; color:rgba(255,255,255,.92); transition:color .2s, opacity .2s; opacity:.92 }
-.navlink:hover{ opacity:1 }
-.langtog{ display:inline-flex; align-items:center; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28); border-radius:var(--pill); padding:2px; gap:2px }
-.langtog a{ font-size:11px; font-weight:600; color:rgba(255,255,255,.8); border-radius:var(--pill); padding:4px 10px; transition:color .2s, background .2s }
-.langtog a.on{ background:#fff; color:var(--ink) }
-.nav.solid{ background:rgba(255,255,255,.85); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); border-bottom-color:var(--line) }
-.nav.solid .brand{ color:var(--ink) }
-.nav.solid .navlink{ color:var(--ink); opacity:.78 } .nav.solid .navlink:hover{ opacity:1; color:var(--primary) }
-.nav.solid .langtog{ background:rgba(40,40,40,.05); border-color:var(--line) }
-.nav.solid .langtog a{ color:var(--ink-3) } .nav.solid .langtog a.on{ background:#fff; color:var(--ink); box-shadow:0 1px 3px rgba(0,0,0,.12) }
-/* hamburger (mobile) - white on dark hero, dark when solid/open */
-.navtog{ display:none; position:relative; width:42px; height:42px; flex:none; border:1px solid rgba(255,255,255,.35); border-radius:12px; background:rgba(255,255,255,.12); cursor:pointer; padding:0 }
-.navtog .nbar{ position:absolute; left:10px; right:10px; height:2px; background:#fff; border-radius:2px; transition:transform .28s cubic-bezier(.34,1.56,.64,1), opacity .18s, background .3s }
-.navtog .nbar:nth-child(1){ top:14px } .navtog .nbar:nth-child(2){ top:20px } .navtog .nbar:nth-child(3){ top:26px }
-.nav.solid .navtog, .nav.open .navtog{ border-color:var(--line); background:#fff }
-.nav.solid .navtog .nbar, .nav.open .navtog .nbar{ background:var(--ink) }
-.nav.open .navtog .nbar:nth-child(1){ transform:translateY(6px) rotate(45deg) }
-.nav.open .navtog .nbar:nth-child(2){ opacity:0 }
-.nav.open .navtog .nbar:nth-child(3){ transform:translateY(-6px) rotate(-45deg) }
-
-/* hero */
-.hero{ position:relative; min-height:100svh; display:flex; align-items:center; justify-content:center; text-align:center; padding:120px 24px 64px; overflow:hidden }
-.hero-bg{ position:absolute; inset:0; z-index:-2 }
-.hero-bg img{ width:100%; height:100%; object-fit:cover }
-.hero-scrim{ position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(28,26,22,.52) 0%,rgba(28,26,22,.32) 38%,rgba(28,26,22,.5) 100%) }
-.hero-inner{ max-width:760px; display:flex; flex-direction:column; align-items:center; gap:22px; color:#fff }
-.hero-pill{ display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:500; color:#fff; background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.26); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); border-radius:var(--pill); padding:8px 16px }
-.hero-h1{ color:#fff }
-.hero-sub{ font-size:clamp(18px,2vw,22px); line-height:1.45; color:rgba(255,255,255,.92); max-width:30ch; margin:0 }
-.hero-note{ font-size:14px; color:rgba(255,255,255,.78); margin:2px 0 0 }
-
-/* sections */
-.sec{ padding:var(--section) 0 }
-.sec.tight{ padding:clamp(40px,5vw,64px) 0 }
-.panel{ background:var(--off); border-radius:var(--r-panel); padding:clamp(30px,4.4vw,64px) }
-
-/* how it works, 3-up */
-.steps-head{ text-align:center; margin-bottom:clamp(32px,4vw,52px) }
-.steps-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(26px,3vw,44px) }
-.step{ text-align:center; display:flex; flex-direction:column; align-items:center; gap:10px }
-.step .ic{ width:84px; height:84px; object-fit:contain; margin-bottom:6px; filter:drop-shadow(0 12px 20px rgba(40,40,40,.16)) }
-.step h3{ font-family:var(--f-text); font-weight:600; font-size:18px; color:var(--ink); margin:0 }
-.step p{ font-size:15.5px; line-height:1.5; color:var(--ink-2); margin:0; max-width:30ch }
-
-/* statement + photo band */
-.statement{ text-align:center; display:flex; flex-direction:column; align-items:center; gap:20px }
-/* casa-style scroll word reel */
-.canscroll{ position:relative; height:300vh }
-.canstick{ position:sticky; top:0; height:100vh; overflow:hidden; display:flex; align-items:center }
-.canbg{ position:absolute; inset:0 }
-.canbg img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; transition:opacity .7s ease }
-.canbg img.is-active{ opacity:1 }
-.canbg::after{ content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(24,22,18,.64) 0%,rgba(24,22,18,.36) 55%,rgba(24,22,18,.5) 100%) }
-.canrow{ position:relative; z-index:1; width:100%; max-width:1280px; margin:0 auto; padding:0 clamp(24px,4vw,56px); display:flex; align-items:center; gap:clamp(16px,2vw,32px); color:#fff }
-.canfix{ flex:none; font-family:var(--f-display); font-weight:400; font-size:clamp(22px,3vw,40px); line-height:1.12; letter-spacing:-.02em }
-.canlist-wrap{ position:relative; flex:1 1 auto; height:62vh; overflow:hidden; -webkit-mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent); mask:linear-gradient(180deg,transparent,#000 30%,#000 70%,transparent) }
-.canlist{ position:absolute; left:0; top:0; margin:0; padding:0; list-style:none; width:100%; will-change:transform }
-.canlist li{ font-family:var(--f-display); font-weight:400; font-size:clamp(22px,3vw,40px); line-height:1.2; letter-spacing:-.02em; white-space:nowrap; color:rgba(255,255,255,.32); opacity:.6; transition:color .35s, opacity .35s }
-.canlist li.on{ color:#fff; opacity:1 }
-@media (prefers-reduced-motion: reduce){
-  .canscroll{ height:auto } .canstick{ position:static; height:auto; padding:clamp(48px,7vw,84px) 0; display:block }
-  .canrow{ flex-direction:column; align-items:flex-start; gap:8px }
-  .canlist-wrap{ height:auto; -webkit-mask:none; mask:none } .canlist{ position:static; transition:none }
-  .canlist li{ color:#fff; opacity:1; font-size:clamp(24px,6vw,34px) }
-}
-@media (max-width:900px){
-  /* stays pinned full-screen on mobile; scroll advances each line */
-  .canbg::after{ background:linear-gradient(180deg,rgba(24,22,18,.52) 0%,rgba(24,22,18,.32) 50%,rgba(24,22,18,.58) 100%) }
-  .canrow{ flex-direction:column; align-items:center; text-align:center; gap:clamp(14px,3vh,28px); padding:0 20px }
-  .canfix{ font-size:clamp(26px,6.6vw,40px) }
-  .canlist-wrap{ width:100%; height:46vh }
-  .canlist li{ font-size:clamp(19px,5.4vw,30px) }
-}
-
-/* feature splits */
-.feat{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(32px,5vw,80px); align-items:center }
-.feat-text{ display:flex; flex-direction:column; align-items:flex-start; gap:18px }
-.feat-text .chip{ text-transform:uppercase }
-.feat-text .tlink{ margin-top:4px }
-.feat-illo{ position:relative; aspect-ratio:1/1; display:grid; place-items:center; overflow:hidden }
-.feat-illo .illo-ic{ width:54%; height:54%; object-fit:contain; filter:drop-shadow(0 22px 36px rgba(40,40,40,.2)) }
-.feat.rev .feat-text{ order:2 } .feat.rev .feat-illo{ order:1 }
-.chip-float{ position:absolute; display:inline-flex; align-items:center; font-family:var(--f-text); font-size:13px; font-weight:500; color:var(--ink); background:#fff; border:1px solid var(--line); border-radius:var(--pill); padding:8px 14px; box-shadow:0 10px 24px rgba(40,40,40,.10); animation:bob 5s ease-in-out infinite }
-.chip-float.f1{ top:13%; left:8% } .chip-float.f2{ top:40%; right:6%; animation-delay:.6s } .chip-float.f3{ bottom:15%; left:12%; animation-delay:1.2s }
-.chip-float .dot{ width:8px; height:8px; border-radius:50%; background:var(--primary); margin-right:8px }
-@keyframes bob{ 0%,100%{ transform:translateY(0) } 50%{ transform:translateY(-7px) } }
-@media (prefers-reduced-motion: reduce){ .chip-float{ animation:none } }
-
-/* everything grid */
-.grid6{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:clamp(34px,4vw,52px) }
-.gcard{ background:var(--off); border-radius:var(--r-card); padding:30px 28px; display:flex; flex-direction:column; gap:8px; transition:transform .25s cubic-bezier(.16,1,.3,1), box-shadow .25s }
-.gcard:hover{ transform:translateY(-4px); box-shadow:0 18px 40px -18px rgba(40,40,40,.3) }
-.gcard img{ width:56px; height:56px; object-fit:contain; margin-bottom:6px; filter:drop-shadow(0 8px 14px rgba(40,40,40,.16)) }
-.gcard h3{ font-family:var(--f-text); font-weight:600; font-size:17px; color:var(--ink); margin:0 }
-.gcard p{ font-size:15px; line-height:1.5; color:var(--ink-2); margin:0 }
-
-/* tabbed feature showcase (casa-style) */
-.showcase{ margin-top:clamp(34px,4vw,56px) }
-.sc-stage{ position:relative; background:linear-gradient(rgba(248,248,241,.30),rgba(248,248,241,.30)), url(/assets/showcase.jpg) center/cover no-repeat, var(--off); border-radius:var(--r-panel); height:clamp(360px,46vw,580px); overflow:hidden }
-.sc-shot{ position:absolute; top:50%; left:50%; height:86%; width:auto; max-width:90%; object-fit:contain; border-radius:24px; box-shadow:0 28px 56px -22px rgba(40,40,40,.42); opacity:0; transform:translate(-50%,-46%) scale(.985); transition:opacity .45s ease, transform .45s ease; pointer-events:none }
-.sc-shot.is-active{ opacity:1; transform:translate(-50%,-50%) scale(1) }
-.sc-tabs{ display:flex; gap:4px; margin-top:clamp(20px,2.4vw,32px); border-bottom:1px solid var(--line); overflow-x:auto; scrollbar-width:none }
-.sc-tab{ flex:1 1 0; min-width:0; display:flex; flex-direction:column; align-items:center; gap:9px; padding:6px 10px 16px; margin-bottom:-1px; background:none; border:0; border-bottom:2px solid transparent; cursor:pointer; transition:border-color .25s }
-.sc-tab img{ width:46px; height:46px; object-fit:contain; opacity:.5; filter:drop-shadow(0 6px 12px rgba(40,40,40,.14)); transition:opacity .25s, transform .25s }
-.sc-tab span{ font-size:14px; font-weight:500; color:var(--ink-3); white-space:nowrap; transition:color .25s }
-.sc-tab:hover img{ opacity:.82 } .sc-tab:hover span{ color:var(--ink-2) }
-.sc-tab.is-active{ border-bottom-color:var(--ink) }
-.sc-tab.is-active img{ opacity:1; transform:translateY(-2px) }
-.sc-tab.is-active span{ color:var(--ink) }
-.sc-descs{ position:relative; min-height:3.4em; margin-top:clamp(20px,2.4vw,30px) }
-.sc-desc{ display:none; max-width:62ch; margin:0 auto; text-align:center; font-size:clamp(17px,1.7vw,20px); line-height:1.55; color:var(--ink-2) }
-.sc-desc.is-active{ display:block }
-.sc-desc strong{ color:var(--ink); font-weight:600 }
-@media (max-width:760px){
-  .sc-tab{ min-width:78px } .sc-tab img{ width:38px; height:38px } .sc-tab span{ font-size:12.5px }
-  .sc-shot{ height:80%; max-width:82% }
-}
-/* scroll-pinned: advance tabs by scrolling (desktop) */
-.scpin{ position:relative; height:340vh; padding:0 }
-.scpin-inner{ position:sticky; top:0; height:100vh; display:flex; align-items:center; padding:2vh 0 }
-.scpin .wrap{ width:100% }
-.scpin .center .sub{ display:none }
-.scpin .showcase{ margin-top:clamp(18px,2.6vh,34px); width:100% }
-.scpin .sc-stage{ height:clamp(340px,calc(100vh - 380px),560px); max-height:none }
-.scpin .sc-descs{ font-size:clamp(17px,1.7vw,20px); height:3.6em; min-height:0; margin-top:clamp(14px,2vh,26px); display:flex; align-items:center; justify-content:center }
-@media (max-width:900px){
-  /* stays pinned full-screen on mobile; scroll advances each tab */
-  .scpin{ height:300vh; padding:0 }
-  .scpin-inner{ position:sticky; top:0; height:100vh; display:flex; align-items:center; padding:0 }
-  .scpin .h2{ font-size:clamp(24px,6.2vw,32px) }
-  .scpin .showcase{ margin-top:clamp(12px,2vh,22px) }
-  .scpin .sc-stage{ height:clamp(300px,calc(100vh - 300px),480px) }
-  .scpin .sc-shot{ height:88%; max-width:90% }
-  .scpin .sc-tabs{ margin-top:clamp(10px,1.8vh,20px) }
-  .scpin .sc-descs{ font-size:clamp(15px,3.9vw,18px); height:3.6em; min-height:0; margin-top:clamp(8px,1.4vh,18px); display:flex; align-items:center; justify-content:center }
-}
-
-/* journal preview */
-.jp-head{ display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap }
-.jp-head .chip{ margin-bottom:14px }
-.jp-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:clamp(30px,3.5vw,46px) }
-.jpcard{ display:flex; flex-direction:column }
-.jpcard .thumb{ aspect-ratio:1/1; border-radius:var(--r-card); background:var(--off); display:grid; place-items:center; overflow:hidden }
-.jpcard .thumb img{ width:56%; height:56%; object-fit:contain; filter:drop-shadow(0 12px 22px rgba(40,40,40,.18)); transition:transform .5s cubic-bezier(.16,1,.3,1) }
-.jpcard:hover .thumb img{ transform:scale(1.07) rotate(-2deg) }
-.jpcard .lbl{ font-size:14px; font-weight:500; letter-spacing:-.01em; color:var(--ink-3); margin:16px 0 6px }
-.jpcard h3{ font-family:var(--f-display); font-weight:400; font-size:21px; line-height:1.2; letter-spacing:-.02em; color:var(--ink); margin:0; transition:color .2s }
-.jpcard:hover h3{ color:var(--primary) }
-.jp-grid .reveal:nth-child(2){ transition-delay:.07s } .jp-grid .reveal:nth-child(3){ transition-delay:.14s }
-@media (max-width:880px){ .jp-grid{ grid-template-columns:1fr } .jp-head{ align-items:flex-start } }
-
-/* cta */
-.cta-panel{ position:relative; overflow:hidden; display:flex; flex-direction:column; align-items:center; gap:20px; text-align:center; padding:clamp(64px,10vw,128px) 24px; background:linear-gradient(rgba(24,22,18,.6),rgba(24,22,18,.66)), url(/assets/promote.jpg) center/cover no-repeat }
-.cta-panel .h-statement{ color:#fff }
-.cta-panel .sub{ color:rgba(255,255,255,.9) }
-.cta-panel .chip{ background:rgba(255,255,255,.18); color:#fff }
-.cta-panel .hero-note{ color:rgba(255,255,255,.72) }
-.cta-panel .badge{ margin-top:4px; background:#fff; color:var(--ink) }
-.cta-panel .badge:hover{ background:#f1f1ea }
-
-/* faq */
-.faq{ display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(22px,3vw,44px); margin-top:clamp(34px,4vw,52px) }
-.faq .q{ font-family:var(--f-text); font-weight:600; font-size:17px; color:var(--ink); margin:0 0 7px }
-.faq .a{ font-size:16px; line-height:1.6; color:var(--ink-2); margin:0 }
-
-/* footer */
-.foot{ background:var(--canvas); color:var(--ink-2); border-top:1px solid var(--line); margin-top:clamp(40px,5vw,80px) }
-.foot-in{ max-width:1320px; margin:0 auto; padding:clamp(48px,6vw,78px) 26px 36px }
-.foot-top{ display:flex; justify-content:space-between; gap:40px; flex-wrap:wrap }
-.foot-brand{ display:flex; flex-direction:column; gap:16px; max-width:320px }
-.foot-brand .b{ display:flex; align-items:center; gap:10px; font-family:var(--f-display); font-size:22px; color:var(--ink) }
-.foot-brand .b img{ width:34px; height:34px; border-radius:9px }
-.foot-brand p{ font-size:15px; line-height:1.55; color:var(--ink-3); margin:0 }
-.foot-right{ display:flex; flex-direction:column; align-items:flex-end; gap:clamp(22px,3vw,38px) }
-.ph-badge, .uni-badge{ display:block }
-.ph-badge img, .uni-badge img{ display:block; width:256px; height:auto }
-.foot-cols{ display:flex; gap:clamp(40px,6vw,90px) }
-.foot-col h4{ font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.1em; color:var(--ink-3); margin:0 0 14px }
-.foot-col a{ display:block; font-size:15px; color:var(--ink-2); margin-bottom:11px; transition:color .2s } .foot-col a:hover{ color:var(--primary) }
-.foot-bottom{ display:flex; align-items:center; justify-content:space-between; gap:16px 24px; flex-wrap:wrap; margin-top:clamp(44px,6vw,80px); padding-top:24px; border-top:1px solid var(--line); font-size:13px; color:var(--ink-3) }
-.foot-social{ display:flex; align-items:center; gap:18px }
-.foot-social a{ color:var(--ink-3); display:inline-flex; transition:color .2s, transform .2s }
-.foot-social a:hover{ color:var(--primary); transform:translateY(-2px) }
-.foot-social svg{ display:block }
-
-/* reveal */
-.reveal{ opacity:0; transform:translateY(16px); transition:opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1) }
-.reveal.in{ opacity:1; transform:none }
-.steps-grid .reveal:nth-child(2){ transition-delay:.08s } .steps-grid .reveal:nth-child(3){ transition-delay:.16s }
-.grid6 .reveal:nth-child(3n+2){ transition-delay:.07s } .grid6 .reveal:nth-child(3n+3){ transition-delay:.14s }
-@media (prefers-reduced-motion: reduce){ .reveal{ opacity:1; transform:none; transition:none } }
-
-/* responsive */
-@media (max-width:880px){
-  .feat{ grid-template-columns:1fr; gap:30px } .feat.rev .feat-text{ order:1 } .feat.rev .feat-illo{ order:2 }
-  .feat-illo{ aspect-ratio:5/4 } .feat-text{ align-items:flex-start }
-  .grid6{ grid-template-columns:repeat(2,1fr) }
-  .steps-grid{ grid-template-columns:1fr; gap:34px }
-  .faq{ grid-template-columns:1fr }
-}
-@media (max-width:640px){
-  .navtog{ display:inline-flex }
-  .nav.open{ background:#fff; border-bottom-color:var(--line) }
-  .nav.open .brand{ color:var(--ink) }
-  .nav-in{ flex-wrap:wrap; row-gap:0 }
-  .nav-center{ position:static; transform:none; order:2; flex-basis:100%; flex-direction:column; align-items:stretch; gap:2px; margin-top:10px; display:none }
-  .nav.open .nav-center{ display:flex }
-  .nav.open .navlink{ color:var(--ink); opacity:.85; padding:12px 14px; border-radius:12px; font-size:16px }
-  .nav.open .navlink:hover{ opacity:1; background:rgba(40,40,40,.05) }
-  .nav-right{ order:3; flex-basis:100%; flex-direction:column; align-items:stretch; gap:12px; margin:12px 0 14px; display:none }
-  .nav.open .nav-right{ display:flex }
-  .nav.open .langtog{ align-self:flex-start; background:rgba(40,40,40,.05); border-color:var(--line) }
-  .nav.open .langtog a{ color:var(--ink-3) } .nav.open .langtog a.on{ background:#fff; color:var(--ink) }
-  .nav .btn-primary{ justify-content:center }
-}
-@media (max-width:560px){
-  .grid6{ grid-template-columns:1fr }
-  .foot-top{ flex-direction:column; gap:32px }
-  .foot-right{ align-items:flex-start }
-}
-
-/* trust strip + download QR/Android (CRO) */
-.trust{ text-align:center; display:flex; flex-direction:column; gap:9px }
-.trust-quote{ font-family:var(--f-display); font-weight:400; font-size:clamp(20px,2.4vw,27px); line-height:1.3; letter-spacing:-.02em; color:var(--ink); margin:0 }
-.trust-by{ font-size:14px; color:var(--ink-3); margin:0 } .trust-by a{ color:var(--primary) }
-.trust-meta{ font-size:13px; color:var(--ink-3); margin:5px 0 0 } .trust-meta a{ color:var(--ink-2); text-decoration:underline; text-underline-offset:2px }
-.dl-qr{ display:none; flex-direction:column; align-items:center; gap:8px; margin-top:8px }
-html.is-desktop .dl-qr{ display:flex }
-@media (pointer:coarse){ .dl-qr{ display:none !important } }
-.dl-qr img{ width:132px; height:132px; background:#fff; border-radius:14px; padding:9px }
-.dl-qr span{ font-size:13px; color:rgba(255,255,255,.82) }
-.dl-android{ display:flex; flex-direction:column; align-items:center; gap:10px; margin-top:6px }
-.dl-android-h{ font-family:var(--f-display); font-weight:400; font-size:clamp(20px,2.4vw,26px); color:#fff; margin:0 }
-.dl-android-sub{ font-size:14px; color:rgba(255,255,255,.82); margin:0; max-width:36ch }
-.hero-note a{ color:#fff; text-decoration:underline; text-underline-offset:2px }
-/* testimonials */
-.tmoni{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:clamp(28px,3.5vw,44px) }
-.tcard{ display:flex; flex-direction:column; gap:12px; background:var(--off); border-radius:var(--r-card); padding:26px 24px; transition:transform .25s cubic-bezier(.16,1,.3,1), box-shadow .25s }
-.tcard:hover{ transform:translateY(-4px); box-shadow:0 18px 40px -18px rgba(40,40,40,.3) }
-.tcard:hover .tq{ color:var(--primary) }
-.tq{ font-family:var(--f-display); font-weight:400; font-size:clamp(19px,1.9vw,22px); line-height:1.3; letter-spacing:-.02em; color:var(--ink); margin:0; transition:color .2s }
-.tby{ font-size:14px; color:var(--ink-3); margin:0 }
-.tmoni .reveal:nth-child(2){ transition-delay:.07s } .tmoni .reveal:nth-child(3){ transition-delay:.14s }
-@media (max-width:880px){ .tmoni{ grid-template-columns:1fr } }
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    { "@type": "Organization", "@id": "https://www.oneplan.space/#organization", "name": "OnePlan Travel", "url": "https://www.oneplan.space/", "logo": "https://www.oneplan.space/assets/logo-icon.png" },
-    { "@type": "WebSite", "@id": "https://www.oneplan.space/#website", "url": "https://www.oneplan.space/", "name": "OnePlan Travel", "inLanguage": "en", "publisher": { "@id": "https://www.oneplan.space/#organization" } },
-    { "@type": "MobileApplication", "name": "OnePlan Travel", "operatingSystem": "iOS", "applicationCategory": "TravelApplication", "url": "https://apps.apple.com/us/app/oneplan-travel/id6761648165", "downloadUrl": "https://apps.apple.com/us/app/oneplan-travel/id6761648165", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }, "publisher": { "@id": "https://www.oneplan.space/#organization" }, "description": "Turn the videos you save into real places, day-by-day plans, and split expenses." }
-  ]
-}
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OnePlan — Every trip, in one plan.</title>
+  <meta name="description" content="Save places from TikTok and Instagram, plan trips together, and split expenses. Plus QR payments for foreign visitors traveling in Vietnam. Plan less. Trip more.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="apple-itunes-app" content="app-id=6761648165">
+  <link rel="canonical" href="https://www.oneplan.space/">
+  <link rel="alternate" hreflang="en" href="https://www.oneplan.space/">
+  <link rel="alternate" hreflang="vi" href="https://www.oneplan.space/vi/">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta property="og:title" content="OnePlan — Every trip, in one plan.">
+  <meta property="og:description" content="Save the places. Make the plan. Bring your people. One app for the whole trip.">
+  <meta property="og:image" content="https://www.oneplan.space/assets/Thumbnail.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/oneplan/01-home.webp" as="image">
+  <link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+  <script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/oneplan.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
 </head>
 <body>
-
-<header class="nav" id="nav">
-  <div class="nav-in">
-    <a class="brand" href="/"><img src="/assets/logo-icon.png" width="34" height="34" alt="" />OnePlan</a>
-    <nav class="nav-center" aria-label="Primary">
-      
-      <a class="navlink" href="/journal">Journal</a>
-    </nav>
-    <div class="nav-right">
-      <div class="langtog" role="group" aria-label="Language"><a class="on" href="/" hreflang="en">EN</a><a href="/vi" hreflang="vi">VI</a></div>
-      <a class="btn btn-primary" href="#download">Get the app <span class="ar">→</span></a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav-shell">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="wordmark" href="#home" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+    <div class="nav-links"><a class="active" href="#home">Home</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#payments">Payments</a><a href="#journal">Journal</a></div>
+    <a class="site-language" href="/vi/" lang="vi" aria-label="Đổi sang tiếng Việt">VI</a>
+    <a class="nav-cta" href="#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu" inert><a href="#home">Home</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#payments">Payments <small>Visitors to Vietnam</small></a><a href="#journal">Journal</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
-
-<main>
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg"><img src="/assets/hero.jpg" alt="Friends on a trip together" /></div>
-    <div class="hero-scrim"></div>
-    <div class="hero-inner">
-      <a class="hero-pill" href="#how">Save · Plan · Split, all in one app <span class="ar">→</span></a>
-      <h1 class="h-hero hero-h1">Every trip, in one plan.</h1>
-      <p class="hero-sub">The group travel app to save the places you find, build the itinerary together, and split expenses, without the screenshots, spreadsheets, and group-chat chaos.</p>
-      <a class="btn btn-light btn-lg" href="#download">Get the app <span class="ar">→</span></a>
-      <p class="hero-note">Free on iOS. <span class="no-zalo">Android coming soon.</span><a class="needs-zalo" data-zalo data-loc="zalo" href="#" target="_blank" rel="noopener" hidden>On Android? Get notified on Zalo →</a></p>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-sticky">
+      <div class="hero-intro">
+        <div class="eyebrow-pill"><span class="status-dot"></span> A little less planning. A lot more living.</div>
+        <h1 id="hero-title">Every trip,<br>in one plan.</h1>
+        <p>Save the places. Make the plan. Bring your people.</p>
+      </div>
+      <div class="hero-side hero-side-left"><span class="eyebrow">ONE APP. THE WHOLE TRIP.</span><h2>From “let’s go”<br>to being there.</h2><p>Your places, people, plans and shared costs. Finally, together.</p></div>
+      <div class="hero-side hero-side-right"><span class="mini-pin"><svg><use href="#i-pin"/></svg> Wherever you’re headed</span><p>Less time organizing.<br>More time making memories.</p><a class="button blue" href="#download">Make your next plan <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="hero-deck" role="region" aria-roledescription="carousel" aria-label="Explore OnePlan features" tabindex="0">
+        <a class="hero-card tone-lilac" href="#feature-save" data-offset="-2"><div class="hero-card-label"><span>Save places</span><small>01</small></div><div class="device"><img src="/assets/oneplan/03-boards.webp" alt="OnePlan Boards, with TikTok and Instagram import" width="786" height="1704"></div><span class="card-foot">Inspiration, kept close.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card tone-sand" href="#feature-plan" data-offset="-1"><div class="hero-card-label"><span>Plan together</span><small>02</small></div><div class="device"><img src="/assets/oneplan/02-trip.webp" alt="OnePlan trip planning with destinations and friends" width="786" height="1704"></div><span class="card-foot">Your people. Your plan.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card hero-center tone-blue" href="#features" data-offset="0"><div class="hero-card-label"><span>OnePlan</span><small>YOUR WHOLE TRIP</small></div><div class="device"><img src="/assets/oneplan/01-home.webp" alt="OnePlan home screen with trips, boards and quick actions" width="786" height="1704" fetchpriority="high"></div><span class="card-foot">It all comes together.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card tone-green" href="#feature-split" data-offset="1"><div class="hero-card-label"><span>Split expenses</span><small>03</small></div><div class="device"><img src="/assets/oneplan/06-expense.webp" alt="OnePlan shared expense screen with who paid and split between friends" width="786" height="1704"></div><span class="card-foot">Good trips. Clear tabs.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+        <a class="hero-card tone-peach" href="#payments" data-offset="2"><div class="hero-card-label"><span>Payments</span><small>VIETNAM</small></div><div class="device payment-device"><img src="/assets/oneplan/payment-transaction.png" alt="OnePlan payment transaction details" width="786" height="1704"></div><span class="card-foot">For foreign visitors in VN.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
+      </div>
+      <div class="hero-bottom"><div class="scene-dots" aria-hidden="true"><span class="current">01</span><span>02</span><span>03</span></div><a href="#intro" class="scroll-hint">Scroll to explore <span>↓</span></a><div class="hero-controls" aria-label="Browse feature previews"><button class="deck-prev" aria-label="Previous feature"><svg><use href="#i-arrow"/></svg></button><button class="deck-next" aria-label="Next feature"><svg><use href="#i-arrow"/></svg></button></div></div>
     </div>
   </section>
 
-  <!-- TRUST -->
-  <section class="sec tight">
-    <div class="wrap narrow trust reveal">
-      <p class="trust-quote">"I planned every trip. Now I actually enjoy them."</p>
-      <p class="trust-by">A OnePlan traveler, <a href="/journal/linh-group-trips">read the story</a></p>
-      <p class="trust-meta">Free to start · Featured on <a href="https://www.producthunt.com/products/oneplan-travel" target="_blank" rel="noopener">Product Hunt</a> &amp; <a href="https://unikorn.vn/p/oneplan-travel" target="_blank" rel="noopener">Unikorn.vn</a></p>
+  <section class="intro section-pad" id="intro">
+    <div class="intro-top reveal"><span class="eyebrow">LESS ADMIN. MORE ADVENTURE.</span><p>From the first saved video<br>to the last shared bill.</p></div>
+    <h2 class="statement" aria-label="A thousand ideas. A few good friends. One place for all of it."><span class="statement-line" aria-hidden="true">A thousand ideas.</span><span class="statement-line" aria-hidden="true">A few good friends.</span><span class="statement-line" aria-hidden="true">One place for all of it.</span></h2>
+    <div class="intro-bottom reveal"><p>Trips start in your imagination. OnePlan helps them happen — with saved places, shared itineraries and expenses that make sense.</p><a class="text-link" href="#features">Meet your new travel companion <svg><use href="#i-arrow"/></svg></a></div>
+  </section>
+
+  <section class="moments section-pad" aria-labelledby="moments-title">
+    <div class="section-heading reveal"><span class="eyebrow">MADE FOR REAL LIFE</span><h2 id="moments-title">Nothing beats being there.<br>Getting there should feel easy.</h2></div>
+    <div class="moment-grid">
+      <article class="moment-card reveal"><div class="image-wrap"><img src="/assets/oneplan/travel-plan.webp" alt="OnePlan itinerary and map on an iPhone, on a warm golden chair" width="1800" height="1350" loading="lazy"></div><span class="card-number">01 / FIND YOUR WAY</span><h3>A plan everyone’s part of.</h3><p>Bring your saved spots and your favorite people into a trip you can build together.</p></article>
+      <article class="moment-card reveal"><div class="image-wrap"><img src="/assets/oneplan/travel-budget.webp" alt="OnePlan expense overview on an iPhone on a blue sofa" width="1800" height="1350" loading="lazy"></div><span class="card-number">02 / KEEP IT SIMPLE</span><h3>More memories. Less math.</h3><p>Keep track of shared costs as you go. Know who paid, who owes, and what’s left.</p></article>
+      <article class="moment-card reveal"><div class="image-wrap"><img src="/assets/oneplan/travel-home.webp" alt="OnePlan home screen on a phone beside a sunlit blue table" width="1800" height="1350" loading="lazy"></div><span class="card-number">03 / STAY IN THE MOMENT</span><h3>Your whole trip, at hand.</h3><p>No digging through screenshots and old messages. Open OnePlan and pick up where you left off.</p></article>
     </div>
   </section>
 
-  <!-- HOW IT WORKS -->
-  <section class="sec" id="how">
-    <div class="wrap">
-      <div class="panel">
-        <div class="steps-head reveal"><h2 class="h2">How OnePlan works</h2></div>
-        <div class="steps-grid">
-          <div class="step reveal">
-            <img class="ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-WTzQemgI0sKVWwbmuJiv5AppLYBsEA.png" alt="Save places from videos" loading="lazy" />
-            <h3>Save what inspires you</h3>
-            <p>Paste a TikTok or Instagram link and every place lands on your map.</p>
-          </div>
-          <div class="step reveal">
-            <img class="ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png" alt="Plan the days together" loading="lazy" />
-            <h3>Plan it together</h3>
-            <p>Drag places into a day-by-day plan and invite friends to edit it live.</p>
-          </div>
-          <div class="step reveal">
-            <img class="ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-n9dmFV9wD0hKFc4BFPY2Mc7nByhtNY.png" alt="Split costs automatically" loading="lazy" />
-            <h3>Split and go</h3>
-            <p>Track shared costs as you go and settle up in a tap. Then just travel.</p>
-          </div>
-        </div>
-      </div>
+  <section class="features features-split" id="features" aria-labelledby="features-title">
+    <div class="feature-manifesto">
+      <h2 id="features-title" data-word-reveal>Everything for<br>the trip.<br>Nothing in<br>the way.</h2>
+      <a class="feature-invite" href="#download"><span>Your people.<br>Your places.<br>OnePlan.</span><strong>Let’s go <span>→</span></strong><img src="/assets/logo-icon.png" alt="" width="90" height="90" loading="lazy"></a>
+      <p class="feature-manifesto-note">From the first saved place to the last shared bill.<br>A little app. A lot less chaos.</p>
+    </div>
+    <div class="feature-directory"><span class="eyebrow feature-directory-label">EVERY GOOD TRIP STARTS SOMEWHERE.</span><div class="feature-list">
+<article class="feature-item is-active" id="feature-save"><h3><button class="feature-trigger" aria-expanded="true" aria-controls="detail-save" data-feature="save"><span class="feature-icon" aria-hidden="true">📍</span><span>Save &amp; discover</span></button></h3><div class="feature-detail" id="detail-save"><div class="feature-detail-inner"><div class="feature-detail-content"><p>That café from TikTok. The hidden beach on Instagram. Turn the videos you save into real places, then keep them in Boards for when you’re ready to go.</p><span class="feature-tag">FROM YOUR FEED TO YOUR MAP</span></div></div></div></article>
+<article class="feature-item" id="feature-plan"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-plan" data-feature="plan"><span class="feature-icon" aria-hidden="true">🗺️</span><span>Plan together</span></button></h3><div class="feature-detail" id="detail-plan" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>Turn “we should go” into a day-by-day plan. Invite your friends, add your favorite places, and build an itinerary everyone can shape.</p><span class="feature-tag">YOUR TRIP, WITH YOUR PEOPLE</span></div></div></div></article>
+<article class="feature-item" id="feature-split"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-split" data-feature="split"><span class="feature-icon" aria-hidden="true">🧾</span><span>Split expenses</span></button></h3><div class="feature-detail" id="detail-split" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>You got dinner. They got the ride. Track shared expenses and see who owes whom, so money doesn’t become the story of your trip.</p><span class="feature-tag">SHARED MEMORIES. CLEAR BALANCES.</span></div></div></div></article>
+<article class="feature-item" id="feature-pay"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-pay" data-feature="pay"><span class="feature-icon" aria-hidden="true"><svg><use href="#i-scan"/></svg></span><span>Payments <small>VIETNAM</small></span></button></h3><div class="feature-detail" id="detail-pay" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>Visiting Vietnam from abroad? Scan a merchant’s QR code to pay with OnePlan. A dedicated payment feature for foreign travelers making purchases in Vietnam.</p><span class="eligibility-tag">Only for foreign visitors paying in Vietnam</span><a class="text-link" href="#payments">Explore Payments <svg><use href="#i-arrow"/></svg></a></div></div></div></article>
+<article class="feature-item" id="feature-market"><h3><button class="feature-trigger" aria-expanded="false" aria-controls="detail-market" data-feature="market"><span class="feature-icon" aria-hidden="true">🧳</span><span>Find your next trip</span></button></h3><div class="feature-detail" id="detail-market" hidden><div class="feature-detail-inner"><div class="feature-detail-content"><p>A little inspiration goes a long way. Explore ready-made travel plans, find one that feels like you, and make it your own.</p><span class="feature-tag">SKIP THE BLANK PAGE</span></div></div></div></article>
+    </div><span class="feature-directory-note">Less juggling. More going. <svg><use href="#i-arrow"/></svg></span></div>
+  </section>
+
+  <section class="process section-pad" id="how-it-works" aria-labelledby="process-title">
+    <div class="process-side reveal"><span class="eyebrow">A SIMPLE LITTLE PROCESS</span><div class="travel-stamp"><svg><use href="#i-globe"/></svg><span>GOOD PLANS.<br>GREAT STORIES.</span></div></div>
+    <div class="process-content"><div class="reveal"><h2 id="process-title" data-word-reveal>From your saved folder<br>to your next departure.</h2><p class="section-copy">A weekend nearby or a big adventure abroad.<br>It starts with one plan.</p><a class="button blue" href="#download">Let’s make it happen <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="steps"><div class="journey-track" aria-hidden="true"><span class="journey-line"></span><span class="journey-plane"><svg><use href="#i-arrow"/></svg></span></div><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-flame.png" alt="" width="1024" height="1024" loading="lazy"><span>01</span></div><h3>Save what moves you</h3><p>Collect places from the videos you love.</p></article><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-people.png" alt="" width="1024" height="1024" loading="lazy"><span>02</span></div><h3>Bring your people</h3><p>Make a trip and put the days together.</p></article><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-earth.png" alt="" width="1024" height="1024" loading="lazy"><span>03</span></div><h3>Go make memories</h3><p>Keep plans and shared costs in one place.</p></article></div>
     </div>
   </section>
 
-  <!-- STATEMENT -->
-  <section class="sec tight">
-    <div class="wrap narrow statement reveal">
-      <span class="chip">Save · Plan · Split</span>
-      <h2 class="h-statement">Plan less.<br />Trip more.</h2>
-      <p class="sub center">OnePlan brings the whole trip into one place, so you spend less time organizing across apps, and more time actually going.</p>
-    </div>
+  <section class="payments section-pad" id="payments" aria-labelledby="payments-title">
+    <div class="payments-copy reveal"><span class="eyebrow country-eyebrow"><span>🇻🇳</span> ONEPLAN PAYMENTS</span><h2 id="payments-title" data-word-reveal>Hello, Vietnam.<br><span>Scan. Pay. Explore.</span></h2><p>A new place. A familiar little gesture.<br>Scan a merchant’s QR code to pay, and get back to discovering what’s around the corner.</p><div class="eligibility"><svg><use href="#i-globe"/></svg><div><strong>Made for international visitors.</strong><p>Payments is only for foreign travelers making payments in Vietnam.</p></div></div><a class="button dark" href="#download">Discover OnePlan <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="payments-visual reveal"><div class="payment-mockup device"><img src="/assets/oneplan/payment-transaction.png" alt="OnePlan payment transaction details" width="786" height="1704" loading="lazy"></div><div class="payment-note"><span class="payment-note-icon"><svg><use href="#i-scan"/></svg></span><div><small>ONEPLAN PAYMENTS</small><strong>A coffee. A QR. On you go.</strong><span>For foreign visitors in Vietnam.</span></div><span class="note-arrow">↗</span></div><span class="location-tag"><svg><use href="#i-pin"/></svg> A little taste of Vietnam</span></div>
   </section>
 
-  <!-- SCROLL WORD REEL (casa-style) -->
-  <section class="canscroll" id="reel">
-    <div class="canstick">
-      <div class="canbg">
-        <img class="is-active" data-i="0" src="/assets/cafe.jpg" alt="" />
-        <img data-i="1" src="/assets/sunset.jpg" alt="" />
-        <img data-i="2" src="/assets/rooftop.jpg" alt="" />
-        <img data-i="3" src="/assets/beach.jpg" alt="" />
-        <img data-i="4" src="/assets/whole-day.jpg" alt="" />
-        <img data-i="5" src="/assets/paid.jpg" alt="" />
-        <img data-i="6" src="/assets/every-place.jpg" alt="" />
-        <img data-i="7" src="/assets/everyone-wants-to-go.jpg" alt="" />
-      </div>
-      <div class="canrow">
-        <span class="canfix">OnePlan remembers</span>
-        <div class="canlist-wrap">
-          <ul class="canlist">
-            <li class="on">that café from the reel</li>
-            <li>the sunset viewpoint</li>
-            <li>the rooftop bar</li>
-            <li>a hidden beach</li>
-            <li>the whole day-by-day plan</li>
-            <li>who paid for dinner</li>
-            <li>every place you saved</li>
-            <li>where everyone wants to go</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="travel-story" aria-label="Plan less, trip more"><img src="/assets/everyone-wants-to-go.jpg" alt="Friends making memories around a beach bonfire" loading="lazy"><div class="travel-story-shade"></div><div class="travel-story-copy reveal"><span class="eyebrow">THIS IS WHAT IT’S ALL FOR.</span><h2>Less “who’s doing what?”<br>More “remember when?”</h2><a class="button white" href="#download">Plan less. Trip more. <svg><use href="#i-arrow"/></svg></a></div></section>
 
-  <!-- FEATURE: SAVE -->
-  <section class="sec">
-    <div class="wrap">
-      <div class="feat">
-        <div class="feat-text reveal">
-          <span class="chip">Save</span>
-          <h2 class="h2">Turn the videos you save into real places.</h2>
-          <p class="body">Paste any TikTok or Instagram link and OnePlan reads the spots inside it, the café, the viewpoint, the hotel, and drops them straight onto your map. Your saved folder finally becomes a trip.</p>
-          <a class="tlink" href="/journal/save-videos-into-trips">See how it works <span class="ar">→</span></a>
-        </div>
-        <div class="feat-illo panel reveal">
-          <img class="illo-ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-8gA639D5Oy3AwJ65VfmgtpVoMnfmwq.png" alt="A 3D video camera" loading="lazy" />
-          <span class="chip-float f1"><span class="dot"></span>Hội An café</span>
-          <span class="chip-float f2"><span class="dot"></span>Sunset viewpoint</span>
-          <span class="chip-float f3"><span class="dot"></span>That rooftop bar</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="journal section-pad" id="journal" aria-labelledby="journal-title"><div class="section-heading reveal"><div><span class="eyebrow">NOTES FROM THE ROAD</span><h2 id="journal-title" data-word-reveal>A little inspiration<br>for your next “let’s go.”</h2></div><a class="text-link" href="/journal/">All stories <svg><use href="#i-arrow"/></svg></a></div><div class="journal-grid">
+    <a class="journal-card reveal" href="/journal/dalat-3-days/"><div class="image-wrap"><img src="/assets/sunset.jpg" alt="Sunlight through the trees on a slow morning" loading="lazy"></div><span class="card-number">THE SLOW ITINERARY · ĐÀ LẠT</span><h3>Three days. No rush.</h3><span class="journal-link">Find your own pace <svg><use href="#i-arrow"/></svg></span></a>
+    <a class="journal-card reveal" href="/journal/group-trip-without-chaos/"><div class="image-wrap"><img src="/assets/rooftop.jpg" alt="An evening out with friends on a rooftop" loading="lazy"></div><span class="card-number">BETTER TOGETHER · GROUP TRAVEL</span><h3>The trip that leaves the group chat.</h3><span class="journal-link">Make it actually happen <svg><use href="#i-arrow"/></svg></span></a>
+    <a class="journal-card reveal" href="/journal/save-videos-into-trips/"><div class="image-wrap"><img src="/assets/whole-day.jpg" alt="A traveler catching a train in warm evening light" loading="lazy"></div><span class="card-number">FROM SAVED TO SEEN · TRAVEL IDEAS</span><h3>That video could be your next trip.</h3><span class="journal-link">Turn inspiration into a plan <svg><use href="#i-arrow"/></svg></span></a>
+  </div></section>
 
-  <!-- FEATURE: PLAN -->
-  <section class="sec">
-    <div class="wrap">
-      <div class="feat rev">
-        <div class="feat-text reveal">
-          <span class="chip">Plan</span>
-          <h2 class="h2">Plan the days together, live.</h2>
-          <p class="body">Drag your places into a day-by-day itinerary and invite friends to build it with you. Everyone sees the same plan update in real time, <strong>no more "which chat was that in?"</strong></p>
-          <a class="tlink" href="/journal/steal-these-itineraries">See ready-made plans <span class="ar">→</span></a>
-        </div>
-        <div class="feat-illo panel reveal">
-          <img class="illo-ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-SsfjxCJh43Hr1dqzkbFWUGH3ICZQbH.png" alt="A 3D folded map" loading="lazy" />
-          <span class="chip-float f1"><span class="dot"></span>Day 1 · Old town</span>
-          <span class="chip-float f2"><span class="dot"></span>Day 2 · Beach</span>
-          <span class="chip-float f3"><span class="dot"></span>4 friends editing</span>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="faq section-pad" aria-labelledby="faq-title"><div class="reveal"><span class="eyebrow">BEFORE YOU GO</span><h2 id="faq-title">Good to know.</h2></div><div class="faq-list reveal">
+    <details><summary>Is OnePlan free to use?<span>+</span></summary><p>OnePlan is free to start. Some advanced features are available with an optional upgrade.</p></details>
+    <details><summary>Can I plan a trip with friends?<span>+</span></summary><p>Yes. Invite your friends to a trip, build the itinerary together, and keep track of shared expenses in one place.</p></details>
+    <details><summary>Who can use Payments?<span>+</span></summary><p>Payments is specifically for foreign travelers paying in Vietnam. It lets international visitors scan a merchant’s QR code to pay. It is separate from the shared-expense tracking used for group trips.</p></details>
+    <details><summary>Can I use OnePlan outside Vietnam?<span>+</span></summary><p>Yes. Save places, make plans and track shared expenses for trips around the world. The Payments feature is specifically for foreign visitors making payments within Vietnam.</p></details>
+    <details><summary>Where can I get the app?<span>+</span></summary><p>Download OnePlan Travel on the <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener">App Store</a>. Android is coming soon.</p></details>
+  </div></section>
 
-  <!-- FEATURE: SPLIT -->
-  <section class="sec">
-    <div class="wrap">
-      <div class="feat">
-        <div class="feat-text reveal">
-          <span class="chip">Split</span>
-          <h2 class="h2">Split the costs. Stay friends.</h2>
-          <p class="body">OnePlan tracks who paid for what as the trip happens, then settles everything up at the end. <strong>No spreadsheets, no awkward IOUs</strong>, just one tap and you're square.</p>
-          <a class="tlink" href="/journal/split-costs-stay-friends">See how splitting works <span class="ar">→</span></a>
-        </div>
-        <div class="feat-illo panel reveal">
-          <img class="illo-ic" src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-r5QxxRu1dvIND6CpaRBYLTnJmCfzNM.png" alt="A 3D wallet" loading="lazy" />
-          <span class="chip-float f1"><span class="dot"></span>You're owed ₫320k</span>
-          <span class="chip-float f2"><span class="dot"></span>Dinner · split 4 ways</span>
-          <span class="chip-float f3"><span class="dot"></span>All settled ✓</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EVERYTHING -->
-  <section class="sec scpin" id="features">
-    <div class="scpin-inner">
-    <div class="wrap">
-      <div class="center reveal">
-        <h2 class="h2">One place for everything about your group trip.</h2>
-        <p class="sub center" style="margin-top:14px;max-width:52ch">From the first saved video to the last receipt, OnePlan keeps it all together.</p>
-      </div>
-      <div class="showcase reveal">
-        <div class="sc-stage">
-          <img class="sc-shot is-active" data-i="0" src="/assets/screens/Map-places.png" alt="OnePlan map of saved places" />
-          <img class="sc-shot" data-i="1" src="/assets/screens/Boards.png" alt="OnePlan boards of saved places" />
-          <img class="sc-shot" data-i="2" src="/assets/screens/Group-Plan.png" alt="OnePlan day-by-day itinerary" />
-          <img class="sc-shot" data-i="3" src="/assets/screens/Group.png" alt="OnePlan group trip" />
-          <img class="sc-shot" data-i="4" src="/assets/screens/Group-tnx.png" alt="OnePlan shared budget" />
-          <img class="sc-shot" data-i="5" src="/assets/screens/Passport.png" alt="OnePlan passport of trips" />
-        </div>
-        <div class="sc-tabs" role="tablist">
-          <button class="sc-tab is-active" type="button" data-i="0"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-SsfjxCJh43Hr1dqzkbFWUGH3ICZQbH.png" alt="" /><span>Map</span></button>
-          <button class="sc-tab" type="button" data-i="1"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-6TJq3TblGrgJLKvMLFj3N2YcDEXG2A.png" alt="" /><span>Boards</span></button>
-          <button class="sc-tab" type="button" data-i="2"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png" alt="" /><span>Itinerary</span></button>
-          <button class="sc-tab" type="button" data-i="3"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-3Tcm4ARJ1mH5XDzwlodI1ZfG6JdPQB.png" alt="" /><span>Group</span></button>
-          <button class="sc-tab" type="button" data-i="4"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-r5QxxRu1dvIND6CpaRBYLTnJmCfzNM.png" alt="" /><span>Budget</span></button>
-          <button class="sc-tab" type="button" data-i="5"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-YxxWewuwXdRncaZSbQNORwOieVOP39.png" alt="" /><span>Passport</span></button>
-        </div>
-        <div class="sc-descs">
-          <p class="sc-desc is-active" data-i="0">Every place you save lands on <strong>one map</strong>, so the whole trip is laid out at a glance.</p>
-          <p class="sc-desc" data-i="1">Group your saved places into <strong>Boards</strong> by city, vibe, or trip, and share them with whoever's coming.</p>
-          <p class="sc-desc" data-i="2">Drag places into a <strong>day-by-day plan</strong>, add times and notes, then follow it on the go.</p>
-          <p class="sc-desc" data-i="3">Invite friends to a trip and <strong>build the plan together</strong>, live and in sync.</p>
-          <p class="sc-desc" data-i="4">Track <strong>who paid for what</strong> as you go, then settle up in a single tap at the end.</p>
-          <p class="sc-desc" data-i="5">Collect <strong>the places and trips you've been</strong>, a quiet record of everywhere you've gone.</p>
-        </div>
-      </div>
-    </div>
-    </div>
-  </section>
-
-  <!-- JOURNAL PREVIEW -->
-  <section class="sec" id="journal">
-    <div class="wrap">
-      <div class="jp-head reveal">
-        <div>
-          <span class="chip">Journal</span>
-          <h2 class="h2">Stories from the road.</h2>
-        </div>
-        <a class="tlink" href="/journal">Read the Journal <span class="ar">→</span></a>
-      </div>
-      <div class="jp-grid">
-        <a class="jpcard reveal" href="/journal/dalat-3-days">
-          <span class="thumb"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-LvX93fWmyHYFqfMBpwlFBlbMnUOMWL.png" alt="" loading="lazy" /></span>
-          <span class="lbl">Trip Plan</span>
-          <h3>Đà Lạt in 3 slow days</h3>
-        </a>
-        <a class="jpcard reveal" href="/journal/linh-group-trips">
-          <span class="thumb"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-YrqVa0x5ihthU3qH35AT8XmMvboiGH.png" alt="" loading="lazy" /></span>
-          <span class="lbl">Interview</span>
-          <h3>"I planned every trip. Now I actually enjoy them."</h3>
-        </a>
-        <a class="jpcard reveal" href="/journal/art-of-the-slow-trip">
-          <span class="thumb"><img src="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com/image-zk8KwTWVtOiCNfuY7MhvuW6j8Bgxwf.png" alt="" loading="lazy" /></span>
-          <span class="lbl">Journal</span>
-          <h3>The art of the slow, aesthetic trip</h3>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="sec tight" id="loved">
-    <div class="wrap">
-      <div class="center reveal"><span class="chip">Loved by travelers</span><h2 class="h2" style="margin-top:12px">Less chaos, more trips.</h2></div>
-      <div class="tmoni">
-        <a class="tcard reveal" href="/journal/minh-saved-videos">
-          <p class="tq">"My saved folder had 300 videos. I'd been to none of them."</p>
-          <p class="tby">Minh, turned saved reels into a real trip</p>
-        </a>
-        <a class="tcard reveal" href="/journal/linh-group-trips">
-          <p class="tq">"I planned every trip. Now I actually enjoy them."</p>
-          <p class="tby">Linh, group-trip organizer</p>
-        </a>
-        <a class="tcard reveal" href="/journal/trang-slow-travel">
-          <p class="tq">"Planning used to be a spreadsheet. Now it's part of the fun."</p>
-          <p class="tby">Trang, slow traveler</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="sec" id="download">
-    <div class="wrap">
-      <div class="panel cta-panel reveal">
-        <span class="chip">Free to start</span>
-        <h2 class="h-statement">Your next trip<br />starts here.</h2>
-        <p class="sub center">Download OnePlan and plan your first trip free. Upgrade only when you want more.</p>
-        <a class="badge" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" aria-label="Download OnePlan Travel on the App Store"><span class="apple-glyph" aria-hidden="true"></span><span><span class="b1">Download on the</span><span class="b2">App Store</span></span></a>
-        <div class="dl-qr"><img src="/assets/appstore-qr.png" width="132" height="132" alt="QR code to install OnePlan from the App Store" loading="lazy" /><span>On a computer? Scan to install on your phone.</span></div>
-        <div class="dl-android needs-zalo" hidden>
-          <p class="dl-android-h">Android is on the way.</p>
-          <p class="dl-android-sub">Follow us on Zalo and we will ping you the moment it lands.</p>
-          <a class="op-zalo-btn" data-zalo data-loc="zalo" href="#" target="_blank" rel="noopener">Get notified on Zalo</a>
-        </div>
-        <p class="hero-note no-zalo">Free on iOS · Android coming soon</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="sec tight">
-    <div class="wrap">
-      <div class="center reveal"><h2 class="h2">Good to know</h2></div>
-      <div class="faq">
-        <div class="reveal"><p class="q">Is OnePlan free?</p><p class="a">Yes, it's free to start and plan your first trips. Some advanced features are part of an optional upgrade.</p></div>
-        <div class="reveal"><p class="q">Which platforms is it on?</p><p class="a">OnePlan is available on iOS today. Android is on the way.</p></div>
-        <div class="reveal"><p class="q">Does it work for international trips?</p><p class="a">Absolutely. Plan a weekend nearby or a multi-country trip, places, days, and budgets all in one app.</p></div>
-        <div class="reveal"><p class="q">Can I plan with friends?</p><p class="a">Yes. Invite anyone to a trip and build the plan together in real time, then split the costs at the end.</p></div>
-        <div class="reveal"><p class="q">How do you split costs on a group trip?</p><p class="a">OnePlan tracks who paid for what across the whole trip, then works out who owes whom and settles up for the group in a single tap at the end.</p></div>
-      </div>
-    </div>
-  </section>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "inLanguage": "en",
-    "mainEntity": [
-      { "@type": "Question", "name": "Is OnePlan free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it's free to start and plan your first trips. Some advanced features are part of an optional upgrade." } },
-      { "@type": "Question", "name": "Which platforms is it on?", "acceptedAnswer": { "@type": "Answer", "text": "OnePlan is available on iOS today. Android is on the way." } },
-      { "@type": "Question", "name": "Does it work for international trips?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. Plan a weekend nearby or a multi-country trip, places, days, and budgets all in one app." } },
-      { "@type": "Question", "name": "Can I plan with friends?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Invite anyone to a trip and build the plan together in real time, then split the costs at the end." } },
-      { "@type": "Question", "name": "How do you split costs on a group trip?", "acceptedAnswer": { "@type": "Answer", "text": "OnePlan tracks who paid for what across the whole trip, then works out who owes whom and settles up for the group in a single tap at the end." } }
-    ]
-  }
-  </script>
+  <section class="download section-pad" id="download" aria-labelledby="download-title"><div class="download-photos" aria-hidden="true"><img class="download-photo left-photo" src="/assets/oneplan/travel-profile.webp" alt="" loading="lazy"><img class="download-photo right-photo" src="/assets/oneplan/travel-split.webp" alt="" loading="lazy"></div><div class="download-content reveal"><img class="app-icon" src="/assets/logo-icon.png" alt="OnePlan" width="68" height="68" loading="lazy"><span class="eyebrow">YOUR NEXT GREAT STORY STARTS HERE.</span><h2 id="download-title" data-word-reveal>Your people.<br>Your places.<br>OnePlan.</h2><p>Less planning. More being there.</p><a class="app-store" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener"><span class="apple-logo"></span><span><small>Download on the</small>App Store</span><svg><use href="#i-arrow"/></svg></a><span class="download-note">Free to start on iOS · Android coming soon</span></div></section>
 </main>
-
-<footer class="foot">
-  <div class="foot-in">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <span class="b"><img src="/assets/logo-icon.png" width="34" height="34" alt="" />OnePlan</span>
-        <p>Save the places you love, plan the days together, and split the costs. Plan less, trip more.</p>
-        <a class="badge" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" aria-label="Download OnePlan Travel on the App Store"><span class="apple-glyph" aria-hidden="true"></span><span><span class="b1">Download on the</span><span class="b2">App Store</span></span></a>
-      </div>
-      <div class="foot-right">
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h4>Product</h4>
-          <a href="#how">How it works</a>
-          <a href="/journal">Journal</a>
-          <a href="/brand">Brand kit</a>
-          <a href="#download">Get the app</a>
-        </div>
-        <div class="foot-col">
-          <h4>Legal</h4>
-          <a href="/privacy-policy">Privacy</a>
-          <a href="/termandconditions">Terms</a>
-        </div>
-      </div>
-        <a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a>
-        <a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" style="display:block" /></a>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 OnePlan Travel</span>
-      <nav class="foot-social" aria-label="Social">
-        <a href="https://www.instagram.com/oneplan_travel/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
-        <a href="https://www.threads.com/@oneplan_travel" target="_blank" rel="noopener" aria-label="Threads"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.781 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.751-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.74-1.757-.502-.584-1.279-.876-2.309-.876h-.005c-.84 0-2.046.246-2.838 1.481l-1.835-1.215c1.064-1.658 2.789-2.587 4.668-2.587h.011c3.142.02 5.013 1.965 5.198 5.353.107.058.213.118.317.18 1.476.876 2.553 2.16 3.114 3.692.766 2.094.85 5.502-1.93 8.276-2.123 2.114-4.7 3.07-8.346 3.094zm1.092-8.476c-.32 0-.646.01-.979.029-1.84.103-2.987.952-2.917 2.163.073 1.27 1.474 1.861 2.823 1.787 1.241-.067 2.871-.567 3.143-3.683a10.31 10.31 0 0 0-2.07-.296z"/></svg></a>
-        <a href="https://t.me/oneplanapp" target="_blank" rel="noopener" aria-label="Telegram"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.479.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
-        <a href="https://www.tiktok.com/@oneplantravel" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-      </nav>
-      <span>Made with love in Vietnam</span>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function(){
-  // nav solid on scroll
-  var nav = document.getElementById('nav');
-  var onScroll = function(){ if(window.scrollY > 40) nav.classList.add('solid'); else nav.classList.remove('solid'); };
-  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
-
-  // reveal
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els = [].slice.call(document.querySelectorAll('.reveal'));
-  if (reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); }
-  else {
-    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); }, {threshold:.12, rootMargin:'0px 0px -7% 0px'});
-    els.forEach(function(e){ io.observe(e); });
-  }
-
-  // casa-style scroll word reel
-  var reel = document.getElementById('reel');
-  if (reel && !reduce){
-    var rlist = reel.querySelector('.canlist');
-    var rwrap = reel.querySelector('.canlist-wrap');
-    var rstick = reel.querySelector('.canstick');
-    var ritems = rlist.children, rn = ritems.length;
-    var rbgs = reel.querySelectorAll('.canbg img');
-    var rTop = 0, rDist = 1, rWrapH = 0, rCenters = [];
-    var rTargetY = 0, rCurY = 0, rRaf = null, rIdx = -1;
-    // Measure layout once (and on resize/load), never inside the scroll handler,
-    // so scrolling does no layout reads and cannot thrash.
-    var rmeasure = function(){
-      rTop = reel.getBoundingClientRect().top + window.scrollY;
-      rDist = Math.max(reel.offsetHeight - rstick.offsetHeight, 1);
-      rWrapH = rwrap.clientHeight;
-      rCenters = [];
-      for (var i = 0; i < rn; i++){ rCenters.push(ritems[i].offsetTop + ritems[i].offsetHeight / 2); }
-    };
-    // Progress is driven by scrollY (document space), so the mobile address bar
-    // showing/hiding does not shift it. Interpolating between line centres keeps
-    // wrapped (two-row) lines aligned.
-    var rcompute = function(){
-      var p = Math.min(Math.max((window.scrollY - rTop) / rDist, 0), 1);
-      var idxF = p * (rn - 1), idx = Math.round(idxF);
-      var i0 = Math.floor(idxF), i1 = Math.min(i0 + 1, rn - 1), frac = idxF - i0;
-      rTargetY = rWrapH / 2 - (rCenters[i0] + (rCenters[i1] - rCenters[i0]) * frac);
-      if (idx !== rIdx){
-        rIdx = idx;
-        for (var i = 0; i < rn; i++){ ritems[i].classList.toggle('on', i === idx); }
-        for (var b = 0; b < rbgs.length; b++){ rbgs[b].classList.toggle('is-active', b === idx); }
-      }
-    };
-    // Ease the list toward the target each frame (gentle delay, GPU transform).
-    var rtick = function(){
-      rCurY += (rTargetY - rCurY) * 0.18;
-      if (Math.abs(rTargetY - rCurY) < 0.4){ rCurY = rTargetY; rRaf = null; }
-      else { rRaf = requestAnimationFrame(rtick); }
-      rlist.style.transform = 'translate3d(0,' + rCurY + 'px,0)';
-    };
-    var ronscroll = function(){ rcompute(); if (rRaf === null){ rRaf = requestAnimationFrame(rtick); } };
-    rmeasure(); rcompute(); rCurY = rTargetY;
-    rlist.style.transform = 'translate3d(0,' + rCurY + 'px,0)';
-    window.addEventListener('scroll', ronscroll, {passive:true});
-    window.addEventListener('resize', function(){ rmeasure(); ronscroll(); });
-    window.addEventListener('load', function(){ rmeasure(); ronscroll(); });
-  }
-
-  // tabbed feature showcase
-  var sc = document.querySelector('.showcase');
-  if (sc){
-    var sctabs = [].slice.call(sc.querySelectorAll('.sc-tab'));
-    var scshots = [].slice.call(sc.querySelectorAll('.sc-shot'));
-    var scdescs = [].slice.call(sc.querySelectorAll('.sc-desc'));
-    var scstrip = sc.querySelector('.sc-tabs');
-    var sccur = -1;
-    var scsetActive = function(i){
-      if (i === sccur) return;
-      sccur = i;
-      var key = String(i);
-      sctabs.forEach(function(x){ x.classList.toggle('is-active', x.getAttribute('data-i') === key); });
-      scshots.forEach(function(s){ s.classList.toggle('is-active', s.getAttribute('data-i') === key); });
-      scdescs.forEach(function(d){ d.classList.toggle('is-active', d.getAttribute('data-i') === key); });
-      // keep the active tab in view when the strip overflows (mobile)
-      if (scstrip && sctabs[i]){
-        var at = sctabs[i];
-        scstrip.scrollTo({ left: at.offsetLeft - (scstrip.clientWidth - at.clientWidth) / 2, behavior: 'smooth' });
-      }
-    };
-    sctabs.forEach(function(t){
-      t.addEventListener('click', function(){ scsetActive(parseInt(t.getAttribute('data-i'), 10)); });
-    });
-
-    // scroll-pinned tab advance: scrolling through the pinned section focuses
-    // each feature in turn (desktop and mobile)
-    var scsec = document.getElementById('features');
-    if (scsec){
-      var scupdate = function(){
-        if (reduce) return;
-        var dist = scsec.offsetHeight - window.innerHeight;
-        if (dist <= 0) return;
-        var p = Math.min(Math.max(-scsec.getBoundingClientRect().top / dist, 0), 1);
-        scsetActive(Math.round(p * (sctabs.length - 1)));
-      };
-      scupdate();
-      window.addEventListener('scroll', scupdate, {passive:true});
-      window.addEventListener('resize', scupdate);
-    }
-  }
-})();
-</script>
-<script defer src="/cta.js"></script>
-<script defer src="/_vercel/speed-insights/script.js"></script>
-<script defer src="/_vercel/insights/script.js"></script>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="#home"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="#home">Back to top ↑</a></div></footer>
 </body>
 </html>

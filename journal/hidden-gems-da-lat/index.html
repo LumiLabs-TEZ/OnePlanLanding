@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/journal/hidden-gems-da-lat" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1586595276832-b6840c79bdfc?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -72,72 +69,88 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Primary"><a class="on" href="/journal">Journal</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Language"><a class="on" href="/journal/hidden-gems-da-lat" hreflang="en">EN</a><a href="/vi/journal/hidden-gems-da-lat" hreflang="vi">VI</a></div>
-      <a class="get" href="/#download">Get the app</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Main navigation">
+ <a class="wordmark" href="/" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/">Home</a><a href="/journal/" class="active" aria-current="page">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a></div>
+ <a class="journal-language" href="/vi/journal/hidden-gems-da-lat/" lang="vi" aria-label="Read the Journal in Vietnamese">VI</a>
+ <a class="nav-cta" href="/#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/">Home</a><a href="/journal/">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a><a href="/journal/?category=story#articles">Stories</a><a href="/vi/journal/hidden-gems-da-lat/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/journal">← Journal</a>
     <p class="art-cat">Guide</p>
-    <h1>Hidden Gems in Da Lat: A Love Letter to the Quieter Side</h1>
+    <h1 data-word-reveal>Hidden Gems in Da Lat: A Love Letter to the Quieter Side</h1>
     <div class="art-meta"><span>By the OnePlan team</span><span class="dot">·</span><span>June 2026</span><span class="dot">·</span><span>10 min read</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1586595276832-b6840c79bdfc?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="The yellow Da Lat railway station under a clear blue sky with bright marigold flowers" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/hidden-gems-da-lat.webp" fetchpriority="high" alt="The yellow Da Lat railway station under a clear blue sky with bright marigold flowers" /></div>
 
     <div class="art-body">
 <p class="lead">There is a morning in Da Lat you will keep coming back to: the sky still hazy with mist, the air cold enough to make you pull your neck into your jacket, and somewhere down a narrow alley a thread of wood smoke curling together with the smell of freshly roasted coffee. You slow your steps, your breath turns to little white clouds, and something inside you quietly settles. This is a Da Lat very different from the crowded check-in photos you keep seeing online.</p>
 
 <p>I'm writing this as a small love letter to that quiet side of Da Lat. The side you only meet when you walk a little slower, set out a little earlier, or turn down some unnamed road. Not to look down on the famous spots, they got famous for a reason. But to invite you to try a different way of traveling here: less rushed, less crowded, and full of moments that belong only to you.</p>
 
-<h2>A hidden gem in Da Lat isn't an address, it's a feeling</h2>
+<h2 data-word-reveal>A hidden gem in Da Lat isn't an address, it's a feeling</h2>
 
 <p>If you search "hidden gems Da Lat" online, you'll get a list. But here's the funny thing: the moment a place has been on enough lists for long enough, it stops being hidden. So instead of handing you a string of coordinates, I want to show you how to recognize a hidden gem, so you can find your own version of it.</p>
 
 <p>A hidden gem usually carries a few familiar signs. It's slightly hard to reach, you have to walk a few hundred meters more or turn down a bend the tour buses can't take. It tends to be empty at exactly the hour when everyone is still asleep or already back at the hotel. And most importantly, it gives you a moment to breathe, a view, a taste you don't have to line up for or photograph in a hurry before moving on. Once you start noticing those signs, the whole of Da Lat opens up in a different way.</p>
 
 <p class="art-midcta">Planning a trip of your own? Save places, build the days and split costs in OnePlan, free to start. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Get OnePlan →</a></p>
-      <h2>Forest cafes tucked into the pines, looking down over the valley</h2>
+      <h2 data-word-reveal>Forest cafes tucked into the pines, looking down over the valley</h2>
 
 <p>Da Lat has a kind of cafe I'm very fond of: perched halfway up a hill, nestled deep among the pines, its windows opening onto a green valley blurred with mist. You order a hot coffee, sit right against the glass, and watch the clouds drift past the pine canopies. No thumping music, no crowd fighting over the photo corner. Just the sound of the wind and the soft rustle of pine needles.</p>
 
 <p>Cafes like these are rarely right on the main road. You tend to find them while wandering by motorbike around the edge of town, spotting a small wooden sign pointing up a slope, and turning in out of curiosity. My tip is to go in the early morning or late afternoon, when the light leans low and the mist hasn't fully lifted, because that's when the valley is loveliest and the cafe is quietest too.</p>
 
-<h2>A pine hill or a small lake to catch the sunrise</h2>
+<h2 data-word-reveal>A pine hill or a small lake to catch the sunrise</h2>
 
 <p>Sunrise in Da Lat is a gift a lot of people sleep right through. Everyone thinks of the famous cloud-hunting spots, the ones already jammed with motorbikes and chatter by five in the morning. But all around the city there are countless little pine hills, countless still lakes you can almost have to yourself if you're willing to get up early.</p>
 
 <p>Picture this: the sky still dim, you ride up a quiet slope, prop your bike beside a row of pines, and sit down to wait. Mist hangs over the lake like a sheet of gauze. The sun rises slowly, washing a whole stretch of sky pink, and you hear the first bird of the day clearly. Nobody honking, nobody stepping into your frame. Just you, and a morning that's entirely whole. Places like these usually sit a little way from the center, and the easiest way to find them is to ask the locals, or simply to get up early and wander.</p>
 
-<h2>Tiny eateries, piping hot, full of local flavor</h2>
+<h2 data-word-reveal>Tiny eateries, piping hot, full of local flavor</h2>
 
 <p>Honestly, the most healing part of Da Lat for me lives in the tiniest little eateries. A roadside bánh căn stall, served straight off the griddle, dipped in a bowl of fish sauce with a rich, fatty meatball in it. A nem nướng spot, hot off the grill, rolled up with cool fresh herbs and crisp rice paper. A corner snail joint as night falls, where you slurp and laugh with your friends at the same time. And especially, a glass of warm soy milk on a bitterly cold night, the cup warming both your hands and your whole evening with it.</p>
 
 <p>These places are rarely fancy. Often it's just a few plastic stools, a handwritten sign, an auntie who has stood at that stove for decades. But that's exactly the taste of Da Lat. My trick for finding them is simple: go at the hour the locals eat, drop into whichever place is full of regulars, and don't be shy about asking the folks nearby, “what's good to eat around here?” People in Da Lat are so kind, ask and they'll point you the way with real care.</p>
 
-<h2>Flower farms, greenhouses on the edge of town and a morning at the market</h2>
+<h2 data-word-reveal>Flower farms, greenhouses on the edge of town and a morning at the market</h2>
 
 <p>Head a little way out of the center and you'll find another Da Lat: flower farms stretching into the distance, greenhouses glinting in the early sun, rows of strawberries and lush green artichoke. Some places are happy to let you wander in, pick strawberries, or simply stand in a sea of hydrangeas and breathe. Standing in the middle of farmland, smelling damp earth and growing things, feels very different from the noisy Da Lat downtown.</p>
 
 <p>And if you can drag yourself up really early, try stopping by a local market while the sky is still dim. That's when Da Lat is at its most real: stalls of just-picked vegetables still beaded with dew, food carts steaming away, the bustle of buyers and sellers that somehow feels warm. You buy a bag of strawberries, a glass of soy milk, tuck yourself into a corner and watch the city wake up. It's the kind of moment no photo ever quite captures.</p>
 
-<h2>A quiet waterfall, a pine pass for an easy drive</h2>
+<h2 data-word-reveal>A quiet waterfall, a pine pass for an easy drive</h2>
 
 <p>Da Lat and the land around it have plenty of waterfalls, and not every one of them is crowded. There are small falls hidden behind a stretch of forest road, where you hear the water before you ever see it. Sitting beside a quiet waterfall, letting the cool spray drift onto your face, is its own kind of chill.</p>
 
 <p>I'm also smitten with the mountain passes around Da Lat, those winding stretches between two rows of pines, mist draped halfway up, and almost no one but you and your bike. You don't need a destination. Just ride slowly, roll the window down or pull your mask down a touch to breathe in the crystal-clear cold, and let the road carry you. Often the loveliest gem isn't the destination at all, but the stretch of road between two places.</p>
 
-<h2>A few hidden gems worth pinning right now</h2>
+<h2 data-word-reveal>A few hidden gems worth pinning right now</h2>
 <p>I know, I just said I would not simply hand you a list. But a few honest starting points never hurt, so here are some quieter, mildly viral spots worth saving, each with a map link. One thing to keep in mind: cafes and gardens in Da Lat change their hours, their look, and sometimes even their name, so tap the map to check before you head out, and treat each photo as the feeling of the place rather than the exact corner.</p>
 <h3>1. Đồi Thiên Phúc Đức (Cây thông cô đơn)</h3>
 <figure><img src="https://images.unsplash.com/photo-1766552751764-22f92d29f7c2?w=1100&amp;h=620&amp;q=80&amp;auto=format&amp;fit=crop" alt="Misty pine hills above a sea of soft morning clouds at dawn" loading="lazy" /></figure>
@@ -164,7 +177,7 @@
 <figure><img src="https://images.unsplash.com/photo-1699670425934-b30d13e63fea?w=1100&amp;h=620&amp;q=80&amp;auto=format&amp;fit=crop" alt="A colorful spread of Vietnamese dishes seen from above" loading="lazy" /></figure>
 <p><strong>Local eatery · 27/44 Yersin, near the centre.</strong> A bánh căn spot under an old avocado tree, which is why locals call it Cây Bơ, a true neighborhood favorite. Hot little rice cakes with quail egg, pork or shrimp dipped in a rich savory mince sauce, all for about 30k a plate. <a href="https://www.google.com/maps/search/?api=1&amp;query=B%C3%A1nh%20c%C4%83n%20C%C3%A2y%20B%C6%A1%2027%2F44%20Yersin%20%C4%90%C3%A0%20L%E1%BA%A1t" target="_blank" rel="noopener">Open in Google Maps →</a></p>
 
-<h2>How to keep the gems you find</h2>
+<h2 data-word-reveal>How to keep the gems you find</h2>
 
 <p>Here's something I learned after a lot of trips: inspiration arrives fast and leaves just as fast. You scroll past a TikTok of a forest cafe so pretty it makes you weak, you tell yourself “I absolutely have to go there when I'm in Da Lat,” and three days later it's gone from your memory. By the time you actually make it to Da Lat, you can't recall its name or where it even was.</p>
 
@@ -181,7 +194,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Frequently asked questions</h2>
+    <h2 data-word-reveal>Frequently asked questions</h2>
     <div class="art-body">
       <p class="q"><strong>How do I avoid the crowds when looking for hidden gems in Da Lat?</strong></p>
       <p>The simplest way is to travel off-peak: go very early at sunrise or in the late afternoon, before the tour buses arrive or after they leave. It also helps to head a little way out of the center, turn down small unnamed slopes, and ask locals where they like to go. The loveliest, quietest spots are usually not right on the main road.</p>
@@ -198,14 +211,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Plan less. Trip more.</span>
-    <span class="links"><a href="/">Home</a><a href="/journal">Journal</a><a href="/privacy-policy">Privacy</a><a href="/termandconditions">Terms</a></span>
-  </div>
-</footer>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="/">Back to top ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

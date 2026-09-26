@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/journal/lan-bien-luu-y" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1764099906950-3738f43131af?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -80,35 +77,51 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Primary"><a class="on" href="/journal">Journal</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Language"><a class="on" href="/journal/lan-bien-luu-y" hreflang="en">EN</a><a href="/vi/journal/lan-bien-luu-y" hreflang="vi">VI</a></div>
-      <a class="get" href="/#download">Get the app</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Main navigation">
+ <a class="wordmark" href="/" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/">Home</a><a href="/journal/" class="active" aria-current="page">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a></div>
+ <a class="journal-language" href="/vi/journal/lan-bien-luu-y/" lang="vi" aria-label="Read the Journal in Vietnamese">VI</a>
+ <a class="nav-cta" href="/#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/">Home</a><a href="/journal/">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a><a href="/journal/?category=story#articles">Stories</a><a href="/vi/journal/lan-bien-luu-y/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/journal">← Journal</a>
     <p class="art-cat">Guide</p>
-    <h1>Diving and the things worth knowing first</h1>
+    <h1 data-word-reveal>Diving and the things worth knowing first</h1>
     <div class="art-meta"><span>By the OnePlan team</span><span class="dot">·</span><span>June 2026</span><span class="dot">·</span><span>8 min read</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1764099906950-3738f43131af?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="Two people swimming in bright clear turquoise ocean water on a sunny day" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/lan-bien-luu-y.webp" fetchpriority="high" alt="Two people swimming in bright clear turquoise ocean water on a sunny day" /></div>
 
     <div class="art-body">
 <p class="lead">There's a moment almost everyone remembers from the first time they put their face under the water. You take a breath, tip forward, and the noisy world above just switches off. The slap of the waves, the voices calling from the shore, all of it falls away. What's left is a deep, endless blue, a few shafts of sunlight rippling down like curtains, and a small school of fish drifting past right in front of your mask, calm as anything, as if you were the strange visitor here. For those few seconds, you forget where you are.</p>
 
 <p>The most beautiful part of the sea isn't always at the surface. But to get down into that quiet, blue world safely, there are a few things worth knowing before you go. This is a gentle guide for beginners, so your first time under feels both wonderful and reassuring.</p>
 
-<h2>Snorkeling and scuba diving are two very different things</h2>
+<h2 data-word-reveal>Snorkeling and scuba diving are two very different things</h2>
 
 <p>People tend to lump it all together as "diving," but there are really two different activities, and telling them apart helps you pick the one that fits you.</p>
 
@@ -117,7 +130,7 @@
 <p><strong>Scuba diving</strong> is a different story altogether. You go deeper, carry a tank of air on your back, and breathe through a regulator. The feeling of hanging weightless in the middle of the sea is magical, but it comes with serious rules about pressure and how your body handles air at depth. This is not something to figure out from a video, or to have a friend "show you real quick" before you jump in. Scuba diving <strong>always</strong> needs to be learned through a proper beginner course.</p>
 
 <p class="art-midcta">Planning a trip of your own? Save places, build the days and split costs in OnePlan, free to start. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Get OnePlan →</a></p>
-      <h2>Learn it properly, and go with people who know what they're doing</h2>
+      <h2 data-word-reveal>Learn it properly, and go with people who know what they're doing</h2>
 
 <p>If you want to try scuba, start with a beginner course from a recognized organization. A guided "try dive," where an instructor stays right beside you, is also a lovely way to taste it before you commit to the full thing. The point is that you're taught properly, not dropped in the water to fend for yourself.</p>
 
@@ -127,7 +140,7 @@
 
 <p>Having someone beside you isn't just for nice photos. Two people keep an eye on each other, and if one of you runs into a small snag, the other can help right away. Underwater, a little problem handled early is no problem at all.</p>
 
-<h2>A few safety basics, in plain language</h2>
+<h2 data-word-reveal>A few safety basics, in plain language</h2>
 
 <p>You don't need to memorize a textbook, but these core few are worth keeping close:</p>
 
@@ -139,7 +152,7 @@
 <li><strong>Never go beyond your training or your comfort.</strong> If you don't feel ready to go deeper, just say so. There's nothing to be shy about. The sea isn't going anywhere, and you can come back when you're more confident.</li>
 </ul>
 
-<h2>Health and timing</h2>
+<h2 data-word-reveal>Health and timing</h2>
 
 <p>Diving looks gentle from the outside, but your body is working harder than you'd think. So get in the water when you're genuinely well.</p>
 
@@ -147,7 +160,7 @@
 
 <p>One thing beginners often forget: <strong>after scuba diving, you need to wait the recommended time before flying.</strong> Your body needs time to release the gas it absorbed at depth, so if your flight home is scheduled right after your last dive, plan a safe gap in between. Ask your dive center about the specific timing, and they'll guide you.</p>
 
-<h2>Be kind to the ocean</h2>
+<h2 data-word-reveal>Be kind to the ocean</h2>
 
 <p>That blue world is beautiful because it's intact, and the best thing about being a diver is knowing how to leave it intact for whoever comes next. A few very small things say everything.</p>
 
@@ -171,7 +184,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Frequently asked questions</h2>
+    <h2 data-word-reveal>Frequently asked questions</h2>
     <div class="art-body">
       <p class="q"><strong>What's the difference between snorkeling and scuba diving?</strong></p>
       <p>Snorkeling means floating at the surface with a mask and snorkel, breathing ordinary air with no course needed, so almost anyone can try it. Scuba diving takes you deeper, breathing from a tank on your back, so it always needs a proper beginner course and a licensed operator.</p>
@@ -190,14 +203,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Plan less. Trip more.</span>
-    <span class="links"><a href="/">Home</a><a href="/journal">Journal</a><a href="/privacy-policy">Privacy</a><a href="/termandconditions">Terms</a></span>
-  </div>
-</footer>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="/">Back to top ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

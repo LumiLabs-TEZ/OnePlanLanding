@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/journal/visa-schengen-multiple" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1693620727098-e389c997bb08?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -80,42 +77,58 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Primary"><a class="on" href="/journal">Journal</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Language"><a class="on" href="/journal/visa-schengen-multiple" hreflang="en">EN</a><a href="/vi/journal/visa-schengen-multiple" hreflang="vi">VI</a></div>
-      <a class="get" href="/#download">Get the app</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Main navigation">
+ <a class="wordmark" href="/" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/">Home</a><a href="/journal/" class="active" aria-current="page">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a></div>
+ <a class="journal-language" href="/vi/journal/visa-schengen-multiple/" lang="vi" aria-label="Read the Journal in Vietnamese">VI</a>
+ <a class="nav-cta" href="/#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/">Home</a><a href="/journal/">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a><a href="/journal/?category=story#articles">Stories</a><a href="/vi/journal/visa-schengen-multiple/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/journal">← Journal</a>
     <p class="art-cat">Visa</p>
-    <h1>The power of a multiple-entry Schengen visa</h1>
+    <h1 data-word-reveal>The power of a multiple-entry Schengen visa</h1>
     <div class="art-meta"><span>By the OnePlan team</span><span class="dot">·</span><span>June 2026</span><span class="dot">·</span><span>7 min read</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1693620727098-e389c997bb08?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="A clean bright flatlay of passports on colorful sunny travel postcards" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/visa-schengen-multiple.webp" fetchpriority="high" alt="A clean bright flatlay of passports on colorful sunny travel postcards" /></div>
 
     <div class="art-body">
 <p class="lead">There is a tiny kind of joy that only someone holding a Schengen visa really understands. You are standing in a train station somewhere in Europe, looking at a dirt-cheap ticket to another country for the price of lunch, and you wonder: am I allowed to go, or will going there burn up my visa for good? That little in-between feeling, it turns out, comes down to one small line on your visa that most people never notice.</p>
 
 <p>That line usually sits under "Number of entries", and it only has a few possibilities: 1, 2, or MULT. It sounds dry, but it shapes a lot about your trip. Today I want to tell you about that little word MULT, the multiple-entry Schengen visa, and why it is quietly more powerful than you think.</p>
 
-<h2>What single-entry and multiple-entry actually mean</h2>
+<h2 data-word-reveal>What single-entry and multiple-entry actually mean</h2>
 
 <p>Picture your visa as a ticket into a theme park. A single-entry visa is a one-time ticket. You walk through the gate, go in, have all the fun you want, but the moment you step back out, the ticket is spent. To get back in, you have to buy a new one. In visa language, the "gate" here is the border of the Schengen area. You enter once, you move freely between the Schengen countries, but if you leave the area, even just to pop over to a neighbor next door, your entry is considered used up.</p>
 
 <p>A multiple-entry visa, on the other hand, is like an in-and-out pass that works for as long as the ticket is valid. You enter the Schengen area, explore, step out, then come back, as many times as you like, as long as the visa has not expired and you do not overstay your allowed days. That is exactly what makes it the ideal travel companion for anyone who loves to keep moving.</p>
 
 <p class="art-midcta">Planning a trip of your own? Save places, build the days and split costs in OnePlan, free to start. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Get OnePlan →</a></p>
-      <h2>Why multiple-entry is worth so much</h2>
+      <h2 data-word-reveal>Why multiple-entry is worth so much</h2>
 
 <p>Let me talk about the real-life part, the part that makes you genuinely grateful for this little visa.</p>
 
@@ -125,7 +138,7 @@
 
 <p><strong>Your future trips go more smoothly.</strong> Once you have a "history" of holding a multiple-entry visa and using it honestly and by the rules, the next applications tend to feel lighter. You have shown that you go and come back, that you do not overstay, that you cause no trouble. That trust accumulates, and it travels with you.</p>
 
-<h2>The 90-days-in-180 rule, told the friendly way</h2>
+<h2 data-word-reveal>The 90-days-in-180 rule, told the friendly way</h2>
 
 <p>This is the part that trips up the most people, so I will go slowly.</p>
 
@@ -135,7 +148,7 @@
 
 <p>And here is the most important thing, the part I really want you to remember: <strong>your visa's validity is not the number of days you are allowed to stay.</strong> These are two completely different things. A multiple-entry visa might be valid from January to December, a window a whole year long. But that does not mean you can stay in Europe for all twelve months. The visa's validity is simply the stretch of time the visa is "alive" and usable for entering. How long you may actually stay is still capped by that 90-in-180 rule. Put plainly: the visa is a door that stays open for a year, but each time you step through it, you can only be in the house for a certain while before you have to step back out.</p>
 
-<h2>How to make a multiple-entry visa more likely</h2>
+<h2 data-word-reveal>How to make a multiple-entry visa more likely</h2>
 
 <p>Let me be fair and say it upfront: there is no guaranteed formula. But there are a few honest habits that make your application look brighter in a consulate's eyes.</p>
 
@@ -148,7 +161,7 @@
 
 <p>If you are the type who likes to hop between countries on a single trip, especially when the route mixes Schengen and non-Schengen stops, keeping all your saved places and plans in one app keeps the multi-stop trip from getting messy. I tend to use OnePlan for that, saving a restaurant I spotted on TikTok, pinning it on the map, then laying it out day by day, so that as I cross this border and that one, I still know where I am headed today, who is holding the money, and who has paid for what.</p>
 
-<h2>One last gentle reminder</h2>
+<h2 data-word-reveal>One last gentle reminder</h2>
 
 <p>Here is a truth to carry with you through all of this: whether you are granted a single or multiple-entry visa, and how long it lasts, rests entirely with the consulate. You can prepare the most beautiful application and still, no one can promise the outcome in advance. The rules can also change over time, from country to country, from season to season.</p>
 
@@ -163,7 +176,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Frequently asked questions</h2>
+    <h2 data-word-reveal>Frequently asked questions</h2>
     <div class="art-body">
       <p class="q"><strong>How is a multiple-entry Schengen visa different from a single-entry one?</strong></p>
       <p>A single-entry visa only lets you enter once, and if you leave the Schengen area it is considered used up, so getting back in requires a new visa. A multiple-entry visa lets you enter and leave the area as many times as you like while the visa is valid, as long as you do not overstay your allowed days.</p>
@@ -182,14 +195,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Plan less. Trip more.</span>
-    <span class="links"><a href="/">Home</a><a href="/journal">Journal</a><a href="/privacy-policy">Privacy</a><a href="/termandconditions">Terms</a></span>
-  </div>
-</footer>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="/">Back to top ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

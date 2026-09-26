@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/vi/journal/app-du-lich-nhom" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1758275557315-53f66f57119a?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -51,28 +48,44 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/vi"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Chính"><a class="on" href="/vi/journal">Nhật ký</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Ngôn ngữ"><a href="/journal/app-du-lich-nhom" hreflang="en">EN</a><a class="on" href="/vi/journal/app-du-lich-nhom" hreflang="vi">VI</a></div>
-      <a class="get" href="/vi#download">Tải ứng dụng</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Điều hướng chính">
+ <a class="wordmark" href="/vi/" aria-label="Trang chủ OnePlan"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/vi/">Trang chủ</a><a href="/vi/journal/" class="active" aria-current="page">Nhật ký</a><a href="/vi/journal/?category=trip#articles">Lịch trình</a><a href="/vi/journal/?category=guide#articles">Cẩm nang</a></div>
+ <a class="journal-language" href="/journal/app-du-lich-nhom/" lang="en" aria-label="Read this article in English">EN</a>
+ <a class="nav-cta" href="/vi/#download">Tải OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/vi/">Trang chủ</a><a href="/vi/journal/">Nhật ký</a><a href="/vi/journal/?category=trip#articles">Lịch trình</a><a href="/vi/journal/?category=guide#articles">Cẩm nang</a><a href="/vi/journal/?category=story#articles">Câu chuyện</a><a href="/journal/app-du-lich-nhom/" lang="en">English ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/vi/journal">← Nhật ký</a>
     <p class="art-cat">Blog</p>
-    <h1>Du lịch nhóm: từ một nhóm chat đầy ắp, đến một chuyến đi nhàn tênh</h1>
+    <h1 data-word-reveal>Du lịch nhóm: từ một nhóm chat đầy ắp, đến một chuyến đi nhàn tênh</h1>
     <div class="art-meta"><span>Bởi Danny, đội ngũ OnePlan</span><span class="dot">·</span><span>Tháng 6, 2026</span><span class="dot">·</span><span>12 phút đọc</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1758275557315-53f66f57119a?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nhóm bạn trẻ cười đùa và vẫy tay cùng nhau trong công viên xanh đầy nắng" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/app-du-lich-nhom.webp" fetchpriority="high" alt="Nhóm bạn trẻ cười đùa và vẫy tay cùng nhau trong công viên xanh đầy nắng" /></div>
 
     <div class="art-body">
       <p class="lead">Có một khoảnh khắc gần như nhóm bạn nào cũng từng trải qua. Một người bất chợt gửi vào nhóm chat một bức ảnh bãi biển xanh ngắt, kèm theo câu hỏi đầy hào hứng: “Hay hè này cả nhóm đi biển đi mấy má?” Chỉ vài phút sau, nhóm chat vốn im lặng suốt nhiều ngày bỗng sống dậy. Người đồng ý đi biển, người thích lên núi, một người bắt đầu gửi một quán cà phê vừa xem trên TikTok, người khác thì mở ứng dụng săn vé máy bay và thông báo rằng giá đang rất rẻ.</p>
@@ -83,7 +96,7 @@
 
       <p>Đi du lịch nhóm có lẽ là một trong những trải nghiệm vui nhất khi có bạn bè bên cạnh. Nhưng trước khi được ngồi cùng nhau trên một chuyến bay hay ngắm hoàng hôn ở một nơi xa, cả nhóm thường phải vượt qua một hành trình khác không kém phần gian nan: <strong>hành trình vật lộn với kế hoạch du lịch</strong>.</p>
 
-      <h2>Khi một nhóm chat không còn đủ cho một chuyến đi</h2>
+      <h2 data-word-reveal>Khi một nhóm chat không còn đủ cho một chuyến đi</h2>
       <p>Vấn đề thường không nằm ở việc mỗi người có một sở thích khác nhau. Sự khác biệt ấy đôi khi còn khiến chuyến đi thú vị hơn là đằng khác. Điều thực sự khiến mọi thứ trở nên rối rắm chính là việc cả nhóm đang cố tổ chức một chuyến đi bằng những công cụ vốn không được tạo ra cho việc đó.</p>
       <p>Nhóm chat rất tuyệt để trò chuyện, nhưng lại không phải nơi lý tưởng để đưa ra quyết định. Một địa điểm vừa được gửi lên có thể nhanh chóng biến mất giữa hàng chục tin nhắn khác. Một câu hỏi về ngày khởi hành có thể được hỏi lại nhiều lần, nhưng vẫn không ai chắc đâu mới là phương án cuối cùng.</p>
       <p>Lịch trình cũng thế, cũng thường xuất hiện dưới rất nhiều hình thức khác nhau. Nam “cần cù” thì ngồi gõ và lưu trong ứng dụng ghi chú, Trinh “admin” thì đang làm bảng tính với hằng hà sa số công thức trên Excel, Quỳnh Anh khỏe hơn thì chụp màn hình mấy chỗ chill chill ưng ý rồi gửi vào nhóm, nhỏ Tâm thì lại có thêm một danh sách “TOP 20 ĐỊA ĐIỂM NHẤT ĐỊNH PHẢI ĐẾN TRONG ĐỜI” trên bản đồ. Đến gần ngày đi, nguyên một nhóm bốn người, mỗi người một lịch trình tưởng tượng trong đầu, không ai nhường ai, có thể kể ra là đánh nhau được liền luôn.</p>
@@ -92,13 +105,13 @@
       <p>Mấy câu này bắt đầu xuất hiện là tới khúc đau đầu rồi đó. Tính toán bằng trí nhớ thì dễ sai, ghi vào Excel lại mất thời gian. Không nhắc thì có thể quên, mà nhắc nhiều quá cũng ngại, mà không nhắc thì tháng sau ăn Hảo Hảo.</p>
 
       <p class="art-midcta">Đang lên kế hoạch cho chuyến của mình? Lưu địa điểm, dựng lịch trình và chia tiền trong OnePlan, miễn phí để bắt đầu. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Tải OnePlan →</a></p>
-      <h2>Một app du lịch nhóm tốt nên có gì?</h2>
+      <h2 data-word-reveal>Một app du lịch nhóm tốt nên có gì?</h2>
       <p>Có rất nhiều ứng dụng được giới thiệu là công cụ hỗ trợ du lịch. Nhưng không phải app nào cũng thực sự phù hợp với một nhóm đông người. Trước khi tải thêm một ứng dụng mới, có năm điều quan trọng mà cả nhóm nên để ý.</p>
       <p>Đầu tiên là khả năng cùng nhau lập kế hoạch. Tất cả thành viên cần nhìn thấy một phiên bản chung và những thay đổi mới nhất, thay vì liên tục gửi lại file hay ảnh chụp màn hình. Tiếp theo là bản đồ. Khi tất cả địa điểm được đặt lên cùng một bản đồ, ai cũng sẽ dễ dàng nhận ra quán ăn sáng nào gần khách sạn, còn khu tham quan thì có thể ghép chung ngày với nhà hàng ven đồi để đỡ khiến cả nhóm phải di chuyển quá xa.</p>
       <p>Lịch trình chi tiết mỗi ngày cũng rất cần thiết. Không chỉ để biết sáng đi đâu, chiều làm gì, mà còn giúp cả nhóm hình dung được nhịp độ của chuyến đi: ngày nào nên đi nhiều, ngày nào nên để trống một chút để nghỉ ngơi, healing. Sau đó là phần quản lý chi tiêu. Một app tốt nên ghi lại được ai đã trả bao nhiêu tiền, ai chia chung khoản chi đó và cuối cùng mỗi người cần chuyển cho ai bao nhiêu.</p>
       <p>Cuối cùng, một ứng dụng tốt nên đủ đơn giản để mọi người có thể bắt đầu sử dụng ngay. Bởi một công cụ dù mạnh đến đâu cũng không có nhiều ý nghĩa nếu chỉ có một người trong nhóm hiểu cách dùng.</p>
 
-      <h2>Những nhóm app du lịch phổ biến</h2>
+      <h2 data-word-reveal>Những nhóm app du lịch phổ biến</h2>
       <p>Mỗi ứng dụng thường giải quyết rất tốt một phần của chuyến đi. Vì vậy, lựa chọn phù hợp sẽ phụ thuộc vào vấn đề mà nhóm bạn muốn giải quyết nhất.</p>
       <p><strong>Splitwise và Tricount</strong> thường được nhắc đến khi một nhóm cần theo dõi chi tiêu. Điểm mạnh của những ứng dụng này là khả năng ghi lại từng khoản, chia cho các thành viên và tự động bù trừ để đưa ra kết quả cuối cùng. Thay vì tất cả mọi người chuyển tiền qua lại cho nhau, app sẽ tối ưu thành những giao dịch cần thiết nhất. Tuy nhiên, đây chủ yếu vẫn là công cụ quản lý tài chính. Bạn sẽ cần thêm một nơi khác để lưu địa điểm, dựng lịch trình và quản lý kế hoạch chung.</p>
       <p><strong>Wanderlog</strong> được nhiều người biết đến nhờ khả năng xây dựng hành trình và xem các địa điểm trên bản đồ. Những ứng dụng thuộc nhóm này đặc biệt hữu ích khi bạn muốn sắp xếp điểm tham quan theo từng ngày và hình dung tuyến đường di chuyển. Tuy nhiên, phần quản lý chi tiêu thường chỉ đóng vai trò bổ sung, thay vì trở thành một hệ thống chia tiền đầy đủ cho cả nhóm.</p>
@@ -106,7 +119,7 @@
       <p>Riêng với OnePlan Travel, một trong những điểm khác biệt là khả năng biến những video social và reel bạn đã lưu thành địa điểm nằm trên bản đồ. Bởi đôi khi cảm hứng cho một chuyến đi không bắt đầu từ một bài hướng dẫn dài, mà là vài giây khi nhìn thấy một quán cà phê nhỏ vintage, một góc check-in đẹp ít người biết hay một món ăn siêu hấp dẫn xuất hiện trên TikTok. Thay vì lưu video rồi quên mất, bạn có thể đưa đường dẫn vào app để nhận diện địa điểm và ghim trực tiếp lên bản đồ.</p>
       <figure class="art-shot"><img src="/assets/screens/Map-places.png" alt="Lưu địa điểm từ video và ghim lên bản đồ trong OnePlan" loading="lazy" /><figcaption>Lưu địa điểm từ video, OnePlan tự nhận diện và ghim lên bản đồ.</figcaption></figure>
 
-      <h2>Từ một ý tưởng trong nhóm chat đến một chuyến đi thật</h2>
+      <h2 data-word-reveal>Từ một ý tưởng trong nhóm chat đến một chuyến đi thật</h2>
       <p>Để việc lên kế hoạch không kéo dài vô tận, cả nhóm có thể bắt đầu bằng năm bước khá đơn giản.</p>
       <p>Trước tiên, hãy chốt ba điều quan trọng nhất: điểm đến, thời gian và một mức ngân sách dự kiến. Không cần mọi thứ phải chính xác ngay từ đầu. Một khung như “Đà Nẵng, ba ngày hai đêm, khoảng năm triệu đồng mỗi người” đã đủ để cả nhóm bắt đầu tìm những lựa chọn phù hợp. Khi chưa có chiếc khung này, mọi ý tưởng đều có vẻ hay nhưng rất khó để đi đến quyết định.</p>
       <p>Sau đó, hãy tạo một nơi chung để gom ý tưởng. Mỗi người trong nhóm thường có một cách tìm cảm hứng khác nhau. Người xem TikTok, người lưu bài trên Instagram, người đọc blog, người thích tìm quán trên bản đồ, người lại có một danh sách đã ghi chú từ nhiều tháng về trước. Thay vì gửi tất cả vào nhóm chat, hãy tạo một bộ sưu tập chung để mọi người cùng thêm địa điểm, đường dẫn hoặc video.</p>
@@ -117,28 +130,28 @@
       <p>Và cuối cùng, hãy chấp nhận rằng không có lịch trình nào tồn tại nguyên vẹn sau khi chuyến đi bắt đầu. Săn mây lúc 4h30 sáng ở Đà Lạt, không một ai dậy nổi. Một quán ăn bất ngờ đóng cửa, do chủ quán đã gom đủ tiền đi Bangkok chơi. Hay do trời đổ mưa bất chợt mà chẳng ai có thể lường trước được. Vì vậy, lịch trình nên đủ linh hoạt để thay đổi ngay trên điện thoại. Khi một người cập nhật lịch trình, tất cả thành viên còn lại đều sẽ thấy đã có thay đổi gì so với lịch trình ban đầu.</p>
       <p>Lịch trình lúc này không còn là một danh sách bắt buộc phải hoàn thành, mà đóng vai trò giống như một chiếc la bàn giúp cả nhóm biết mình đang ở đâu và có thể đi tiếp như thế nào.</p>
 
-      <h2>Sẽ là lần cuối cùng đi chung với nhau nếu chuyện tiền bạc không minh bạch</h2>
+      <h2 data-word-reveal>Sẽ là lần cuối cùng đi chung với nhau nếu chuyện tiền bạc không minh bạch</h2>
       <p>Tiền bạc là một phần nhỏ của chuyến đi, nhưng lại có thể để lại cảm giác không vui rất lâu nếu không được xử lý rõ ràng. Và mỗi nhóm bạn thường có một cách riêng để quản lý vấn đề này.</p>
       <p>Cách đầu tiên là một người ứng trước rồi chia lại. Phương án này khá gọn trong lúc đi, nhưng người ứng tiền sẽ phải ghi nhớ rất nhiều khoản chi và mất thời gian tổng hợp sau chuyến đi.</p>
       <p>Cách thứ hai là tạo một quỹ chung. Mỗi thành viên đóng trước một số tiền vào đầu chuyến, sau đó các khoản ăn uống, di chuyển hay vé tham quan chung sẽ được lấy từ quỹ này. Cách này phù hợp với nhóm thân thiết và có mức chi tiêu tương đối giống nhau, nhưng vẫn cần ghi lại các khoản để mọi người biết quỹ đã được dùng như thế nào.</p>
       <p>Điều quan trọng là nên ghi ngay khi khoản chi vừa xảy ra. Đừng chờ đến tối hoặc cuối chuyến, bởi khi ấy rất khó nhớ chính xác ai đã tham gia vào bữa ăn nào hay ai không đi cùng chuyến taxi đó.</p>
       <p>Trước chuyến đi, cả nhóm cũng nên thống nhất khoản nào được chia đều và khoản nào mọi người tự trả. Tiền phòng, phương tiện chung hay vé tham quan thường dễ chia đều. Trong khi đó, đồ uống riêng, mua sắm cá nhân hoặc những món chỉ một vài người sử dụng nên được tách ra. Sau khi chuyến đi kết thúc, hãy chốt sổ càng sớm càng tốt. Đây là lúc mọi khoản chi vẫn còn rõ ràng, hóa đơn chưa thất lạc và mọi người vẫn còn đang hào hứng về chuyến đi.</p>
 
-      <h2>Ghi lại chi tiêu và chốt sổ trong một nốt nhạc</h2>
+      <h2 data-word-reveal>Ghi lại chi tiêu và chốt sổ trong một nốt nhạc</h2>
       <p>Đây có lẽ là lúc một ứng dụng du lịch nhóm trở nên hữu ích nhất. Thay vì mở bảng tính, cộng từng cột rồi nhắn riêng cho từng người, app có thể theo dõi toàn bộ khoản chi trong suốt hành trình.</p>
       <p>Bạn chỉ cần nhập số tiền và chọn những thành viên tham gia. Hệ thống sẽ tự tính phần của mỗi người, bù trừ những khoản đã ứng và đưa ra kết quả cuối cùng: ai sẽ được nhận lại tiền từ quỹ nhóm và ai cần nộp thêm vào quỹ.</p>
       <p>OnePlan Travel được xây dựng theo cách đó. Trong chuyến đi, cả nhóm có thể liên tục thêm chi tiêu. Đến ngày cuối, thay vì dành một buổi tối để ngồi tính toán, mọi người chỉ cần kiểm tra lại các khoản và chốt sổ bằng cách bấm vào nút “End Trip”.</p>
       <figure class="art-shot"><img src="/assets/screens/End-trip-breakdown.png" alt="Bảng chốt sổ và chia tiền cuối chuyến trong OnePlan" loading="lazy" /><figcaption>Bấm “End Trip”, app chốt sổ và chia tiền cho cả nhóm trong một chạm.</figcaption></figure>
       <p>Đây chính là khoảnh khắc mà tất cả mọi người trong nhóm hồi hộp nhất, khi mỗi người được biết chính xác họ đã chi bao nhiêu tiền và chi cho những phần nào. Đừng quá sốc khi nhìn vào con số cuối cùng nhé, hehe. Tiền bạc đã được giải quyết rõ ràng, còn những gì ở lại nên là một bữa nhậu ra trò, hay thậm chí là tiếp tục bàn kế hoạch cho chuyến đi tiếp theo.</p>
 
-      <h2>OnePlan Travel gom cả chuyến đi vào một nơi</h2>
+      <h2 data-word-reveal>OnePlan Travel gom cả chuyến đi vào một nơi</h2>
       <p>OnePlan Travel được tạo ra cho hành trình của một chuyến đi nhóm, từ khoảnh khắc đầu tiên khi cả nhóm tìm thấy một nơi muốn đến cho đến lúc khoản tiền cuối cùng được thanh toán.</p>
       <p>Bạn có thể lưu địa điểm từ social video hoặc reel nhờ OnePlan Travel, app sẽ nhận dạng hầu hết quán xá và điểm đến được nhắc tới trong nội dung video, sau đó tìm kiếm chúng lên bản đồ. Tất cả những nơi cả nhóm đã lưu sẽ xuất hiện trong cùng một không gian duy nhất, giúp mọi người dễ hình dung chuyến đi và sắp xếp địa điểm theo khu vực một cách hợp lý.</p>
       <p>Các địa điểm cũng có thể được tổ chức thành những bộ sưu tập riêng theo thành phố hoặc lưu theo phong cách cá nhân của mỗi người. Khi đã chọn được nơi muốn đến, cả nhóm có thể cùng xây dựng lịch trình từng ngày, thêm thời gian, ghi chú và cập nhật trực tiếp khi kế hoạch thay đổi.</p>
       <p>Trong suốt chuyến đi, OnePlan Travel tiếp tục giúp ghi lại chi tiêu, theo dõi ai đã thanh toán và tự động tính toán việc chia tiền vào cuối hành trình. Sau khi chuyến đi kết thúc, Hộ chiếu (Passport) trong app sẽ lưu lại những nơi bạn đã đặt chân đến, giống như một cuốn nhật ký nhỏ được viết bằng những thành phố, địa điểm và kỷ niệm.</p>
       <figure class="art-shot"><img src="/assets/screens/Passport.png" alt="Hộ chiếu lưu lại những nơi đã đi qua trong OnePlan" loading="lazy" /><figcaption>Hộ chiếu lưu lại những nơi bạn đã đặt chân đến.</figcaption></figure>
 
-      <h2>Tiện lợi và thân thiện với người dùng</h2>
+      <h2 data-word-reveal>Tiện lợi và thân thiện với người dùng</h2>
       <p>Một chuyến đi nhóm sẽ luôn có những ý kiến khác nhau, những lần đổi kế hoạch vào phút cuối và đôi khi là vài cuộc tranh luận xem tối nay nên ăn gì. Có lẽ đó cũng là một phần khiến chuyến đi trở nên đáng nhớ.</p>
       <p>Nhưng những điều thú vị ấy không nhất thiết phải đi kèm với một nhóm chat hỗn loạn, nhiều bản lịch trình khác nhau và một bảng tính chi tiêu dài đến mức không ai muốn mở. Khi ý tưởng, bản đồ, lịch trình và chi phí được đặt trong cùng một nơi, cả nhóm có thể dành ít thời gian hơn cho việc tổ chức và nhiều thời gian hơn để thật sự tận hưởng chuyến đi.</p>
       <p>OnePlan Travel hiện miễn phí để bắt đầu trên iOS. Phiên bản Android cũng đang được phát triển và sẽ sớm ra mắt trong thời gian tới. Mách bạn một lưu ý nhỏ: bản Basic của OnePlan Travel đã có đầy đủ bộ công cụ giúp bạn quản lý chuyến đi tiện lợi. Bản Pro sẽ phù hợp cho những thành viên muốn kiểm soát kỹ giới hạn chi tiêu của cả nhóm, cũng như có nhu cầu dùng thêm các công cụ AI hỗ trợ.</p>
@@ -153,7 +166,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Câu hỏi thường gặp</h2>
+    <h2 data-word-reveal>Câu hỏi thường gặp</h2>
     <div class="art-body">
       <p class="q"><strong>App du lịch nhóm nào tốt nhất?</strong></p>
       <p>Tùy nhu cầu. Nếu chỉ cần chia tiền thì các app như Splitwise hay Tricount rất mạnh. Nếu muốn vừa lên kế hoạch vừa chia tiền trong cùng một chỗ, hãy chọn app tất cả trong một như OnePlan.</p>
@@ -176,14 +189,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Lên kế hoạch ít hơn. Đi nhiều hơn.</span>
-    <span class="links"><a href="/vi">Trang chủ</a><a href="/vi/journal">Nhật ký</a><a href="/vi/privacy-policy">Bảo mật</a><a href="/vi/termandconditions">Điều khoản</a></span>
-  </div>
-</footer>
+<footer lang="vi" class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/vi/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>Cho mọi nơi bạn muốn đến.<br>Cùng những người bạn muốn đi cùng.</p><div class="footer-links"><a href="/vi/journal/">Nhật ký</a><a href="/vi/brand/">Bộ nhận diện</a><a href="/vi/privacy-policy/">Bảo mật</a><a href="/vi/termandconditions/">Điều khoản</a><a href="/" lang="en">English ↗</a></div></div><div class="footer-badges" aria-label="OnePlan trên các cộng đồng sản phẩm"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel trên Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="Xếp hạng OnePlan Travel trên Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Bớt lo kế hoạch. Thêm vui chuyến đi.</span><a href="/vi/">Về đầu trang ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

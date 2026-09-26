@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Nhật ký, OnePlan Travel</title>
-<meta name="description" content="Nhật ký OnePlan Travel, lịch trình thật bạn dõi theo trên bản đồ, cùng các câu chuyện lên kế hoạch nhẹ nhàng hơn và đi nhiều hơn." />
+<meta name="description" content="Nhật ký OnePlan: lịch trình thực tế, cảm hứng du lịch và những câu chuyện trên đường." />
 <meta name="theme-color" content="#ffffff" />
 <link rel="canonical" href="https://www.oneplan.space/vi/journal" />
 <link rel="alternate" hreflang="en" href="https://www.oneplan.space/journal" />
@@ -15,21 +15,16 @@
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
 <meta name="apple-itunes-app" content="app-id=6761648165" />
 <meta property="og:title" content="Nhật ký OnePlan Travel" />
-<meta property="og:description" content="Lịch trình, ghi chú & cảm hứng, lên kế hoạch ít hơn, đi nhiều hơn." />
+<meta property="og:description" content="Ghi chép, lịch trình và cảm hứng cho chuyến đi tiếp theo." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.oneplan.space/vi/journal" />
 <meta property="og:image" content="https://www.oneplan.space/assets/Thumbnail.jpg" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link rel="preconnect" href="https://lftz25oez4aqbxpq.public.blob.vercel-storage.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Blog",
-  "name": "Nhật ký OnePlan Travel",
-  "description": "Nhật ký OnePlan Travel, lịch trình thật bạn dõi theo trên bản đồ, cùng các câu chuyện lên kế hoạch nhẹ nhàng hơn và đi nhiều hơn.",
+  "name": "The OnePlan Travel Journal",
+  "description": "The OnePlan Travel Journal, real trip plans you can follow on a map, plus stories on planning lighter and traveling more.",
   "url": "https://www.oneplan.space/vi/journal",
   "inLanguage": "vi",
   "publisher": {
@@ -42,230 +37,71 @@
   }
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/journal/dalat-3-days.webp" as="image">
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<link rel="stylesheet" href="/journal-home.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/journal-home.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
 </head>
-<body>
-
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/vi"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Chính"><a class="on" href="/vi/journal">Nhật ký</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Ngôn ngữ"><a href="/journal" hreflang="en">EN</a><a class="on" href="/vi/journal" hreflang="vi">VI</a></div>
-      <a class="get" href="/vi#download">Tải ứng dụng</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<body class="journal-home">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<a class="skip-link" href="#articles">Đến danh sách bài viết</a>
+<header class="nav-shell"><nav class="nav" aria-label="Điều hướng chính">
+ <a class="wordmark" href="/vi/" aria-label="Trang chủ OnePlan"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/vi/">Trang chủ</a><a href="#top" class="active" aria-current="page">Nhật ký</a><a href="?category=trip#articles" data-journal-category="trip">Lịch trình</a><a href="?category=guide#articles" data-journal-category="guide">Cẩm nang</a></div>
+ <a class="journal-language" href="/journal/" lang="en" aria-label="Đọc Nhật ký bằng tiếng Anh">EN</a>
+ <a class="nav-cta" href="/vi/#download">Tải OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/vi/">Trang chủ</a><a href="#top">Nhật ký</a><a href="?category=trip#articles" data-journal-category="trip">Lịch trình</a><a href="?category=guide#articles" data-journal-category="guide">Cẩm nang</a><a href="?category=story#articles" data-journal-category="story">Câu chuyện</a><a href="/journal/" lang="en">English ↗</a></div>
 </header>
+<main>
+ <section class="hero journal-hero" id="top" aria-labelledby="journal-title"><div class="hero-sticky">
+  <div class="hero-intro"><div class="eyebrow-pill"><span class="status-dot"></span> NHẬT KÝ ONEPLAN</div><h1 id="journal-title" data-word-reveal>Một chút cảm hứng.<br>Cả thế giới để đi.</h1><p>Điểm đến thật. Lịch trình hay. Những câu chuyện đưa bạn đi xa.</p></div>
+  <div class="hero-side hero-side-left"><span class="eyebrow">MỘT KHỞI ĐẦU THẬT ĐẸP</span><h2>Đà Lạt,<br>theo nhịp của bạn.</h2><p>Đồi thông, quán ven hồ và những buổi sáng chậm.<br>Lịch trình ba ngày, vẫn đủ chỗ cho ngẫu hứng.</p></div>
+  <div class="hero-side hero-side-right"><span class="mini-pin"><svg><use href="#i-pin"/></svg> Đà Lạt, Việt Nam</span><p>Ba ngày thong thả.<br>Thêm chút trọn vẹn với nơi này.</p><a class="button blue" href="/vi/journal/dalat-3-days/">Xem lịch trình <svg><use href="#i-arrow"/></svg></a></div>
+  <div class="hero-deck journal-deck" role="region" aria-roledescription="carousel" aria-label="Featured stories" tabindex="0"><a class="hero-card postcard" href="/vi/journal/seoul-4-days" data-offset="-2">
+ <div class="postcard-top"><span>Lịch trình</span><span>01</span></div>
+ <div class="postcard-image"><img src="/assets/journal/seoul-4-days.webp" alt="Gyeongbokgung palace roof eaves in green and red under a clear daytime sky in Seoul" width="960" height="960" loading="eager"></div>
+ <div class="postcard-bottom"><div><small>Hàn Quốc</small><h2>Seoul trong 4 ngày</h2></div><span class="postcard-arrow"><svg><use href="#i-arrow"/></svg></span></div></a><a class="hero-card postcard" href="/vi/journal/hoi-an-da-nang-4-days" data-offset="-1">
+ <div class="postcard-top"><span>Lịch trình</span><span>02</span></div>
+ <div class="postcard-image"><img src="/assets/journal/hoi-an-da-nang-4-days.webp" alt="Sunny Hoi An old town street with yellow walls and colorful lanterns under a blue sky" width="960" height="960" loading="eager"></div>
+ <div class="postcard-bottom"><div><small>Việt Nam</small><h2>Hội An &amp; Đà Nẵng</h2></div><span class="postcard-arrow"><svg><use href="#i-arrow"/></svg></span></div></a><a class="hero-card postcard hero-center" href="/vi/journal/dalat-3-days" data-offset="0">
+ <div class="postcard-top"><span>Lịch trình</span><span>03</span></div>
+ <div class="postcard-image"><img src="/assets/journal/dalat-3-days.webp" alt="Da Lat pink cathedral under a clear blue sky on a bright sunny day with green pine trees" width="960" height="960" fetchpriority="high"></div>
+ <div class="postcard-bottom"><div><small>Việt Nam</small><h2>Đà Lạt trong 3 ngày chậm rãi</h2></div><span class="postcard-arrow"><svg><use href="#i-arrow"/></svg></span></div></a><a class="hero-card postcard" href="/vi/journal/art-of-the-slow-trip" data-offset="1">
+ <div class="postcard-top"><span>Câu chuyện</span><span>04</span></div>
+ <div class="postcard-image"><img src="/assets/journal/art-of-the-slow-trip.webp" alt="A young woman sitting calmly on a bright sunlit beach shore in clear daylight" width="960" height="960" loading="eager"></div>
+ <div class="postcard-bottom"><div><small>Ghi chép đường xa</small><h2>Nghệ thuật đi chậm</h2></div><span class="postcard-arrow"><svg><use href="#i-arrow"/></svg></span></div></a><a class="hero-card postcard" href="/vi/journal/group-trip-without-chaos" data-offset="2">
+ <div class="postcard-top"><span>Cẩm nang</span><span>05</span></div>
+ <div class="postcard-image"><img src="/assets/journal/group-trip-without-chaos.webp" alt="Two young women running and laughing across a sunny open field under a bright blue sky" width="960" height="960" loading="eager"></div>
+ <div class="postcard-bottom"><div><small>Cùng nhau lên đường</small><h2>Đi cùng nhau, vui hơn</h2></div><span class="postcard-arrow"><svg><use href="#i-arrow"/></svg></span></div></a></div>
+  <div class="hero-bottom"><span class="journal-edition">ĐIỂM ĐẾN, LỊCH TRÌNH &amp; BẠN ĐỒNG HÀNH</span><a class="scroll-hint" href="#articles">Tìm câu chuyện tiếp theo <span>↓</span></a><div class="hero-controls" aria-label="Browse featured stories"><button class="deck-prev" type="button" aria-label="Bài nổi bật trước"><svg><use href="#i-arrow"/></svg></button><button class="deck-next" type="button" aria-label="Bài nổi bật tiếp theo"><svg><use href="#i-arrow"/></svg></button></div></div>
+ </div></section>
 
-<main class="jwrap">
-  <section class="jhead reveal">
-    <h1>Nhật ký</h1>
-    <p>Lịch trình thật bạn dõi theo trên bản đồ, cùng những ghi chú lên kế hoạch nhẹ nhàng hơn. Bớt lướt, đi nhiều hơn.</p>
-  </section>
+ <section class="reading-room section-pad" id="articles" aria-labelledby="library-title">
+  <div class="reading-heading reveal"><div><span class="eyebrow">GÓC ĐỌC CHUYỆN</span><h2 id="library-title" data-word-reveal>Chuyến đi tiếp theo<br>bắt đầu từ một câu chuyện.</h2></div><p>Lịch trình để bạn tùy chỉnh.<br>Ghi chép cho cách bạn muốn đi.</p></div>
+  <div class="library-tools"><div class="story-filters" role="group" aria-label="Filter stories by category"><button class="story-filter selected" data-category="all" aria-label="Tất cả bài viết" aria-pressed="true" type="button">Tất cả bài viết<span aria-hidden="true">30</span></button><button class="story-filter" data-category="trip" aria-label="Lịch trình" aria-pressed="false" type="button">Lịch trình<span aria-hidden="true">05</span></button><button class="story-filter" data-category="guide" aria-label="Cẩm nang" aria-pressed="false" type="button">Cẩm nang<span aria-hidden="true">11</span></button><button class="story-filter" data-category="visa" aria-label="Visa" aria-pressed="false" type="button">Visa<span aria-hidden="true">05</span></button><button class="story-filter" data-category="story" aria-label="Câu chuyện" aria-pressed="false" type="button">Câu chuyện<span aria-hidden="true">05</span></button><button class="story-filter" data-category="interview" aria-label="Trò chuyện" aria-pressed="false" type="button">Trò chuyện<span aria-hidden="true">04</span></button></div><form class="journal-search" role="search"><label class="search-icon" for="story-search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="sr-only">Tìm bài viết</span></label><input id="story-search" type="search" name="q" placeholder="Một nơi, một lịch trình, một câu chuyện…" autocomplete="off"><button class="clear-search" type="button" aria-label="Xóa tìm kiếm" hidden>×</button></form></div>
+  <div class="library-meta"><p id="result-count" role="status" aria-live="polite">30 bài viết cho chuyến đi tiếp theo</p><span>TÌM ĐIỀU KHIẾN BẠN MUỐN ĐI ↙</span></div>
+  <div class="story-grid" id="story-grid"><article class="story-card reveal" data-category="guide"><a href="/vi/journal/du-lich-phu-quoc-nhom"><div class="story-image"><img src="/assets/journal/du-lich-phu-quoc-nhom.webp" alt="Bãi biển cát trắng nước biển xanh ngọc rợp bóng dừa ở đảo Phú Quốc, Việt Nam" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Du lịch Phú Quốc nhóm bạn: cẩm nang đi cho vui và trọn vẹn</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/lan-dau-xuat-ngoai"><div class="story-image"><img src="/assets/journal/lan-dau-xuat-ngoai.webp" alt="Hai người du lịch vui vẻ giơ cao hộ chiếu dưới ánh sáng ban ngày rực rỡ" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Lần đầu tiên xuất ngoại, cần lưu ý điều gì?</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/hidden-gems-da-lat"><div class="story-image"><img src="/assets/journal/hidden-gems-da-lat.webp" alt="Ga Đà Lạt màu vàng dưới bầu trời xanh trong với luống hoa tươi sáng" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Hidden gems ở Đà Lạt: lá thư cho một Đà Lạt yên tĩnh hơn</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/du-lich-viet-nam-theo-mua"><div class="story-image"><img src="/assets/journal/du-lich-viet-nam-theo-mua.webp" alt="Ruộng bậc thang xanh mướt ở Việt Nam nhìn từ trên cao giữa ban ngày, tươi mới" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Du lịch Việt Nam theo mùa</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="visa"><a href="/vi/journal/visa-schengen-de-hon-ban-nghi"><div class="story-image"><img src="/assets/journal/visa-schengen-de-hon-ban-nghi.webp" alt="Dãy nhà pastel nhiều màu vui tươi trong một khu phố châu Âu đầy nắng" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Visa</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Visa châu Âu (Schengen), dễ hơn bạn nghĩ</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="story"><a href="/vi/journal/solo-trip"><div class="story-image"><img src="/assets/journal/solo-trip.webp" alt="Cô gái trẻ tươi cười ngoài trời dưới nắng rực rỡ, trông vui vẻ và tự do" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Câu chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Solo trip và những điều thú vị bạn nên thử một lần</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="visa"><a href="/vi/journal/visa-schengen-faq"><div class="story-image"><img src="/assets/journal/visa-schengen-faq.webp" alt="Con phố châu Âu đầy nắng với người qua lại giữa những tòa nhà sáng sủa" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Visa</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Những câu hỏi thường gặp khi xin visa Schengen</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="story"><a href="/vi/journal/healing-xa-stress"><div class="story-image"><img src="/assets/journal/healing-xa-stress.webp" alt="Chiếc võng giữa hai cây cọ trên bãi biển nhiệt đới nắng đẹp giữa ban ngày" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Câu chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Xả stress sau một tháng vất vả, healing ở đâu?</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="visa"><a href="/vi/journal/e-visa-an-do"><div class="story-image"><img src="/assets/journal/e-visa-an-do.webp" alt="Cung điện Hawa Mahal màu hồng ở Jaipur, Ấn Độ rực sáng dưới nắng ban ngày" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Visa</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Hướng dẫn làm e-visa Ấn Độ</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/lan-bien-luu-y"><div class="story-image"><img src="/assets/journal/lan-bien-luu-y.webp" alt="Hai người bơi trong làn nước biển xanh ngọc trong vắt dưới nắng đẹp" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Lặn biển và những điều cần lưu ý</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="visa"><a href="/vi/journal/visa-schengen-multiple"><div class="story-image"><img src="/assets/journal/visa-schengen-multiple.webp" alt="Bố cục phẳng sáng sủa với hộ chiếu trên những tấm bưu thiếp du lịch nhiều màu" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Visa</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Quyền năng của visa Schengen multiple có thể bạn chưa biết</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/kinh-nghiem-transit-qua-canh"><div class="story-image"><img src="/assets/journal/kinh-nghiem-transit-qua-canh.webp" alt="Nhà ga sân bay hiện đại sáng sủa với ánh nắng tràn qua vách kính" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Chia sẻ kinh nghiệm khi transit (quá cảnh)</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="story"><a href="/vi/journal/gen-z-mental-health"><div class="story-image"><img src="/assets/journal/gen-z-mental-health.webp" alt="Một cô gái trẻ mỉm cười nhẹ nhàng khi ngước nhìn những chiếc lá xanh tươi dưới nắng dịu" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Câu chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Vì sao giới trẻ ngày càng gặp nhiều vấn đề về sức khỏe tinh thần?</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="visa"><a href="/vi/journal/dat-ve-may-bay-xin-visa"><div class="story-image"><img src="/assets/journal/dat-ve-may-bay-xin-visa.webp" alt="Khung cửa sổ máy bay nhìn ra bầu trời xanh và những đám mây trắng bồng bềnh" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Visa</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Làm sao đặt vé máy bay không thanh toán để xin visa?</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/u-tai-khi-di-may-bay"><div class="story-image"><img src="/assets/journal/u-tai-khi-di-may-bay.webp" alt="Cửa sổ máy bay sáng nhìn ra mây và bầu trời xanh giữa ban ngày trong trẻo" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Cần làm gì khi đi máy bay bị ù tai?</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/app-du-lich-nhom"><div class="story-image"><img src="/assets/journal/app-du-lich-nhom.webp" alt="Nhóm bạn trẻ cười đùa và vẫy tay cùng nhau trong công viên xanh đầy nắng" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>App du lịch nhóm: lên kế hoạch và chia tiền cho cả nhóm</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="story"><a href="/vi/journal/chuyen-di-tu-video-tiktok-instagram"><div class="story-image"><img src="/assets/journal/chuyen-di-tu-video-tiktok-instagram.webp" alt="Một bạn trẻ quay cảnh đẹp rực nắng bằng điện thoại, cảm giác làm nội dung du lịch vui tươi" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Câu chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Từ video TikTok, Instagram đã lưu đến chuyến đi thật của cả nhóm</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="trip"><a href="/vi/journal/dalat-3-days"><div class="story-image"><img src="/assets/journal/dalat-3-days.webp" alt="Nhà thờ Con Gà Đà Lạt dưới bầu trời xanh trong nắng, hàng thông xanh tươi" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Lịch trình</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Đà Lạt 3 ngày thong thả</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="trip"><a href="/vi/journal/hoi-an-da-nang-4-days"><div class="story-image"><img src="/assets/journal/hoi-an-da-nang-4-days.webp" alt="Phố cổ Hội An nắng đẹp với tường vàng và đèn lồng đầy màu sắc dưới trời xanh" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Lịch trình</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Hội An &amp; Đà Nẵng trong 4 ngày</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="trip"><a href="/vi/journal/bangkok-4-days"><div class="story-image"><img src="/assets/journal/bangkok-4-days.webp" alt="Tượng thần giữ đền dát vàng ở Hoàng Cung Bangkok nổi bật trên nền trời xanh" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Lịch trình</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Bangkok cho người đi lần đầu, 4 ngày</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="trip"><a href="/vi/journal/seoul-4-days"><div class="story-image"><img src="/assets/journal/seoul-4-days.webp" alt="Mái ngói cung Gyeongbokgung xanh đỏ rực rỡ dưới bầu trời ban ngày ở Seoul" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Lịch trình</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Seoul 4 ngày dễ thương</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="trip"><a href="/vi/journal/steal-these-itineraries"><div class="story-image"><img src="/assets/journal/steal-these-itineraries.webp" alt="Bố cục phẳng tươi sáng với máy ảnh phim cổ điển, sổ tay hoa và cà phê trên bàn trắng" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Lịch trình</span><span>NHẬT KÝ ONEPLAN</span></div><h3>5 lịch trình có sẵn bạn cứ thế mà dùng</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/save-videos-into-trips"><div class="story-image"><img src="/assets/journal/save-videos-into-trips.webp" alt="Một cô gái trẻ cười tươi khi xem ảnh du lịch trên điện thoại dưới nắng ban ngày trong trẻo" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Biến video bạn lưu thành một chuyến đi thật</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/group-trip-without-chaos"><div class="story-image"><img src="/assets/journal/group-trip-without-chaos.webp" alt="Hai cô gái trẻ chạy và cười vui trên cánh đồng rộng ngập nắng dưới trời xanh" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Lên kế hoạch nhóm mà không loạn nhóm chat</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="guide"><a href="/vi/journal/split-costs-stay-friends"><div class="story-image"><img src="/assets/journal/split-costs-stay-friends.webp" alt="Nhóm bạn quây quần bên bàn gỗ ngoài trời đầy món ăn nhiều màu sắc trong nắng ban ngày" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Cẩm nang</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Chia tiền chuyến đi mà không ngại ngùng</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="story"><a href="/vi/journal/art-of-the-slow-trip"><div class="story-image"><img src="/assets/journal/art-of-the-slow-trip.webp" alt="Một cô gái ngồi thư thái trên bãi biển ngập nắng trong ánh sáng ban ngày trong trẻo" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Câu chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>Nghệ thuật của chuyến đi chậm rãi, đẹp đẽ</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="interview"><a href="/vi/journal/linh-group-trips"><div class="story-image"><img src="/assets/journal/linh-group-trips.webp" alt="Nhóm bạn trẻ cười đùa vui vẻ bên nhau trong chuyến đi chơi ngập nắng" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Trò chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>&quot;Tôi lo hết mọi chuyến đi. Giờ tôi mới thật sự tận hưởng.&quot;</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="interview"><a href="/vi/journal/minh-saved-videos"><div class="story-image"><img src="/assets/journal/minh-saved-videos.webp" alt="Một cô gái trẻ tươi cười lướt điện thoại vui vẻ dưới ánh sáng ban ngày trong trẻo" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Trò chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>&quot;Thư mục lưu của tôi có 300 video. Tôi chưa đến nơi nào.&quot;</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="interview"><a href="/vi/journal/trang-slow-travel"><div class="story-image"><img src="/assets/journal/trang-slow-travel.webp" alt="Một cô gái trẻ mỉm cười thư giãn tại quán cà phê ngoài trời sáng sủa trong một ngày nắng tươi" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Trò chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>&quot;Lên kế hoạch từng là bảng tính. Giờ là một phần của niềm vui.&quot;</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article><article class="story-card reveal" data-category="interview"><a href="/vi/journal/khoa-solo-seoul"><div class="story-image"><img src="/assets/journal/khoa-solo-seoul.webp" alt="Cung điện Gyeongbokgung ở Seoul dưới bầu trời xanh trong vào một ngày nắng rực rỡ" width="960" height="960" loading="lazy"><span class="story-image-arrow" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span></div><div class="story-meta"><span>Trò chuyện</span><span>NHẬT KÝ ONEPLAN</span></div><h3>&quot;Chuyến đi nước ngoài đầu tiên một mình. Bản đồ khiến tôi can đảm.&quot;</h3><span class="story-read">Đọc bài viết <svg><use href="#i-arrow"/></svg></span></a></article></div>
+  <div class="no-stories" hidden><svg><use href="#i-pin"/></svg><h3>Chưa tìm thấy câu chuyện này.</h3><p>Chưa có bài viết phù hợp. Thử một địa điểm khác hoặc xem tất cả bài viết nhé.</p><button class="button dark reset-library" type="button">Xem tất cả bài viết <svg><use href="#i-arrow"/></svg></button></div>
+  <div class="load-more-wrap"><button class="button more-stories" type="button" hidden>Thêm câu chuyện, thêm cảm hứng <svg><use href="#i-plus"/></svg></button><span class="library-end">Câu chuyện hay chỉ mới là khởi đầu.</span></div>
+ </section>
 
-  <div class="jfilter reveal" role="tablist" aria-label="Lọc bài viết">
-    <button class="jf on" type="button" data-filter="all" aria-selected="true">Tất cả</button>
-    <button class="jf" type="button" data-filter="trip" aria-selected="false">Lịch trình</button>
-    <button class="jf" type="button" data-filter="guide" aria-selected="false">Cẩm nang</button>
-    <button class="jf" type="button" data-filter="visa" aria-selected="false">Visa</button>
-    <button class="jf" type="button" data-filter="story" aria-selected="false">Chuyện đi</button>
-    <button class="jf" type="button" data-filter="interview" aria-selected="false">Phỏng vấn</button>
-  </div>
-
-  <section class="jgrid">
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/du-lich-phu-quoc-nhom">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1732243395944-cb3ff9311091?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Bãi biển cát trắng nước biển xanh ngọc rợp bóng dừa ở đảo Phú Quốc, Việt Nam" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Du lịch Phú Quốc nhóm bạn: cẩm nang đi cho vui và trọn vẹn</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/lan-dau-xuat-ngoai">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1654163601053-ea0362be3429?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Hai người du lịch vui vẻ giơ cao hộ chiếu dưới ánh sáng ban ngày rực rỡ" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Lần đầu tiên xuất ngoại, cần lưu ý điều gì?</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/hidden-gems-da-lat">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1586595276832-b6840c79bdfc?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Ga Đà Lạt màu vàng dưới bầu trời xanh trong với luống hoa tươi sáng" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Hidden gems ở Đà Lạt: lá thư cho một Đà Lạt yên tĩnh hơn</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/du-lich-viet-nam-theo-mua">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1605189914441-47183c6fcd08?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Ruộng bậc thang xanh mướt ở Việt Nam nhìn từ trên cao giữa ban ngày, tươi mới" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Du lịch Việt Nam theo mùa</h2>
-    </a>
-    <a class="jcard reveal" data-cat="visa" href="/vi/journal/visa-schengen-de-hon-ban-nghi">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1733418750591-6b47d7614c7b?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Dãy nhà pastel nhiều màu vui tươi trong một khu phố châu Âu đầy nắng" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Visa</span>
-      <h2 class="jtitle">Visa châu Âu (Schengen), dễ hơn bạn nghĩ</h2>
-    </a>
-    <a class="jcard reveal" data-cat="story" href="/vi/journal/solo-trip">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1754846824967-6a82d1199703?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cô gái trẻ tươi cười ngoài trời dưới nắng rực rỡ, trông vui vẻ và tự do" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Chuyện đi</span>
-      <h2 class="jtitle">Solo trip và những điều thú vị bạn nên thử một lần</h2>
-    </a>
-    <a class="jcard reveal" data-cat="visa" href="/vi/journal/visa-schengen-faq">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1616036902568-fa623d8f0c0a?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Con phố châu Âu đầy nắng với người qua lại giữa những tòa nhà sáng sủa" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Visa</span>
-      <h2 class="jtitle">Những câu hỏi thường gặp khi xin visa Schengen</h2>
-    </a>
-    <a class="jcard reveal" data-cat="story" href="/vi/journal/healing-xa-stress">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1755289445801-909284214cde?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Chiếc võng giữa hai cây cọ trên bãi biển nhiệt đới nắng đẹp giữa ban ngày" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Chuyện đi</span>
-      <h2 class="jtitle">Xả stress sau một tháng vất vả, healing ở đâu?</h2>
-    </a>
-    <a class="jcard reveal" data-cat="visa" href="/vi/journal/e-visa-an-do">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cung điện Hawa Mahal màu hồng ở Jaipur, Ấn Độ rực sáng dưới nắng ban ngày" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Visa</span>
-      <h2 class="jtitle">Hướng dẫn làm e-visa Ấn Độ</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/lan-bien-luu-y">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1764099906950-3738f43131af?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Hai người bơi trong làn nước biển xanh ngọc trong vắt dưới nắng đẹp" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Lặn biển và những điều cần lưu ý</h2>
-    </a>
-    <a class="jcard reveal" data-cat="visa" href="/vi/journal/visa-schengen-multiple">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1693620727098-e389c997bb08?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Bố cục phẳng sáng sủa với hộ chiếu trên những tấm bưu thiếp du lịch nhiều màu" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Visa</span>
-      <h2 class="jtitle">Quyền năng của visa Schengen multiple có thể bạn chưa biết</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/kinh-nghiem-transit-qua-canh">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1659862971815-f40ead67ada2?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nhà ga sân bay hiện đại sáng sủa với ánh nắng tràn qua vách kính" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Chia sẻ kinh nghiệm khi transit (quá cảnh)</h2>
-    </a>
-    <a class="jcard reveal" data-cat="story" href="/vi/journal/gen-z-mental-health">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1763712577466-00ad2e1714c9?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Một cô gái trẻ mỉm cười nhẹ nhàng khi ngước nhìn những chiếc lá xanh tươi dưới nắng dịu" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Chuyện đi</span>
-      <h2 class="jtitle">Vì sao giới trẻ ngày càng gặp nhiều vấn đề về sức khỏe tinh thần?</h2>
-    </a>
-    <a class="jcard reveal" data-cat="visa" href="/vi/journal/dat-ve-may-bay-xin-visa">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1690489964329-8814e53c05eb?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Khung cửa sổ máy bay nhìn ra bầu trời xanh và những đám mây trắng bồng bềnh" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Visa</span>
-      <h2 class="jtitle">Làm sao đặt vé máy bay không thanh toán để xin visa?</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/u-tai-khi-di-may-bay">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1644418634481-918f39597be8?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cửa sổ máy bay sáng nhìn ra mây và bầu trời xanh giữa ban ngày trong trẻo" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Cần làm gì khi đi máy bay bị ù tai?</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/app-du-lich-nhom">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1758275557315-53f66f57119a?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nhóm bạn trẻ cười đùa và vẫy tay cùng nhau trong công viên xanh đầy nắng" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">App du lịch nhóm: lên kế hoạch và chia tiền cho cả nhóm</h2>
-    </a>
-    <a class="jcard reveal" data-cat="story" href="/vi/journal/chuyen-di-tu-video-tiktok-instagram">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1652772213091-571b69abc51a?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Một bạn trẻ quay cảnh đẹp rực nắng bằng điện thoại, cảm giác làm nội dung du lịch vui tươi" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Chuyện đi</span>
-      <h2 class="jtitle">Từ video TikTok, Instagram đã lưu đến chuyến đi thật của cả nhóm</h2>
-    </a>
-    <a class="jcard reveal" data-cat="trip" href="/vi/journal/dalat-3-days">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1648210777529-fe379b3b14fc?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nhà thờ Con Gà Đà Lạt dưới bầu trời xanh trong nắng, hàng thông xanh tươi" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Lịch trình</span>
-      <h2 class="jtitle">Đà Lạt 3 ngày thong thả</h2>
-    </a>
-    <a class="jcard reveal" data-cat="trip" href="/vi/journal/hoi-an-da-nang-4-days">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1722706202511-8743d7b34794?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Phố cổ Hội An nắng đẹp với tường vàng và đèn lồng đầy màu sắc dưới trời xanh" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Lịch trình</span>
-      <h2 class="jtitle">Hội An &amp; Đà Nẵng trong 4 ngày</h2>
-    </a>
-    <a class="jcard reveal" data-cat="trip" href="/vi/journal/bangkok-4-days">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1598970605070-a38a6ccd3a2d?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Tượng thần giữ đền dát vàng ở Hoàng Cung Bangkok nổi bật trên nền trời xanh" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Lịch trình</span>
-      <h2 class="jtitle">Bangkok cho người đi lần đầu, 4 ngày</h2>
-    </a>
-    <a class="jcard reveal" data-cat="trip" href="/vi/journal/seoul-4-days">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1599033769063-fcd3ef816810?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Mái ngói cung Gyeongbokgung xanh đỏ rực rỡ dưới bầu trời ban ngày ở Seoul" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Lịch trình</span>
-      <h2 class="jtitle">Seoul 4 ngày dễ thương</h2>
-    </a>
-    <a class="jcard reveal" data-cat="trip" href="/vi/journal/steal-these-itineraries">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1491317079341-38313806b657?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Bố cục phẳng tươi sáng với máy ảnh phim cổ điển, sổ tay hoa và cà phê trên bàn trắng" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Lịch trình</span>
-      <h2 class="jtitle">5 lịch trình có sẵn bạn cứ thế mà dùng</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/save-videos-into-trips">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1595986630530-969786b19b4d?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Một cô gái trẻ cười tươi khi xem ảnh du lịch trên điện thoại dưới nắng ban ngày trong trẻo" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Biến video bạn lưu thành một chuyến đi thật</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/group-trip-without-chaos">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1773853430977-a24ed30f6f35?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Hai cô gái trẻ chạy và cười vui trên cánh đồng rộng ngập nắng dưới trời xanh" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Lên kế hoạch nhóm mà không loạn nhóm chat</h2>
-    </a>
-    <a class="jcard reveal" data-cat="guide" href="/vi/journal/split-costs-stay-friends">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1530062845289-9109b2c9c868?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nhóm bạn quây quần bên bàn gỗ ngoài trời đầy món ăn nhiều màu sắc trong nắng ban ngày" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Cẩm nang</span>
-      <h2 class="jtitle">Chia tiền chuyến đi mà không ngại ngùng</h2>
-    </a>
-    <a class="jcard reveal" data-cat="story" href="/vi/journal/art-of-the-slow-trip">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1480881483301-1774ad3060bc?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Một cô gái ngồi thư thái trên bãi biển ngập nắng trong ánh sáng ban ngày trong trẻo" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Chuyện đi</span>
-      <h2 class="jtitle">Nghệ thuật của chuyến đi chậm rãi, đẹp đẽ</h2>
-    </a>
-    <a class="jcard reveal" data-cat="interview" href="/vi/journal/linh-group-trips">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1511988617509-a57c8a288659?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Nhóm bạn trẻ cười đùa vui vẻ bên nhau trong chuyến đi chơi ngập nắng" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Phỏng vấn</span>
-      <h2 class="jtitle">"Tôi lo hết mọi chuyến đi. Giờ tôi mới thật sự tận hưởng."</h2>
-    </a>
-    <a class="jcard reveal" data-cat="interview" href="/vi/journal/minh-saved-videos">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1486403184395-fc4990866136?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Một cô gái trẻ tươi cười lướt điện thoại vui vẻ dưới ánh sáng ban ngày trong trẻo" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Phỏng vấn</span>
-      <h2 class="jtitle">"Thư mục lưu của tôi có 300 video. Tôi chưa đến nơi nào."</h2>
-    </a>
-    <a class="jcard reveal" data-cat="interview" href="/vi/journal/trang-slow-travel">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1770564513018-79915efba870?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Một cô gái trẻ mỉm cười thư giãn tại quán cà phê ngoài trời sáng sủa trong một ngày nắng tươi" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Phỏng vấn</span>
-      <h2 class="jtitle">"Lên kế hoạch từng là bảng tính. Giờ là một phần của niềm vui."</h2>
-    </a>
-    <a class="jcard reveal" data-cat="interview" href="/vi/journal/khoa-solo-seoul">
-      <span class="jthumb is-photo"><img src="https://images.unsplash.com/photo-1779021883630-4f73597d94dc?w=400&amp;h=400&amp;q=80&amp;auto=format&amp;fit=crop" alt="Cung điện Gyeongbokgung ở Seoul dưới bầu trời xanh trong vào một ngày nắng rực rỡ" loading="lazy" width="320" height="320" /></span>
-      <span class="jmeta">Phỏng vấn</span>
-      <h2 class="jtitle">"Chuyến đi nước ngoài đầu tiên một mình. Bản đồ khiến tôi can đảm."</h2>
-    </a>
-  </section>
-
-  <section class="art-cta">
-    <h3>Lên kế hoạch cho chuyến của riêng bạn, không chỉ đọc.</h3>
-    <p>Lưu địa điểm, dựng lịch trình và chia tiền, tất cả miễn phí để bắt đầu trong OnePlan.</p>
-    <a class="badge" data-loc="journal_index" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" aria-label="Tải OnePlan Travel trên App Store"><span class="apple-glyph" aria-hidden="true"></span><span><span class="b1">Tải về trên</span><span class="b2">App Store</span></span></a>
-  </section>
+ <section class="journal-invitation section-pad" aria-labelledby="invitation-title"><div class="invitation-collage" aria-hidden="true"><img class="invitation-photo invitation-left" src="/assets/journal/hoi-an-da-nang-4-days.webp" alt="" loading="lazy"><img class="invitation-photo invitation-right" src="/assets/journal/art-of-the-slow-trip.webp" alt="" loading="lazy"></div><div class="invitation-copy reveal"><img class="app-icon" src="/assets/logo-icon.png" alt="OnePlan" width="64" height="64" loading="lazy"><span class="eyebrow">CÂU CHUYỆN HAY LUÔN CÓ PHẦN TIẾP.</span><h2 id="invitation-title" data-word-reveal>Đọc để cảm hứng.<br>Đi để trải nghiệm.</h2><p>Lưu nơi muốn đến. Rủ người muốn đi cùng.<br>Viết tiếp câu chuyện của riêng bạn.</p><a class="button blue" href="/vi/#download">Lên kế hoạch chuyến tới <svg><use href="#i-arrow"/></svg></a><a class="invitation-home" href="/vi/">Khám phá OnePlan <span>↗</span></a></div></section>
 </main>
-
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel</span>
-    <div class="links">
-      <a href="/vi">Trang chủ</a>
-      <a href="/vi/journal">Nhật ký</a>
-      <a href="/vi#download">Tải ứng dụng</a>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function(){
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els = [].slice.call(document.querySelectorAll('.reveal'));
-  if (reduce || !('IntersectionObserver' in window)){ els.forEach(function(e){ e.classList.add('in'); }); }
-  else {
-    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); }, {threshold:.08, rootMargin:'0px 0px -8% 0px'});
-    els.forEach(function(e){ io.observe(e); });
-  }
-
-  // category filter
-  var btns = [].slice.call(document.querySelectorAll('.jf'));
-  var cards = [].slice.call(document.querySelectorAll('.jcard'));
-  btns.forEach(function(b){
-    b.addEventListener('click', function(){
-      var f = b.getAttribute('data-filter');
-      btns.forEach(function(x){ var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
-      cards.forEach(function(c){ c.classList.toggle('is-hidden', !(f === 'all' || c.getAttribute('data-cat') === f)); });
-    });
-  });
-})();
-</script>
-<script defer src="/cta.js"></script>
-<script defer src="/_vercel/insights/script.js"></script>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/vi/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>Cho mọi nơi bạn muốn đến.<br>Cùng những người bạn muốn đi cùng.</p><div class="footer-links"><a href="#top">Nhật ký</a><a href="/vi/brand/">Bộ nhận diện</a><a href="/vi/privacy-policy/">Bảo mật</a><a href="/vi/termandconditions/">Điều khoản</a><a href="/journal/" lang="en">English ↗</a></div></div><div class="footer-badges" aria-label="OnePlan trên các cộng đồng sản phẩm"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel trên Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="Xếp hạng OnePlan Travel trên Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Bớt lo kế hoạch. Thêm vui chuyến đi.</span><a href="#top">Về đầu trang ↑</a></div></footer>
 </body>
 </html>

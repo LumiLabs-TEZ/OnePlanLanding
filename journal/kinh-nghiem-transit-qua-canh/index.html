@@ -18,9 +18,6 @@
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://www.oneplan.space/journal/kinh-nghiem-transit-qua-canh" />
 <meta property="og:image" content="https://images.unsplash.com/photo-1659862971815-f40ead67ada2?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="/journal.css" />
 <script type="application/ld+json">
 {
@@ -80,42 +77,58 @@
   ]
 }
 </script>
+<link rel="preload" href="/assets/oneplan/neue-montreal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/vendor/lenis/lenis.css">
+<link rel="stylesheet" href="/oneplan.css?v=20260926b">
+<script src="/assets/vendor/lenis/lenis.min.js" defer></script>
+<script src="/smooth-scroll.js?v=20260926b" defer></script>
+<script src="/editorial-page.js?v=20260926b" defer></script>
+<script src="/heading-motion.js?v=20260926b" defer></script>
+<link rel="stylesheet" href="/article.css?v=20260926b">
 </head>
-<body>
+<body class="article-page">
+<svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M3 12h18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-3a6 6 0 0 1 12 0v3m0-17a3 3 0 0 1 0 6m3 3a5 5 0 0 1 3 5v3"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M20 8V5H5a2 2 0 0 0 0 4h16v12H5a3 3 0 0 1-3-3V7m19 6h-6v4h6"/></symbol>
+</defs></svg>
+<div class="reading-progress" aria-hidden="true"></div>
 
-<header class="jbar">
-  <div class="jbar-in">
-    <a class="brand" href="/"><img width="34" height="34" src="/assets/logo-icon.png" alt="" />OnePlan</a>
-    <nav class="jbar-center" aria-label="Primary"><a class="on" href="/journal">Journal</a></nav>
-    <div class="jbar-right">
-      <div class="langtog" role="group" aria-label="Language"><a class="on" href="/journal/kinh-nghiem-transit-qua-canh" hreflang="en">EN</a><a href="/vi/journal/kinh-nghiem-transit-qua-canh" hreflang="vi">VI</a></div>
-      <a class="get" href="/#download">Get the app</a>
-    </div>
-    <button class="navtog" id="navtog" type="button" aria-label="Menu" aria-expanded="false"><span class="nbar"></span><span class="nbar"></span><span class="nbar"></span></button>
-  </div>
+<header class="nav-shell"><nav class="nav" aria-label="Main navigation">
+ <a class="wordmark" href="/" aria-label="OnePlan home"><img src="/assets/logo-icon.png" alt="" width="26" height="26"><span>OnePlan<span class="brand-dot">.</span></span></a>
+ <div class="nav-links"><a href="/">Home</a><a href="/journal/" class="active" aria-current="page">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a></div>
+ <a class="journal-language" href="/vi/journal/kinh-nghiem-transit-qua-canh/" lang="vi" aria-label="Read the Journal in Vietnamese">VI</a>
+ <a class="nav-cta" href="/#download">Get OnePlan <span class="arrow-dot"><svg><use href="#i-arrow"/></svg></span></a>
+ <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+ </nav><div class="mobile-menu" id="mobile-menu" inert><a href="/">Home</a><a href="/journal/">Journal</a><a href="/journal/?category=trip#articles">Trip plans</a><a href="/journal/?category=guide#articles">Guides</a><a href="/journal/?category=story#articles">Stories</a><a href="/vi/journal/kinh-nghiem-transit-qua-canh/" lang="vi">Tiếng Việt ↗</a></div>
 </header>
 
 <main>
   <article class="article">
     <a class="art-back" href="/journal">← Journal</a>
     <p class="art-cat">Guide</p>
-    <h1>A friendly guide to layovers and transit</h1>
+    <h1 data-word-reveal>A friendly guide to layovers and transit</h1>
     <div class="art-meta"><span>By the OnePlan team</span><span class="dot">·</span><span>June 2026</span><span class="dot">·</span><span>7 min read</span></div>
-    <div class="art-cover"><img src="https://images.unsplash.com/photo-1659862971815-f40ead67ada2?w=1280&amp;h=720&amp;q=80&amp;auto=format&amp;fit=crop" alt="A bright modern airport terminal with daylight pouring through glass walls" /></div>
+    <div class="art-cover reveal"><img src="/assets/journal/kinh-nghiem-transit-qua-canh.webp" fetchpriority="high" alt="A bright modern airport terminal with daylight pouring through glass walls" /></div>
 
     <div class="art-body">
 <p class="lead">You step off the plane after a long leg, still a little dazed, and there it is: a giant airport blazing with light at three in the morning. Announcements in a language you do not speak. Endless corridors, signs crowded with Gate A, Gate B, Terminal 1, Terminal 3. Your next flight is five hours away, and you stand there, slightly lost, wondering: where do I go now, and how do I fill all this time?</p>
 
 <p>Almost everyone who travels long distances has felt that. Transit, or quá cảnh, sounds confusing but is really very simple. In this piece I want to share a few small lessons so that next time you walk into a strange airport, you feel calmer, maybe even a little glad to be there.</p>
 
-<h2>What transit (quá cảnh) actually means</h2>
+<h2 data-word-reveal>What transit (quá cảnh) actually means</h2>
 
 <p>Put simply, transit is a stop between two flights. Instead of flying straight from A to C, you pause at B for a while, then carry on. Sometimes you stay seated on the same plane while passengers come and go, then fly on. Sometimes you get off, walk to a different terminal, and switch to an entirely different flight.</p>
 
 <p>The thing to remember is that transit is not always the same. Depending on your route, you may or may not change planes, you may or may not change terminals. So the first thing to do when you get your ticket is to look closely: which airport am I stopping at, am I changing flights, and how much time sits between the two legs.</p>
 
 <p class="art-midcta">Planning a trip of your own? Save places, build the days and split costs in OnePlan, free to start. <a href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener" data-loc="article_mid">Get OnePlan →</a></p>
-      <h2>Do I need a transit visa</h2>
+      <h2 data-word-reveal>Do I need a transit visa</h2>
 
 <p>This is the question that worries people most, and the honest answer is: it depends. It depends on the country you transit through, and on whether you leave the airport.</p>
 
@@ -123,7 +136,7 @@
 
 <p>Rules like this differ from country to country, and more importantly, they change over time. So do not rely on word of mouth or an old article and assume you are fine. Check with the airline you are flying and with the official sources of the countries you transit through, close to your departure date. This is the part I really want to stress, because getting it wrong here can unravel your whole trip right at the border.</p>
 
-<h2>A tight connection and a long layover are two very different things</h2>
+<h2 data-word-reveal>A tight connection and a long layover are two very different things</h2>
 
 <p>When you book, you will run into two kinds of transit. One is the tight connection, where the gap between flights is barely enough to hurry from one gate to the next. The other is the long layover, sometimes a few hours, sometimes half a day.</p>
 
@@ -131,7 +144,7 @@
 
 <blockquote>A smooth journey is not the one that looks fastest on paper, it is the one that leaves you enough room to breathe while everything falls into place.</blockquote>
 
-<h2>Turning a long layover into something pleasant</h2>
+<h2 data-word-reveal>Turning a long layover into something pleasant</h2>
 
 <p>A long layover, used well, is actually a small gift. Instead of sitting there tense and counting every minute, you can turn it into a real rest.</p>
 
@@ -147,7 +160,7 @@
 
 <p>If you do plan to head out like that, one small tip is to save a couple of spots near the airport beforehand so you do not wander too far. I like to use OnePlan to pin a place to eat and one spot worth seeing near the airport, so that in those few short hours I land in the right places, get back on time, and never have to walk around anxious.</p>
 
-<h2>A few small things worth remembering</h2>
+<h2 data-word-reveal>A few small things worth remembering</h2>
 
 <p>Finally, here are a few small habits that make a transit so much lighter.</p>
 
@@ -169,7 +182,7 @@
   </section>
 
   <section class="article art-faq">
-    <h2>Frequently asked questions</h2>
+    <h2 data-word-reveal>Frequently asked questions</h2>
     <div class="art-body">
       <p class="q"><strong>Do I need a transit visa when I have a layover?</strong></p>
       <p>It depends on the country you transit through and on whether you leave the airport. Some places do not require one if you stay in the transit area, others ask for a transit visa anyway. Rules differ by country and change over time, so always verify with your airline and the official sources of the country you transit before you travel.</p>
@@ -188,14 +201,8 @@
   </nav>
 </main>
 
-<footer class="jfoot">
-  <div class="in">
-    <span>© 2026 OnePlan Travel · Plan less. Trip more.</span>
-    <span class="links"><a href="/">Home</a><a href="/journal">Journal</a><a href="/privacy-policy">Privacy</a><a href="/termandconditions">Terms</a></span>
-  </div>
-</footer>
+<footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="/"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="/">Back to top ↑</a></div></footer>
 
-<script defer src="/cta.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
