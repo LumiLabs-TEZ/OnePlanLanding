@@ -71,6 +71,71 @@
   const intro = hero.querySelector('.hero-intro');
   const deck = hero.querySelector('.hero-deck');
   const postcards = [...hero.querySelectorAll('.postcard')];
+  // Pick a different itinerary on each visit, before the scroll scene starts.
+  const featuredPlans = {
+    'dalat-3-days': vi ? {
+      title: ['Đà Lạt,', 'theo nhịp của bạn.'],
+      description: ['Đồi thông, quán ven hồ và những buổi sáng chậm.', 'Ba ngày, vẫn đủ chỗ cho ngẫu hứng.'],
+      location: 'Đà Lạt, Việt Nam', note: ['Ba ngày thong thả.', 'Trọn vẹn từng khoảnh khắc.']
+    } : {
+      title: ['Đà Lạt,', 'at your own pace.'],
+      description: ['Pine hills, lake cafés and slow mornings.', 'A three-day route with room to wander.'],
+      location: 'Đà Lạt, Vietnam', note: ['Three slow days.', 'A little more being there.']
+    },
+    'hoi-an-da-nang-4-days': vi ? {
+      title: ['Hội An, Đà Nẵng.', 'Phố cổ và biển xanh.'],
+      description: ['Dạo phố đèn lồng, rồi tìm về phía biển.', 'Bốn ngày khám phá theo nhịp của bạn.'],
+      location: 'Hội An & Đà Nẵng, Việt Nam', note: ['Hai điểm đến.', 'Bốn ngày để nhớ.']
+    } : {
+      title: ['Hội An, Đà Nẵng.', 'Town meets coast.'],
+      description: ['Lantern-lit streets, then a little sea air.', 'Four days to explore at your own pace.'],
+      location: 'Hội An & Đà Nẵng, Vietnam', note: ['Two places.', 'Four days to remember.']
+    },
+    'seoul-4-days': vi ? {
+      title: ['Seoul,', 'theo cách của bạn.'],
+      description: ['Từ cung điện đến những góc phố mới.', 'Bốn ngày để tìm Seoul của riêng bạn.'],
+      location: 'Seoul, Hàn Quốc', note: ['Bốn ngày khám phá.', 'Một thành phố đầy cảm hứng.']
+    } : {
+      title: ['Seoul,', 'your way.'],
+      description: ['Palace mornings and new neighborhoods.', 'Four days to find your own Seoul.'],
+      location: 'Seoul, South Korea', note: ['Four days of discovery.', 'A city full of possibilities.']
+    }
+  };
+  const storageKey = 'oneplan-journal-featured-plan';
+  let lastPlan;
+  try { lastPlan = sessionStorage.getItem(storageKey); } catch { /* Storage may be unavailable. */ }
+  const candidates = postcards.filter(card => featuredPlans[card.dataset.plan] && card.dataset.plan !== lastPlan);
+  const featured = candidates[Math.floor(Math.random() * candidates.length)];
+  if (featured) {
+    try { sessionStorage.setItem(storageKey, featured.dataset.plan); } catch { /* Random selection still works. */ }
+    const remaining = postcards.filter(card => card !== featured);
+    for (let i = remaining.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [remaining[i], remaining[j]] = [remaining[j], remaining[i]];
+    }
+    remaining.splice(Math.floor(postcards.length / 2), 0, featured);
+    remaining.forEach((card, index) => {
+      card.dataset.offset = index - Math.floor(postcards.length / 2);
+      card.classList.toggle('hero-center', card === featured);
+      card.querySelector('.postcard-top span:last-child').textContent = String(index + 1).padStart(2, '0');
+      card.querySelector('img').fetchPriority = card === featured ? 'high' : 'auto';
+      deck.append(card);
+    });
+    const copy = featuredPlans[featured.dataset.plan];
+    function setLines(element, lines) {
+      element.replaceChildren();
+      lines.forEach((line, index) => {
+        if (index) element.append(document.createElement('br'));
+        element.append(document.createTextNode(line));
+      });
+    }
+    setLines(hero.querySelector('.hero-side-left h2'), copy.title);
+    setLines(hero.querySelector('.hero-side-left p'), copy.description);
+    setLines(hero.querySelector('.hero-side-right p'), copy.note);
+    const pin = hero.querySelector('.mini-pin');
+    pin.replaceChildren(pin.querySelector('svg'), document.createTextNode(` ${copy.location}`));
+    hero.querySelector('.hero-side-right .button').href = featured.href;
+  }
   const sides = [...hero.querySelectorAll('.hero-side')];
   const controls = hero.querySelector('.hero-controls');
   const prev = hero.querySelector('.deck-prev');
