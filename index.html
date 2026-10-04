@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OnePlan — Every trip, in one plan.</title>
   <meta name="description" content="Save places from TikTok and Instagram, plan trips together, and split expenses. Plus QR payments for foreign visitors traveling in Vietnam. Plan less. Trip more.">
+  <meta name="oneplan-api-base" content="https://api.oneplan.space">
   <meta name="theme-color" content="#ffffff">
   <meta name="apple-itunes-app" content="app-id=6761648165">
   <link rel="canonical" href="https://www.oneplan.space/">
@@ -24,6 +25,7 @@
   <script src="/assets/vendor/lenis/lenis.min.js" defer></script>
 <script src="/smooth-scroll.js?v=20260926b" defer></script>
 <script src="/oneplan.js?v=20260926b" defer></script>
+<script src="/plan-demo.js?v=20261004a" defer></script>
 <script src="/heading-motion.js?v=20260926b" defer></script>
 </head>
 <body>
@@ -57,7 +59,7 @@
         <p>Save the places. Make the plan. Bring your people.</p>
       </div>
       <div class="hero-side hero-side-left"><span class="eyebrow">ONE APP. THE WHOLE TRIP.</span><h2>From “let’s go”<br>to being there.</h2><p>Your places, people, plans and shared costs. Finally, together.</p></div>
-      <div class="hero-side hero-side-right"><span class="mini-pin"><svg><use href="#i-pin"/></svg> Wherever you’re headed</span><p>Less time organizing.<br>More time making memories.</p><a class="button blue" href="#download">Make your next plan <svg><use href="#i-arrow"/></svg></a></div>
+      <div class="hero-side hero-side-right"><span class="mini-pin"><svg><use href="#i-pin"/></svg> Wherever you’re headed</span><p>Less time organizing.<br>More time making memories.</p><a class="button blue" href="#plan-demo" data-plan-open>Make your next plan <svg><use href="#i-arrow"/></svg></a></div>
       <div class="hero-deck" role="region" aria-roledescription="carousel" aria-label="Explore OnePlan features" tabindex="0">
         <a class="hero-card tone-lilac" href="#feature-save" data-offset="-2"><div class="hero-card-label"><span>Save places</span><small>01</small></div><div class="device"><img src="/assets/oneplan/03-boards.webp" alt="OnePlan Boards, with TikTok and Instagram import" width="786" height="1704"></div><span class="card-foot">Inspiration, kept close.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
         <a class="hero-card tone-sand" href="#feature-plan" data-offset="-1"><div class="hero-card-label"><span>Plan together</span><small>02</small></div><div class="device"><img src="/assets/oneplan/02-trip.webp" alt="OnePlan trip planning with destinations and friends" width="786" height="1704"></div><span class="card-foot">Your people. Your plan.<span class="plus"><svg><use href="#i-plus"/></svg></span></span></a>
@@ -101,13 +103,13 @@
 
   <section class="process section-pad" id="how-it-works" aria-labelledby="process-title">
     <div class="process-side reveal"><span class="eyebrow">A SIMPLE LITTLE PROCESS</span><div class="travel-stamp"><svg><use href="#i-globe"/></svg><span>GOOD PLANS.<br>GREAT STORIES.</span></div></div>
-    <div class="process-content"><div class="reveal"><h2 id="process-title" data-word-reveal>From your saved folder<br>to your next departure.</h2><p class="section-copy">A weekend nearby or a big adventure abroad.<br>It starts with one plan.</p><a class="button blue" href="#download">Let’s make it happen <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="process-content"><div class="reveal"><h2 id="process-title" data-word-reveal>From your saved folder<br>to your next departure.</h2><p class="section-copy">A weekend nearby or a big adventure abroad.<br>It starts with one plan.</p><a class="button blue" href="#plan-demo" data-plan-open>Let’s make it happen <svg><use href="#i-arrow"/></svg></a></div>
       <div class="steps"><div class="journey-track" aria-hidden="true"><span class="journey-line"></span><span class="journey-plane"><svg><use href="#i-arrow"/></svg></span></div><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-flame.png" alt="" width="1024" height="1024" loading="lazy"><span>01</span></div><h3>Save what moves you</h3><p>Collect places from the videos you love.</p></article><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-people.png" alt="" width="1024" height="1024" loading="lazy"><span>02</span></div><h3>Bring your people</h3><p>Make a trip and put the days together.</p></article><article class="step reveal"><div class="step-icon step-art"><img src="/assets/oneplan/process-earth.png" alt="" width="1024" height="1024" loading="lazy"><span>03</span></div><h3>Go make memories</h3><p>Keep plans and shared costs in one place.</p></article></div>
     </div>
   </section>
 
   <section class="payments section-pad" id="payments" aria-labelledby="payments-title">
-    <div class="payments-copy reveal"><span class="eyebrow country-eyebrow"><span>🇻🇳</span> ONEPLAN PAYMENTS</span><h2 id="payments-title" data-word-reveal>Hello, Vietnam.<br><span>Scan. Pay. Explore.</span></h2><p>A new place. A familiar little gesture.<br>Scan a merchant’s QR code to pay, and get back to discovering what’s around the corner.</p><div class="eligibility"><svg><use href="#i-globe"/></svg><div><strong>Made for international visitors.</strong><p>Payments is only for foreign travelers making payments in Vietnam.</p></div></div><a class="button dark" href="#download">Discover OnePlan <svg><use href="#i-arrow"/></svg></a></div>
+    <div class="payments-copy reveal"><span class="eyebrow country-eyebrow"><span>🇻🇳</span> ONEPLAN PAYMENTS</span><h2 id="payments-title" data-word-reveal>Hello, Vietnam.<br><span>Scan. Pay. Explore.</span></h2><p>A new place. A familiar little gesture.<br>Scan a merchant’s QR code to pay, and get back to discovering what’s around the corner.</p><div class="eligibility"><svg><use href="#i-globe"/></svg><div><strong>Made for international visitors.</strong><p>Payments is only for foreign nationals visiting Vietnam. Vietnamese citizens cannot use Payments.</p></div></div><a class="button dark" href="#download">Discover OnePlan <svg><use href="#i-arrow"/></svg></a></div>
     <div class="payments-visual reveal"><div class="payment-mockup device"><img src="/assets/oneplan/payment-transaction.png" alt="OnePlan payment transaction details" width="786" height="1704" loading="lazy"></div><div class="payment-note"><span class="payment-note-icon"><svg><use href="#i-scan"/></svg></span><div><small>ONEPLAN PAYMENTS</small><strong>A coffee. A QR. On you go.</strong><span>For foreign visitors in Vietnam.</span></div><span class="note-arrow">↗</span></div><span class="location-tag"><svg><use href="#i-pin"/></svg> A little taste of Vietnam</span></div>
   </section>
 
@@ -129,6 +131,82 @@
 
   <section class="download section-pad" id="download" aria-labelledby="download-title"><div class="download-photos" aria-hidden="true"><img class="download-photo left-photo" src="/assets/oneplan/travel-profile.webp" alt="" loading="lazy"><img class="download-photo right-photo" src="/assets/oneplan/travel-split.webp" alt="" loading="lazy"></div><div class="download-content reveal"><img class="app-icon" src="/assets/logo-icon.png" alt="OnePlan" width="68" height="68" loading="lazy"><span class="eyebrow">YOUR NEXT GREAT STORY STARTS HERE.</span><h2 id="download-title" data-word-reveal>Your people.<br>Your places.<br>OnePlan.</h2><p>Less planning. More being there.</p><a class="app-store" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener"><span class="apple-logo"></span><span><small>Download on the</small>App Store</span><svg><use href="#i-arrow"/></svg></a><span class="download-note">Free to start on iOS · Android coming soon</span></div></section>
 </main>
+<section class="plan-demo" id="plan-demo" hidden aria-labelledby="plan-demo-title">
+  <div class="plan-demo-backdrop" data-plan-close tabindex="-1"></div>
+  <div class="plan-panel" role="dialog" aria-modal="true" aria-labelledby="plan-demo-title" aria-describedby="plan-demo-description">
+    <span class="plan-handle" aria-hidden="true"></span>
+    <button class="plan-close" type="button" data-plan-close aria-label="Close plan preview">×</button>
+    <div class="plan-panel-top"><span>ONEPLAN / PLAN PREVIEW</span><span>01—02</span></div>
+
+    <div class="plan-form-view" id="plan-form-view">
+      <div class="plan-panel-heading">
+        <span class="eyebrow">A LITTLE PLAN TO GET YOU STARTED.</span>
+        <h2 id="plan-demo-title">Make your next plan.</h2>
+        <p id="plan-demo-description">Tell us where you want to go. We’ll show you one real day from OnePlan, with places, photos and map details.</p>
+      </div>
+      <form class="plan-form" id="plan-form">
+        <label class="plan-field plan-field-wide" for="plan-destination">Where will you go?<input id="plan-destination" name="destination" type="text" value="Singapore" placeholder="Singapore, Tokyo, Đà Nẵng…" autocomplete="address-level2" list="plan-destinations" required></label>
+        <datalist id="plan-destinations"><option value="Singapore"></option><option value="Da Nang"></option><option value="Bangkok"></option><option value="Tokyo"></option><option value="Seoul"></option><option value="Ho Chi Minh City"></option></datalist>
+        <fieldset class="plan-field plan-field-wide plan-fieldset">
+          <legend>Who’s coming?</legend>
+          <div class="plan-segmented" role="group" aria-label="Group size">
+            <button type="button" class="is-selected" data-plan-group="friends" aria-pressed="true">Friends</button>
+            <button type="button" data-plan-group="couple" aria-pressed="false">Couple</button>
+            <button type="button" data-plan-group="solo" aria-pressed="false">Solo</button>
+          </div>
+          <input type="hidden" name="group" id="plan-group" value="friends">
+        </fieldset>
+        <label class="plan-field" for="plan-budget">Your budget <span class="plan-optional">optional</span><input id="plan-budget" name="budget" type="text" inputmode="decimal" placeholder="e.g. 300 SGD"></label>
+        <div class="plan-field plan-fixed"><span>Preview length</span><strong>1 day</strong><small>More days unlock in the app.</small></div>
+        <label class="plan-field plan-field-wide" for="plan-notes">What are you in the mood for?<textarea id="plan-notes" name="notes" rows="3" placeholder="Food, design, beaches, hidden corners…"></textarea></label>
+        <p class="plan-note"><span class="plan-note-dot"></span>We’ll show you the first day with real places, images and map details. Download OnePlan for the full trip.</p>
+        <button class="button blue plan-submit" type="submit"><span class="plan-submit-label">Make my plan</span><span class="plan-submit-loading" hidden>Loading your plan…</span><svg><use href="#i-arrow"/></svg></button>
+      </form>
+    </div>
+
+    <div class="plan-loading-view" id="plan-loading-view" hidden role="status" aria-live="polite">
+      <div class="plan-loader" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="plan-panel-heading plan-loading-heading">
+        <span class="eyebrow">YOUR DAY IS COMING TOGETHER.</span>
+        <h2 id="plan-loading-title">Checking OnePlan.</h2>
+        <p id="plan-loading-copy">Looking for a ready-made route with real places in your destination.</p>
+      </div>
+      <ol class="plan-loading-steps" aria-label="Plan loading progress">
+        <li data-loading-step="0">Checking ready-made plans</li>
+        <li data-loading-step="1">Finding real places</li>
+        <li data-loading-step="2">Putting the day together</li>
+        <li data-loading-step="3">Loading photos and details</li>
+      </ol>
+    </div>
+
+    <div class="plan-result-view" id="plan-result-view" hidden>
+      <div class="plan-panel-heading plan-result-heading">
+        <span class="eyebrow">YOUR ONE-DAY PREVIEW.</span>
+        <h2 id="plan-result-title">Singapore, one good day.</h2>
+        <p id="plan-result-description">A real OnePlan route with places, photos and useful map details.</p>
+      </div>
+      <div class="plan-day-card">
+        <div class="plan-day-top"><span id="plan-day-label">DAY 1 · SATURDAY</span><span id="plan-day-meta">4 places · shared plan</span></div>
+        <div class="plan-route" id="plan-route" aria-live="polite"></div>
+      </div>
+      <div class="plan-locked-card">
+        <div class="plan-locked-copy"><span class="eyebrow">THE REST OF THE TRIP</span><h3>More days are waiting.</h3><p>Save this plan, see the details, and keep building with your friends in the OnePlan app.</p></div>
+        <div class="plan-lock-mark" aria-hidden="true">＋</div>
+      </div>
+      <div class="plan-result-actions"><button class="button plan-secondary" type="button" data-plan-edit>Try another trip</button><a class="button dark" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener">See the full plan in OnePlan <svg><use href="#i-arrow"/></svg></a></div>
+      <p class="plan-result-note">Free to start on iOS · Android coming soon</p>
+    </div>
+
+    <div class="plan-error-view" id="plan-error-view" hidden role="alert">
+      <div class="plan-panel-heading">
+        <span class="eyebrow">WE COULDN’T LOAD THAT PLAN.</span>
+        <h2>Let’s try once more.</h2>
+        <p id="plan-error-message">The plan service is taking a moment. Please try again, or continue in the OnePlan app.</p>
+      </div>
+      <div class="plan-result-actions"><button class="button plan-secondary" type="button" data-plan-retry>Try again</button><a class="button dark" href="https://apps.apple.com/us/app/oneplan-travel/id6761648165" target="_blank" rel="noopener">Open OnePlan <svg><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div>
+</section>
 <footer class="footer section-pad"><div class="footer-top"><a class="wordmark" href="#home"><img src="/assets/logo-icon.png" alt="" width="30" height="30"><span>OnePlan.</span></a><p>For everywhere you want to go.<br>And everyone you want to go with.</p><div class="footer-links"><a href="/journal/">Journal</a><a href="/brand/">Brand kit</a><a href="/privacy-policy/">Privacy</a><a href="/termandconditions/">Terms</a><a href="/vi/" lang="vi">Tiếng Việt ↗</a></div></div><div class="footer-badges" aria-label="Find OnePlan on product communities"><a class="ph-badge" href="https://www.producthunt.com/products/oneplan-travel?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-oneplan-travel" target="_blank" rel="noopener noreferrer"><img alt="OnePlan Travel - One place for everything about your group trip. | Product Hunt" width="250" height="54" loading="lazy" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1175104&amp;theme=light&amp;t=1781778492280" /></a><a class="uni-badge" href="https://unikorn.vn/p/oneplan-travel?ref=embed-oneplan-travel" target="_blank" rel="noopener"><img src="https://unikorn.vn/api/widgets/badge/oneplan-travel/rank?theme=light&amp;type=daily" alt="OnePlan Travel daily rank on Unikorn.vn" width="264" height="64" loading="lazy" /></a></div><div class="footer-logo" aria-hidden="true">OnePlan<span>.</span></div><div class="footer-bottom"><span>© <span id="year">2026</span> OnePlan Travel</span><span>Plan less. Trip more.</span><a href="#home">Back to top ↑</a></div></footer>
 </body>
 </html>
