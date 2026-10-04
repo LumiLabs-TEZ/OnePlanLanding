@@ -104,7 +104,7 @@ html.lenis{scroll-behavior:auto!important}
 /* One-day plan preview: a lightweight web version of the app's request sheet. */
 .plan-demo{position:fixed;inset:0;z-index:180;display:grid;place-items:center;padding:24px}
 .plan-demo-backdrop{position:absolute;inset:0;background:#0c1420a8;backdrop-filter:blur(8px);animation:plan-fade-in .25s ease both}
-.plan-panel{position:relative;z-index:1;width:min(700px,100%);max-height:min(900px,calc(100svh - 32px));overflow:auto;background:#fff;border-radius:28px;padding:18px 34px 30px;box-shadow:0 30px 90px #07111f40;animation:plan-sheet-in .45s var(--ease) both}
+.plan-panel{position:relative;z-index:1;width:min(700px,100%);min-height:0;max-height:min(900px,calc(100svh - 32px));overflow:auto;overscroll-behavior:contain;touch-action:pan-y;-webkit-overflow-scrolling:touch;background:#fff;border-radius:28px;padding:18px 34px 30px;box-shadow:0 30px 90px #07111f40;animation:plan-sheet-in .45s var(--ease) both}
 .plan-handle{display:none;width:46px;height:5px;border-radius:99px;background:#c8cbd0;margin:0 auto 12px}
 .plan-close{position:absolute;right:20px;top:17px;width:34px;height:34px;border:0;border-radius:50%;background:#f2f4f7;font-size:25px;line-height:1;color:#777b83;transition:background .2s,transform .2s}.plan-close:hover{background:#e8ebef;transform:rotate(5deg)}
 .plan-panel-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:17px;border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.08em;color:#92949a}.plan-panel-top span:last-child{color:#5b9cdf}
