@@ -50,6 +50,7 @@ button{ font-family:inherit }
 .badge:active{ transform:scale(.98) }
 .badge .b1{ font-size:10px; opacity:.72; display:block; line-height:1.2 } .badge .b2{ font-weight:600; font-size:15px; display:block }
 .apple-glyph{ width:18px; height:22px; flex:none; background:currentColor; -webkit-mask:url(/assets/Apple-logo.svg) no-repeat center/contain; mask:url(/assets/Apple-logo.svg) no-repeat center/contain }
+.play-glyph{ width:18px; height:20px; flex:none; background:currentColor; -webkit-mask:url(/assets/Google-Play-logo.svg) no-repeat center/contain; mask:url(/assets/Google-Play-logo.svg) no-repeat center/contain }
 .dl-android{ display:flex; flex-direction:column; align-items:center; gap:10px }
 .dl-android-h{ font-family:var(--f-display); font-weight:400; font-size:clamp(20px,2.4vw,26px); color:#fff; margin:0 }
 .dl-android-sub{ font-size:14px; color:rgba(255,255,255,.82); margin:0; max-width:36ch }
