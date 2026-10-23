@@ -6,9 +6,8 @@
      /get?platform=android), on top of cta.js's own device detection which narrows
      the plain /get link to whichever platform actually opened it
    - ?platform=ios redirects straight to the App Store (already live) — no page shown
-   - once PLAY_URL is filled in, the Android CTA switches to Google Play, and an
-     Android device forced into the android view (?platform=android) redirects
-     straight there too */
+   - the Android CTA points at OP.PLAY_URL, and an Android device forced into the
+     android view (?platform=android) redirects straight to Google Play */
 (function () {
   var de = document.documentElement;
   var OP = window.OP || {};
@@ -21,8 +20,7 @@
   var urlPlatform = new URLSearchParams(location.search).get("platform");
 
   // ---- iOS is already live: ?platform=ios always sends straight to the App Store,
-  // no page shown. (Unlike Android below, this doesn't need PLAY_URL-style gating —
-  // the App Store link works today.) ----
+  // no page shown. ----
   if (urlPlatform === "ios" && OP.STORE) {
     if (typeof OP.track === "function") OP.track("qr_landing_view", { platform: "ios" });
     location.replace(OP.STORE);
@@ -49,23 +47,10 @@
     });
   });
 
-  // ---- Android CTA: switch from Zalo "coming soon" to Google Play once OP.PLAY_URL
-  // is filled in (single constant flip in cta.js, no page edits). The anchor keeps
-  // data-zalo for cta.js's own click tracking while it still points at Zalo; once
-  // it points at Play those clicks will still log as "zalo_click" until someone also
-  // updates that tracking label — a cosmetic follow-up, not a functional one. ----
-  var PLAY_COPY = {
-    vi: { h: "Đã có trên Google Play.", sub: "Tải OnePlan Travel về máy ngay hôm nay.", cta: "Tải trên Google Play" },
-    en: { h: "Now on Google Play.", sub: "Download OnePlan Travel today.", cta: "Get it on Google Play" }
-  };
+  // ---- Android CTA: Google Play link comes from OP.PLAY_URL (cta.js), so the
+  // URL lives in one place; cta.js tracks the clicks as "playstore_click". ----
   if (OP.PLAY_URL) {
-    qa("[data-android-cta]").forEach(function (a) {
-      var lang = a.getAttribute("data-android-cta");
-      a.href = OP.PLAY_URL;
-      a.textContent = PLAY_COPY[lang].cta;
-    });
-    qa("[data-android-h]").forEach(function (h) { h.textContent = PLAY_COPY[h.getAttribute("data-android-h")].h; });
-    qa("[data-android-sub]").forEach(function (s) { s.textContent = PLAY_COPY[s.getAttribute("data-android-sub")].sub; });
+    qa("[data-android-cta]").forEach(function (a) { a.href = OP.PLAY_URL; });
     if (urlPlatform === "android" && de.classList.contains("is-android")) {
       location.replace(OP.PLAY_URL);
       return;

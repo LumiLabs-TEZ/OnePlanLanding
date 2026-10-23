@@ -1,13 +1,13 @@
 /* OnePlan, shared conversion script: device detection, App Store click tracking
    (Vercel Web Analytics custom events) + Apple campaign tokens, Zalo gating,
-   and an injected sticky mobile CTA. Loaded on every page like trip.js.
+   Google Play click tracking, and an injected sticky mobile CTA. Loaded on every page like trip.js.
    To activate the Android (Zalo) capture, set ZALO_URL below. */
 (function () {
   var STORE = "https://apps.apple.com/us/app/oneplan-travel/id6761648165";
   var ZALO_URL = "https://zalo.me/2536416723160720206"; // OnePlan Travel Zalo OA
-  var PLAY_URL = ""; // Google Play Store URL for OnePlan Travel (Android). Empty until the
-  // app is live on Play. Filling this in is what switches the /get QR landing page's
-  // Android CTA from "coming soon" to a real redirect — no page edits needed.
+  var PLAY_URL = "https://play.google.com/store/apps/details?id=com.oneplan.android"; // Google Play
+  // Store URL for OnePlan Travel (Android). It drives the /get QR landing page's Android CTA
+  // and redirect, and the sticky mobile CTA on Android devices.
 
   var de = document.documentElement;
   var lang = (de.lang || "en").toLowerCase().indexOf("vi") === 0 ? "vi" : "en";
@@ -54,6 +54,13 @@
   [].forEach.call(document.querySelectorAll('a[href*="apps.apple.com/us/app/oneplan-travel"]'), function (a) {
     tagStore(a, locOf(a));
   });
+  // Track every Google Play link already in the page
+  function trackPlay(a, loc) {
+    a.addEventListener("click", function () { track("playstore_click", { location: loc, lang: lang }); });
+  }
+  [].forEach.call(document.querySelectorAll('a[href*="play.google.com/store/apps"]'), function (a) {
+    trackPlay(a, locOf(a));
+  });
   // "Get the app" links that scroll to #download
   [].forEach.call(document.querySelectorAll('a[href$="#download"]'), function (a) {
     var loc = locOf(a);
@@ -89,6 +96,10 @@
       inner = '<a class="badge" href="' + STORE + '" target="_blank" rel="noopener">' +
         '<span class="apple-glyph" aria-hidden="true"></span><span><span class="b1">' +
         (lang === "vi" ? "Tải về trên" : "Download on the") + '</span><span class="b2">App Store</span></span></a>';
+    } else if (isAndroid && PLAY_URL) {
+      inner = '<a class="badge" href="' + PLAY_URL + '" target="_blank" rel="noopener">' +
+        '<span class="play-glyph" aria-hidden="true"></span><span><span class="b1">' +
+        (lang === "vi" ? "Tải về trên" : "Get it on") + '</span><span class="b2">Google Play</span></span></a>';
     } else if (isAndroid && ZALO_URL) {
       inner = '<a class="op-zalo-btn" data-zalo href="' + ZALO_URL + '" target="_blank" rel="noopener">' +
         (lang === "vi" ? "Nhận thông báo bản Android" : "Get notified about Android") + "</a>";
@@ -100,6 +111,8 @@
     document.body.appendChild(bar);
     var sa = bar.querySelector('a[href*="apps.apple.com"]');
     if (sa) tagStore(sa, "sticky");
+    var sp = bar.querySelector('a[href*="play.google.com"]');
+    if (sp) trackPlay(sp, "sticky");
     var sz = bar.querySelector("[data-zalo]");
     if (sz) sz.addEventListener("click", function () { track("zalo_click", { location: "sticky", lang: lang }); });
     bar.querySelector(".op-sticky-x").addEventListener("click", function () {
@@ -181,6 +194,7 @@
     ".op-sticky .badge{display:inline-flex;align-items:center;gap:10px;background:#282828;color:#fff;border-radius:14px;padding:11px 18px;text-decoration:none}" +
     ".op-sticky .badge .b1{font-size:10px;opacity:.72;display:block;line-height:1.2}.op-sticky .badge .b2{font-weight:600;font-size:15px;display:block}" +
     ".op-sticky .apple-glyph{width:18px;height:22px;flex:none;background:currentColor;-webkit-mask:url(/assets/Apple-logo.svg) no-repeat center/contain;mask:url(/assets/Apple-logo.svg) no-repeat center/contain}" +
+    ".op-sticky .play-glyph{width:18px;height:20px;flex:none;background:currentColor;-webkit-mask:url(/assets/Google-Play-logo.svg) no-repeat center/contain;mask:url(/assets/Google-Play-logo.svg) no-repeat center/contain}" +
     ".op-sticky-x{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:32px;height:32px;border:0;background:transparent;font-size:24px;line-height:1;color:#8d8d84;cursor:pointer}" +
     ".op-zalo-btn{display:inline-flex;align-items:center;gap:8px;font-family:inherit;font-weight:600;font-size:15px;color:#fff;background:#0068ff;border-radius:14px;padding:13px 22px;border:0;cursor:pointer;text-decoration:none}" +
     ".op-zalo-btn:hover{background:#0057d6}" +
